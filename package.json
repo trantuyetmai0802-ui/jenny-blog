@@ -1,0 +1,10 @@
+{
+  "name": "jenny-tran-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "jose": "^6.2.19"
+  }
+}

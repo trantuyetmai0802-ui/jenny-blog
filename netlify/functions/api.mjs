@@ -1,0 +1,120 @@
+// Blog API: stores posts, drafts and site settings in Netlify Blobs.
+// Reading published posts is public. Writing needs a Google sign-in whose
+// email is listed in the ADMIN_EMAIL environment variable (comma separated).
+// GOOGLE_CLIENT_ID is the OAuth client id from Google Cloud Console.
+import { getStore } from "@netlify/blobs";
+import { createRemoteJWKSet, jwtVerify } from "jose";
+
+const JWKS = createRemoteJWKSet(new URL("https://www.googleapis.com/oauth2/v3/certs"));
+
+const WELCOME = {
+  id: "welcome01",
+  title: "Welcome to your new blog",
+  tags: ["guide"],
+  color: "#3d5a95",
+  date: Date.UTC(2026, 11, 4),
+  body:
+    "This is a sample post to show how things look. Edit it, or delete it once you've written your own.\n\n" +
+    "## How to write\n\nSign in with Google from the link at the bottom of the page, then click **Write**. Give your post a title, a few tags and a brush colour, then start typing. The preview updates as you go.\n\n" +
+    "## Formatting\n\n- `## Heading` for a subheading\n- `**bold**` for **bold** and `*italic*` for *italic*\n- `==text==` to ==highlight== a phrase\n- `> quote` for a pull quote\n- `[link text](https://example.com)` for a link\n\n" +
+    "> Write the way you talk, then cut what you don't need.\n\n---\n\n" +
+    "Use **Save draft** to keep a post private, and **Publish** when it's ready.",
+};
+
+const json = (data, status = 200) =>
+  new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json", "cache-control": "no-store" },
+  });
+
+const configured = () => Boolean(process.env.GOOGLE_CLIENT_ID && process.env.ADMIN_EMAIL);
+const admins = () =>
+  (process.env.ADMIN_EMAIL || "").toLowerCase().split(",").map((s) => s.trim()).filter(Boolean);
+
+// Returns "ok", "expired" (bad or old token) or "forbidden" (valid Google account, not an admin)
+async function check(req) {
+  const token = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+  if (!token) return "expired";
+  try {
+    const { payload } = await jwtVerify(token, JWKS, {
+      issuer: ["https://accounts.google.com", "accounts.google.com"],
+      audience: process.env.GOOGLE_CLIENT_ID,
+    });
+    if (!payload.email_verified) return "forbidden";
+    return admins().includes(String(payload.email).toLowerCase()) ? "ok" : "forbidden";
+  } catch {
+    return "expired";
+  }
+}
+
+const clean = (p) => ({
+  id: String(p.id || "").slice(0, 60),
+  title: String(p.title || "").slice(0, 300),
+  body: String(p.body || "").slice(0, 200000),
+  tags: Array.isArray(p.tags) ? p.tags.map((t) => String(t).slice(0, 40)).slice(0, 20) : [],
+  color: /^#[0-9a-fA-F]{6}$/.test(p.color || "") ? p.color : "#3d5a95",
+  date: Number(p.date) || undefined,
+  updated: Number(p.updated) || Date.now(),
+});
+
+export default async (req) => {
+  const store = getStore({ name: "blog", consistency: "strong" });
+  const parts = new URL(req.url).pathname.replace(/^\/api\/?/, "").split("/").filter(Boolean);
+  const [res, rawId] = parts;
+  const id = rawId ? decodeURIComponent(rawId) : null;
+  const m = req.method;
+
+  const load = async (name) => {
+    const v = await store.get(name, { type: "json" });
+    if (v === null && name === "posts") return [WELCOME];
+    return v || [];
+  };
+
+  if (res === "config" && m === "GET") return json({ clientId: process.env.GOOGLE_CLIENT_ID || null });
+
+  if (res === "login" && m === "POST") {
+    if (!configured()) return json({ error: "not configured" }, 503);
+    const r = await check(req);
+    return r === "ok" ? json({ ok: true }) : json({ error: r }, r === "forbidden" ? 403 : 401);
+  }
+
+  if (res === "site" && m === "GET") return json((await store.get("site", { type: "json" })) || null);
+  if (res === "posts" && m === "GET" && !id) return json(await load("posts"));
+
+  // everything below changes data or reads drafts
+  if (!configured()) return json({ error: "not configured" }, 503);
+  const auth = await check(req);
+  if (auth !== "ok") return json({ error: auth }, auth === "forbidden" ? 403 : 401);
+
+  if (res === "site" && m === "PUT") {
+    const b = await req.json();
+    const s = {
+      name: String(b.name || "").slice(0, 120),
+      tag: String(b.tag || "").slice(0, 200),
+      author: String(b.author || "").slice(0, 120),
+    };
+    await store.setJSON("site", s);
+    return json(s);
+  }
+
+  if (res === "drafts" && m === "GET" && !id) return json(await load("drafts"));
+
+  if ((res === "posts" || res === "drafts") && id) {
+    const list = await load(res);
+    const rest = list.filter((p) => p.id !== id);
+    if (m === "PUT") {
+      const p = clean({ ...(await req.json()), id });
+      if (res === "posts" && !p.date) p.date = Date.now();
+      await store.setJSON(res, [p, ...rest]);
+      return json(p);
+    }
+    if (m === "DELETE") {
+      await store.setJSON(res, rest);
+      return new Response(null, { status: 204 });
+    }
+  }
+
+  return json({ error: "not found" }, 404);
+};
+
+export const config = { path: "/api/*" };
