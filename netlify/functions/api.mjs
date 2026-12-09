@@ -4,6 +4,7 @@
 // GOOGLE_CLIENT_ID is the OAuth client id from Google Cloud Console.
 import { getStore } from "@netlify/blobs";
 import { createRemoteJWKSet, jwtVerify } from "jose";
+import { createHash } from "node:crypto";
 
 const JWKS = createRemoteJWKSet(new URL("https://www.googleapis.com/oauth2/v3/certs"));
 
@@ -47,6 +48,7 @@ async function check(req) {
   }
 }
 
+const GENRES = ["self-improvement", "productivity", "psychology", "business", "money", "communication", "science", "history-biography", "health", "notes"];
 const COVER = /^https:\/\/covers\.openlibrary\.org\/[\w\/.-]+$/;
 const cleanBook = (b) =>
   b && typeof b === "object"
@@ -79,13 +81,15 @@ const clean = (p) => ({
   date: Number(p.date) || undefined,
   updated: Number(p.updated) || Date.now(),
   book: cleanBook(p.book),
+  genre: GENRES.includes(p.genre) ? p.genre : undefined,
 });
 
-export default async (req) => {
+export default async (req, context) => {
   const store = getStore({ name: "blog", consistency: "strong" });
   const parts = new URL(req.url).pathname.replace(/^\/api\/?/, "").split("/").filter(Boolean);
-  const [res, rawId] = parts;
+  const [res, rawId, rawSub] = parts;
   const id = rawId ? decodeURIComponent(rawId) : null;
+  const sub = rawSub ? decodeURIComponent(rawSub) : null;
   const m = req.method;
 
   const load = async (name) => {
@@ -101,6 +105,30 @@ export default async (req) => {
     if (!configured()) return json({ error: "not configured" }, 503);
     const r = await check(req);
     return r === "ok" ? json({ ok: true }) : json({ error: r }, r === "forbidden" ? 403 : 401);
+  }
+
+  // ---- reader reviews: anyone can read and post, only the admin can delete ----
+  if (res === "comments" && id) {
+    if (!/^[\w-]{1,60}$/.test(id)) return json({ error: "bad id" }, 400);
+    const key = "c-" + id;
+    const list = (await store.get(key, { type: "json" })) || [];
+    if (m === "GET" && !sub) return json(list.map(({ ip, ...c }) => c));
+    if (m === "POST" && !sub) {
+      const b = await req.json().catch(() => ({}));
+      if (b.website) return json({ ok: true }); // honeypot: quietly ignore bots
+      const name = String(b.name || "").trim().slice(0, 40);
+      const text = String(b.text || "").trim().slice(0, 1500);
+      const rating = Math.round(Number(b.rating));
+      if (!name || text.length < 5 || !(rating >= 1 && rating <= 5)) return json({ error: "invalid" }, 400);
+      if (list.length >= 500) return json({ error: "full" }, 429);
+      const raw = context?.ip || req.headers.get("x-nf-client-connection-ip") || "";
+      const ip = createHash("sha256").update(raw + (process.env.GOOGLE_CLIENT_ID || "")).digest("hex").slice(0, 16);
+      if (list.some((c) => c.ip === ip && Date.now() - c.date < 60000)) return json({ error: "slow down" }, 429);
+      const c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, text, rating, date: Date.now(), ip };
+      await store.setJSON(key, [c, ...list]);
+      const { ip: _, ...pub } = c;
+      return json(pub);
+    }
   }
 
   if (res === "site" && m === "GET") return json((await store.get("site", { type: "json" })) || null);
@@ -128,6 +156,13 @@ export default async (req) => {
   }
 
   if (res === "drafts" && m === "GET" && !id) return json(await load("drafts"));
+
+  if (res === "comments" && id && sub && m === "DELETE") {
+    const key = "c-" + id;
+    const list = (await store.get(key, { type: "json" })) || [];
+    await store.setJSON(key, list.filter((c) => c.id !== sub));
+    return new Response(null, { status: 204 });
+  }
 
   if ((res === "posts" || res === "drafts") && id) {
     const list = await load(res);

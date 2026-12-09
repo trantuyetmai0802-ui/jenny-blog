@@ -10,10 +10,13 @@ so they understand why it matters and want to read the whole thing (the site sho
 
 ## Steps
 1. Read `public/books/posts.json`. Collect every `book.title` already published. Never repeat a book.
-2. Choose a widely read **non-fiction** book you know thoroughly and accurately: self-improvement,
-   habits, productivity, psychology, business, investing/personal finance, communication,
-   popular science, biography. Prefer classics and long-running bestsellers. Vary the category
-   from the last 3 posts. Skip any book whose content you are not confident about.
+2. Choose a widely read **non-fiction** book you know thoroughly and accurately. Pick its `genre`
+   from this fixed list (the site shows one tab per genre):
+   `self-improvement`, `productivity`, `psychology`, `business`, `money`, `communication`,
+   `science`, `history-biography`, `health`.
+   Count the genres already in posts.json and prefer the genre with the fewest posts, and never
+   use the same genre as the newest post. Prefer classics and long-running bestsellers. Skip any
+   book whose content you are not confident about.
 3. Verify the book exists and get its cover. Use WebFetch on
    `https://openlibrary.org/isbn/<ISBN>.json` (try the ISBN-10 first, then ISBN-13 of a common
    English print edition). The `title` must match the book. Take `isbn_10`, `isbn_13` and the first
@@ -22,10 +25,11 @@ so they understand why it matters and want to read the whole thing (the site sho
    - if there is no cover id: `https://covers.openlibrary.org/b/isbn/<isbn13>-L.jpg`
    - if the ISBN can't be verified after 3 tries, choose a different book.
    (Do not use openlibrary.org/search.json — it is blocked for automated fetches.)
-4. Write the post in **English**, 550–800 words, Markdown, with this shape:
+4. Write the post in **English**, 350–600 words (short and punchy), Markdown, with exactly this shape
+   (the site turns these headings into styled cards, so keep the wording of the headings):
    - 1 short hook paragraph (the problem the book solves)
    - `## The book in one sentence`
-   - 4–6 sections `## Lesson N: <idea>` — each explains one key idea and how to apply it
+   - 4–6 sections `## Lesson N: <idea>` numbered 1, 2, 3… — each explains one key idea and how to apply it
    - `## Who should read it`
    - `## The takeaway` — why the full book is worth reading
    - optionally end with one `> ` line nudging the reader to the full book
@@ -43,6 +47,7 @@ so they understand why it matters and want to read the whole thing (the site sho
      "title": "…",
      "tags": ["books", "<topic>", "<topic>"],
      "color": "<one of #3d5a95 #d1a948 #5b7458 #b8553f #c98a4b>",
+     "genre": "<one value from the list in step 2>",
      "date": <current time in milliseconds since epoch>,
      "updated": <same>,
      "body": "<markdown>",

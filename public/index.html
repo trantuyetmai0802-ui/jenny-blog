@@ -141,6 +141,64 @@ textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
 .bk small{display:block;margin-top:10px;color:var(--soft);font-size:12.5px}
 .disc{font-size:12.5px;opacity:.7;padding-bottom:20px}
 @media(max-width:560px){.bk{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px}.bk h3{font-size:19px}}
+/* genres, lively posts, reviews */
+.gtabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:0 0 6px;scrollbar-width:thin}
+.gtabs a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border-radius:999px 820px 999px 760px;border:1.5px solid rgba(243,234,210,.35);color:var(--cream);text-decoration:none;font-size:14.5px;font-weight:600;white-space:nowrap}
+.gtabs a span{font-size:12px;opacity:.75;font-weight:500}
+.gtabs a:hover{border-color:var(--gold)}
+.gtabs a.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.gpill{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 12px;border-radius:999px;background:var(--g,#3d5a95);color:#f6efdc;text-decoration:none}
+.cw{position:relative;display:block;aspect-ratio:2/3;border-radius:3px;overflow:hidden;box-shadow:4px 5px 0 rgba(26,36,64,.32);background:var(--pc,#3d5a95)}
+.cw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cw .pc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12% 10%;color:#f6efdc;background:linear-gradient(160deg,rgba(255,255,255,.12),transparent 40%),repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 6px,transparent 6px 14px)}
+.cw .pc b{font:italic 800 clamp(11px,1.6vw,17px)/1.1 Fraunces,serif}.cw .pc i{font-size:11px;opacity:.85}
+.card .cw{float:right;width:84px;margin:0 0 8px 14px}.feat .cw{float:right;width:104px;margin:0 0 8px 16px}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:8;transition:width .1s}
+.bh{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px;align-items:center;margin:6px 0 26px}
+.bh .cw{transform:rotate(-3deg);box-shadow:8px 10px 0 rgba(26,36,64,.3)}
+.bh h1{margin:10px 0 6px}.bh .by{font:italic 400 19px Lora,serif;color:var(--soft);margin:0 0 14px}
+.bh .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.facts{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--soft)}.facts b{color:var(--ink);font-size:18px;display:block;font-family:Fraunces,serif}
+.glance{background:#3d5a95;color:#f6efdc;border-radius:12px;padding:22px 26px;margin:0 0 30px;position:relative}
+.glance h3{font:italic 800 22px Fraunces,serif;margin:0 0 12px;color:#efc55a}
+.glance ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:g}
+.glance li{counter-increment:g;display:flex;gap:12px;align-items:baseline}
+.glance li::before{content:counter(g);flex:none;width:26px;height:26px;border-radius:50%;background:#efc55a;color:#1c2240;font:800 14px/26px Fraunces,serif;text-align:center}
+.glance button{all:unset;cursor:pointer;font:16px/1.45 Lora,serif;border-bottom:1px dashed rgba(246,239,220,.45)}.glance button:hover{color:#efc55a}
+.prose .onecard{margin:28px 0;padding:26px 28px;border-radius:12px;background:#efc55a;color:#1c2240;transform:rotate(-.6deg)}
+.prose .onecard h2{margin:0 0 6px;font-size:16px;font-style:normal;font-family:"Be Vietnam Pro";text-transform:none;opacity:.75}
+.prose .onecard p{font:italic 600 24px/1.4 Fraunces,serif;margin:0}
+.prose .lcard{margin:26px 0;padding:22px 24px 8px 24px;border-radius:12px;background:rgba(255,255,255,.45);border:1.5px solid rgba(28,34,64,.12);position:relative}
+.prose .lcard h2{display:flex;gap:14px;align-items:center;margin:0 0 10px;font-size:24px}
+.prose .lcard h2 .n{flex:none;width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;font:800 22px Fraunces,serif;color:#f6efdc;background:var(--lc,#3d5a95);box-shadow:2px 3px 0 rgba(26,36,64,.25)}
+.prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
+.prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
+.prose .take .btn{margin:4px 0 16px}
+.prose blockquote{font:italic 600 21px/1.5 Fraunces,serif;color:#3d5a95;border-left:6px solid #efc55a;padding:8px 0 8px 22px}
+.rel{margin-top:40px}.rel h3{font:italic 800 24px Fraunces,serif;margin:0 0 14px}
+.rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rel a{text-decoration:none;display:block}.rel a b{display:block;font:italic 700 15px/1.25 Fraunces,serif;margin-top:10px}.rel a small{color:var(--soft)}
+.rv{margin-top:44px;padding-top:28px;border-top:2px dashed rgba(28,34,64,.18)}
+.rv>h3{font:italic 800 28px Fraunces,serif;margin:0 0 6px}
+.rvs{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:center;margin:14px 0 22px}
+.big{font:800 46px/1 Fraunces,serif}.stars{color:#d6a93a;letter-spacing:2px}
+.bars div{display:grid;grid-template-columns:44px minmax(0,1fr) 30px;gap:8px;align-items:center;font-size:13px;color:var(--soft)}
+.bars i{display:block;height:9px;border-radius:5px;background:rgba(28,34,64,.1);overflow:hidden}.bars i b{display:block;height:100%;background:#d6a93a}
+.rvc{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid rgba(28,34,64,.1)}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 19px Fraunces,serif;color:#f6efdc}
+.rvc .nm{font-weight:700}.rvc .dt{font-size:13px;color:var(--soft)}.rvc p{margin:6px 0 0;font:16px/1.65 Lora,serif;white-space:pre-line}
+.rvc .x{all:unset;cursor:pointer;color:var(--red);font-size:13px;margin-left:10px}
+.rvf{margin-top:22px;padding:20px;border-radius:12px;background:rgba(255,255,255,.45)}
+.rvf h4{font:italic 800 20px Fraunces,serif;margin:0 0 12px}
+.pick{display:flex;gap:4px;margin:0 0 14px}.pick button{all:unset;cursor:pointer;font-size:30px;line-height:1;color:rgba(28,34,64,.22);padding:2px}.pick button.on{color:#d6a93a}
+.pick button:focus-visible{outline:3px solid var(--gold)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rvf .msg{font-size:14px;margin:8px 0 0;min-height:1.3em}
+.amzr{display:inline-flex;gap:6px;align-items:center;font-weight:600;color:#3d5a95}
+.sbuy{position:fixed;left:12px;right:12px;bottom:12px;z-index:7;display:none;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--paper);color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.sbuy.show{display:flex}.sbuy .cw{width:36px;flex:none}.sbuy b{flex:1;font:italic 700 15px/1.2 Fraunces,serif;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sbuy .btn{min-height:40px;padding:0 14px;font-size:14px}
+@media(min-width:821px){.sbuy{display:none!important}}
+@media(max-width:600px){.bh{grid-template-columns:1fr;gap:18px}.bh .cw{width:130px}.bh h1{font-size:28px}.bh .by{font-size:16px}.rel .rg{grid-template-columns:repeat(2,minmax(0,1fr))}.rvs{grid-template-columns:1fr}.prose .onecard p{font-size:20px}.glance{padding:18px}}
 footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px;align-items:center}
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
@@ -152,7 +210,7 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const COLORS=['#3d5a95','#d1a948','#5b7458','#b8553f','#c98a4b'];
-const st={api:false,posts:[],drafts:[],site:{name:"Jenny Tran's Notebook",tag:'Thoughts, written slowly',author:'Jenny Tran'},edit:false,db:null,q:'',tag:'',loaded:false};
+const st={api:false,posts:[],drafts:[],site:{name:"Jenny Tran's Notebook",tag:'Thoughts, written slowly',author:'Jenny Tran'},edit:false,db:null,q:'',tag:'',genre:'',loaded:false};
 const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const fmt=ms=>new Date(ms).toLocaleDateString('en-US',{day:'numeric',month:'long',year:'numeric'});
 const words=t=>(t.trim().match(/\S+/g)||[]).length;
@@ -163,9 +221,15 @@ const amazon=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent
   if(b.isbn10)return'https://www.amazon.com/dp/'+b.isbn10+(tag?'?'+tag:'');
   const k=b.isbn13||(b.title+' '+b.author);return'https://www.amazon.com/s?k='+encodeURIComponent(k)+(tag?'&'+tag:'')};
 const okCover=u=>/^https:\/\/covers\.openlibrary\.org\//.test(u||'');
-const cvr=(b,alt)=>b&&okCover(b.cover)?`<img class="cvr" src="${esc(b.cover)}" alt="Cover of ${esc(b.title)}" loading="lazy" onerror="this.remove()">`:'';
+const GENRES=[['self-improvement','Self-Improvement','#3d5a95'],['productivity','Productivity','#c98a4b'],['psychology','Psychology','#7a5a8c'],['business','Business','#b8553f'],['money','Money & Investing','#5b7458'],['communication','Communication','#c9a443'],['science','Science & Ideas','#45606a'],['history-biography','Lives & History','#8a6a33'],['health','Health & Wellbeing','#6b8a5a'],['notes',"Jenny's Notes",'#53699a']];
+const gOf=p=>p.genre&&GENRES.some(g=>g[0]===p.genre)?p.genre:(p.book?'self-improvement':'notes');
+const gName=g=>(GENRES.find(x=>x[0]===g)||[,''])[1];const gCol=g=>(GENRES.find(x=>x[0]===g)||[,,'#3d5a95'])[2];
+const cw=(b,cls,g)=>!b?'':`<span class="cw ${cls||''}" style="--pc:${gCol(g)}"><span class="pc"><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span>${okCover(b.cover)?`<img src="${esc(b.cover)}${/\?/.test(b.cover)?'':'?default=false'}" alt="Cover of ${esc(b.title)}" loading="lazy" onerror="this.remove()">`:''}</span>`;
+const cvr=(b,g)=>cw(b,'',g);
+const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
 const buy=(b,label)=>`<a class="btn pri" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${label||'Get the book on Amazon'} →</a>`;
-const bookBox=p=>!p.book?'':`<aside class="bk">${okCover(p.book.cover)?`<img src="${esc(p.book.cover)}" alt="Cover of ${esc(p.book.title)}" onerror="this.style.visibility='hidden'">`:'<span></span>'}<div><h3>${esc(p.book.title)}</h3><p class="by">by ${esc(p.book.author)}</p>${buy(p.book)}${st.amazonTag?'<small>As an Amazon Associate I earn from qualifying purchases.</small>':''}</div></aside>`;
+const bookBox=p=>'';
+const disc=()=>st.amazonTag?'<small style="display:block;margin-top:8px;color:var(--soft);font-size:12.5px">As an Amazon Associate I earn from qualifying purchases.</small>':'';
 
 /* ---------- the painting ---------- */
 function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
@@ -257,31 +321,79 @@ function nav(){
 }
 
 function home(){
-  const tags=[...new Set(st.posts.flatMap(p=>p.tags||[]))];const q=st.q.toLowerCase();
-  const list=st.posts.filter(p=>(!st.tag||(p.tags||[]).includes(st.tag))&&(!q||(p.title+' '+p.body).toLowerCase().includes(q)));
+  const q=st.q.toLowerCase(),g=st.genre||'';
+  const counts={};st.posts.forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
+  const list=st.posts.filter(p=>(!g||gOf(p)===g)&&(!q||(p.title+' '+p.body+' '+(p.book?p.book.title+' '+p.book.author:'')).toLowerCase().includes(q)));
   const top=st.posts[0];
-  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book)}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="#p-${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="#p-${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
+  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="#p-${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="#p-${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
   let h=hero('',`<div class="wrap cov"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${feat}</div>`)+'<div class="wrap">';
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
-    h+=`<h3 class="h3">All stories</h3><div class="tools"><input id="q" type="search" placeholder="Search posts…" value="${esc(st.q)}" aria-label="Search"></div><div class="tools">${['',...tags].map(t=>`<button class="chip${st.tag===t?' on':''}" data-t="${esc(t)}">${t?'#'+esc(t):'All'}</button>`).join('')}</div>`;
-    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book)}<div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,140))}</p><div class="meta">${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
+    const tabs=[['','All',st.posts.length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
+    h+=`<h3 class="h3" id="stories">${g?esc(gName(g)):'Browse by shelf'}</h3><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav><div class="tools"><input id="q" type="search" placeholder="Search books, authors, ideas…" value="${esc(st.q)}" aria-label="Search"></div>`;
+    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a></div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
   h+='</div>';$('#view').innerHTML=h;mountCanvas();
   const qi=$('#q');if(qi)qi.addEventListener('input',e=>{st.q=e.target.value;lastView='';refresh()});
-  document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{st.tag=b.dataset.t;lastView='';refresh()}));
 }
 
+let sbuyOn=false;
 function post(id){
   const i=st.posts.findIndex(p=>p.id===id),p=st.posts[i];
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
-  const nx=st.posts[i-1],pv=st.posts[i+1];
-  $('#view').innerHTML=hero('small','')+`<article class="post paper">${stroke(p.color||'#3d5a95')}<h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span>${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div>${bookBox(p)}<div class="prose">${md(p.body)}</div>${p.book?`<div style="margin-top:28px">${buy(p.book,'Read the full book')}</div>`:''}${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}<nav class="pn">${pv?`<a href="#p-${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#p-${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>`;
-  mountCanvas();
+  const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
+  const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><p class="by">${esc(b.title)} — by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
+    :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
+  const glance=lessons.length?`<div class="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol></div>`:'';
+  const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
+  const relH=b&&rel.length?`<section class="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="#p-${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="#p-${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#p-${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Buy')}</div>`:''}`;
+  mountCanvas();enhance(p);
+  document.querySelectorAll('.glance button').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
+  $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
-  scrollTo(0,0);
+  reviews(p);scrollTo(0,0);onScroll();
+}
+function enhance(p){
+  const pr=$('#prose');if(!pr)return;const cols=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'];
+  [...pr.querySelectorAll('h2')].forEach(h=>{
+    const t=h.textContent.trim(),m=t.match(/^Lesson\s+(\d+):\s*(.*)$/i);
+    let cls=m?'lcard':/^the book in one sentence/i.test(t)?'onecard':/^who should read/i.test(t)?'who':/^the takeaway/i.test(t)?'take':'';
+    if(!cls)return;const sec=document.createElement('section');sec.className=cls;
+    if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
+    h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
+    if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
+  });
+}
+function onScroll(){const pg=$('#prog');if(!pg)return;const d=document.documentElement,max=d.scrollHeight-innerHeight;pg.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%';const sb=$('#sbuy');if(sb){const bh=$('.bh');sb.classList.toggle('show',!!bh&&bh.getBoundingClientRect().bottom<0&&scrollY<max-300)}}
+addEventListener('scroll',onScroll,{passive:true});
+const avCol=n=>['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'][[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
+const starStr=r=>'★★★★★'.slice(0,r)+'☆☆☆☆☆'.slice(0,5-r);
+async function reviews(p){
+  const box=$('#rvl');if(!box)return;let list=[];
+  if(st.api){try{list=await api('comments/'+encodeURIComponent(p.id))||[]}catch(e){list=[]}}
+  if(!$('#rvl')||location.hash!=='#p-'+p.id)return;
+  const n=list.length,avg=n?list.reduce((a,c)=>a+c.rating,0)/n:0,dist=[5,4,3,2,1].map(s=>[s,list.filter(c=>c.rating===s).length]);
+  let h=`<div class="rvs"><div><div class="big">${n?avg.toFixed(1):'–'}</div><div class="stars" aria-label="${avg.toFixed(1)} out of 5">${starStr(Math.round(avg))}</div><div class="dt">${n} review${n===1?'':'s'} on this blog</div></div><div class="bars">${dist.map(([s,c])=>`<div><span>${s} star</span><i><b style="width:${n?c/n*100:0}%"></b></i><span>${c}</span></div>`).join('')}</div></div>`;
+  if(p.book)h+=`<p><a class="amzr" href="${esc(amazonRev(p.book))}" target="_blank" rel="sponsored noopener">See what thousands of readers say on Amazon →</a></p>`;
+  h+=n?list.map(c=>`<div class="rvc"><span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span><div><span class="nm">${esc(c.name)}</span>${st.edit?`<button class="x" data-c="${esc(c.id)}">Delete</button>`:''}<div><span class="stars">${starStr(c.rating)}</span> <span class="dt">· ${fmt(c.date)}</span></div><p>${esc(c.text)}</p></div></div>`).join(''):'<p class="dt">No reviews yet — be the first to share what you think.</p>';
+  let nm='';try{nm=localStorage.getItem('blog-rv-name')||''}catch(e){}
+  h+=`<form class="rvf" id="rvf"><h4>Leave a review</h4><div class="pick" role="radiogroup" aria-label="Your rating">${[1,2,3,4,5].map(s=>`<button type="button" data-s="${s}" aria-label="${s} star${s>1?'s':''}">★</button>`).join('')}</div><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><input class="f" id="rvn" maxlength="40" placeholder="Your name" required><textarea class="f" id="rvt" maxlength="1500" placeholder="What did you think of this book or summary?" style="min-height:110px;font:16px/1.6 Lora,serif" required></textarea><button class="btn pri">Post review</button><p class="msg" id="rvm"></p><p class="dt" style="font-size:12.5px;margin:0">Your name and review will be shown publicly on this page.</p></form>`;
+  box.innerHTML=h;$('#rvn').value=nm;let rating=0;
+  const paint=()=>document.querySelectorAll('.pick button').forEach(b=>b.classList.toggle('on',+b.dataset.s<=rating));
+  document.querySelectorAll('.pick button').forEach(b=>b.addEventListener('click',()=>{rating=+b.dataset.s;paint()}));
+  document.querySelectorAll('.rvc .x').forEach(b=>b.addEventListener('click',()=>confirmBox('Delete this review?','It will be removed from the page.',async()=>{try{await api('comments/'+encodeURIComponent(p.id)+'/'+encodeURIComponent(b.dataset.c),{method:'DELETE'});reviews(p)}catch(e){fail(e)}})));
+  $('#rvf').addEventListener('submit',async e=>{e.preventDefault();const m=$('#rvm');
+    if(!st.api){m.textContent='Reviews can be posted once the site is online.';return}
+    if(!rating){m.textContent='Please pick a star rating.';return}
+    const body={name:$('#rvn').value.trim(),text:$('#rvt').value.trim(),rating,website:e.target.website.value};
+    if(body.name.length<1||body.text.length<5){m.textContent='Please add your name and a few words.';return}
+    e.target.querySelector('.btn').disabled=true;
+    try{await api('comments/'+encodeURIComponent(p.id),{method:'POST',body:JSON.stringify(body)});try{localStorage.setItem('blog-rv-name',body.name)}catch(x){}await reviews(p);const mm=$('#rvm');if(mm)mm.textContent='Thank you — your review is live!'}
+    catch(x){m.textContent=x.status===429?'Please wait a minute before posting again.':'Couldn’t post your review, please try again.';e.target.querySelector('.btn').disabled=false}});
 }
 
 function editor(id){
@@ -289,9 +401,9 @@ function editor(id){
   if(id&&!src&&!st.loaded){$('#view').innerHTML=hero('small','')+'<p class="empty">Loading…</p>';mountCanvas();return}
   let d=src?{...src,tags:[...(src.tags||[])]}:{id:newId(),title:'',body:'',tags:[],color:COLORS[0]};
   try{const k=localStorage.getItem('blog-unsent-'+d.id);if(k){const u=JSON.parse(k);if(u.t>(d.updated||0)){d.title=u.title;d.body=u.body}}}catch(e){}
-  $('#view').innerHTML=hero('small','')+`<div class="wrap"><div class="ed" id="ed"><div class="wr pane paper"><label for="et">Title</label><input class="f ttl" id="et" placeholder="Post title"><label for="eg">Tags (comma separated)</label><input class="f" id="eg" placeholder="e.g. books, notes"><label>Brush colour</label><div class="sw">${COLORS.map(c=>`<button style="background:${c}" data-c="${c}" aria-label="Colour ${c}"></button>`).join('')}</div><label for="eb">Body</label><div class="tb">${[['B','**','**'],['I','*','*'],['H','\n## ',''],['❝','\n> ',''],['•','\n- ',''],['Mark','==','=='],['Link','[','](https://)']].map(([l,a,b])=>`<button data-a="${esc(a)}" data-b="${esc(b)}" title="${l}">${l}</button>`).join('')}</div><textarea class="f" id="eb" placeholder="Start writing… Use ## for subheadings, **bold**, *italic*, > quotes, - lists."></textarea></div><div class="pv pane paper" id="pv"></div><div class="bar"><span id="stat"></span><button class="btn pvt" id="tg">Preview</button>${id&&!isPub&&src?'<button class="btn red" id="dd">Delete draft</button>':''}<button class="btn" id="sd">Save draft</button><button class="btn pri" id="pb">${isPub?'Update post':'Publish'}</button></div></div></div>`;
+  $('#view').innerHTML=hero('small','')+`<div class="wrap"><div class="ed" id="ed"><div class="wr pane paper"><label for="et">Title</label><input class="f ttl" id="et" placeholder="Post title"><label for="eg">Tags (comma separated)</label><input class="f" id="eg" placeholder="e.g. books, notes"><label for="eG">Shelf (genre)</label><select class="f" id="eG">${GENRES.map(g=>`<option value="${g[0]}">${esc(g[1])}</option>`).join('')}</select><label>Brush colour</label><div class="sw">${COLORS.map(c=>`<button style="background:${c}" data-c="${c}" aria-label="Colour ${c}"></button>`).join('')}</div><label for="eb">Body</label><div class="tb">${[['B','**','**'],['I','*','*'],['H','\n## ',''],['❝','\n> ',''],['•','\n- ',''],['Mark','==','=='],['Link','[','](https://)']].map(([l,a,b])=>`<button data-a="${esc(a)}" data-b="${esc(b)}" title="${l}">${l}</button>`).join('')}</div><textarea class="f" id="eb" placeholder="Start writing… Use ## for subheadings, **bold**, *italic*, > quotes, - lists."></textarea></div><div class="pv pane paper" id="pv"></div><div class="bar"><span id="stat"></span><button class="btn pvt" id="tg">Preview</button>${id&&!isPub&&src?'<button class="btn red" id="dd">Delete draft</button>':''}<button class="btn" id="sd">Save draft</button><button class="btn pri" id="pb">${isPub?'Update post':'Publish'}</button></div></div></div>`;
   mountCanvas();
-  const et=$('#et'),eg=$('#eg'),eb=$('#eb');et.value=d.title;eg.value=d.tags.join(', ');eb.value=d.body;
+  const et=$('#et'),eg=$('#eg'),eb=$('#eb'),eG=$('#eG');eG.value=gOf(d);eG.addEventListener('change',()=>{d.genre=eG.value});et.value=d.title;eg.value=d.tags.join(', ');eb.value=d.body;
   const sync=()=>{d.title=et.value;d.body=eb.value;d.tags=eg.value.split(',').map(s=>s.trim().replace(/^#/,'')).filter(Boolean);
     $('#pv').innerHTML=`${stroke(d.color)}<h1>${esc(d.title||'Untitled')}</h1><div class="prose">${md(d.body)||'<p style="color:var(--soft)">Your preview appears here.</p>'}</div>`;
     $('#stat').textContent=words(d.body)+' words · '+mins(d.body)+' min read';
@@ -322,10 +434,11 @@ function settings(){
 }
 
 function route(){nav();const h=location.hash.slice(1);
+  if(!h.startsWith('p-')&&!h.startsWith('write'))st.genre=h.startsWith('genre-')?h.slice(6):'';
   if(h.startsWith('p-'))post(h.slice(2));else if(st.edit&&h==='write')editor(null);else if(st.edit&&h.startsWith('write-'))editor(h.slice(6));else home()}
 let lastView='';
 function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY,qa=document.activeElement?.id==='q'?$('#q').selectionStart:null;route();if(!/^#(p-|write)/.test(h))scrollTo(0,y);if(qa!==null){const n=$('#q');if(n){n.focus();n.setSelectionRange(qa,qa)}}}
-addEventListener('hashchange',()=>{lastView='';refresh();if(!/^#(p-|write)/.test(location.hash))scrollTo(0,0)});
+addEventListener('hashchange',()=>{lastView='';refresh();const h=location.hash;if(/^#(genre-|all$)/.test(h)){const t=$('#stories');if(t)scrollTo(0,t.getBoundingClientRect().top+scrollY-20)}else if(!/^#(p-|write)/.test(h))scrollTo(0,0)});
 
 const LK='blog-local-v1',KK='blog-google-token';
 const tokenExp=t=>{try{return JSON.parse(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).exp*1000}catch(e){return 0}};
