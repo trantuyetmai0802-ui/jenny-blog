@@ -37,6 +37,11 @@ Mở trang, kéo xuống cuối bấm **Sign in** → **Sign in with Google** �
 
 Phiên đăng nhập Google kéo dài khoảng 1 giờ. Nếu hết hạn khi đang viết, nội dung vẫn được giữ trong trình duyệt — chỉ cần đăng nhập lại rồi bấm lưu.
 
+## Bài review sách tự động mỗi ngày
+- Bài sách nằm trong `public/books/posts.json`. Tác vụ định kỳ của Claude thêm 1 bài mỗi sáng theo hướng dẫn trong `AUTOMATION.md` rồi đẩy lên GitHub; Netlify tự đăng.
+- Trên trang, bài sách có ảnh bìa và nút **Get the book on Amazon**. Bạn sửa/xóa bài sách ngay trên blog như bài thường.
+- **Amazon affiliate:** khi đã có mã Associates (dạng `tenban-20`), thêm biến `AMAZON_TAG` trong Netlify (Keys and secrets) rồi deploy lại. Mọi nút mua sẽ tự gắn mã, và dòng công bố bắt buộc "As an Amazon Associate I earn from qualifying purchases." tự hiện.
+
 ## Cách deploy khác: Netlify CLI
 ```
 npm install

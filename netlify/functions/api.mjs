@@ -47,6 +47,29 @@ async function check(req) {
   }
 }
 
+const COVER = /^https:\/\/covers\.openlibrary\.org\/[\w\/.-]+$/;
+const cleanBook = (b) =>
+  b && typeof b === "object"
+    ? {
+        title: String(b.title || "").slice(0, 200),
+        author: String(b.author || "").slice(0, 200),
+        isbn10: /^[0-9X]{10}$/.test(b.isbn10 || "") ? b.isbn10 : "",
+        isbn13: /^97[89][0-9]{10}$/.test(b.isbn13 || "") ? b.isbn13 : "",
+        cover: COVER.test(b.cover || "") ? b.cover : "",
+      }
+    : undefined;
+
+// Book posts written by the daily task live in the repo at /books/posts.json.
+// Posts in Blobs (written or edited on the site) win over them by id; "hidden" ids are deleted ones.
+async function autoPosts(req) {
+  try {
+    const r = await fetch(new URL("/books/posts.json", req.url), { headers: { "cache-control": "no-cache" } });
+    return r.ok ? await r.json() : [];
+  } catch {
+    return [];
+  }
+}
+
 const clean = (p) => ({
   id: String(p.id || "").slice(0, 60),
   title: String(p.title || "").slice(0, 300),
@@ -55,6 +78,7 @@ const clean = (p) => ({
   color: /^#[0-9a-fA-F]{6}$/.test(p.color || "") ? p.color : "#3d5a95",
   date: Number(p.date) || undefined,
   updated: Number(p.updated) || Date.now(),
+  book: cleanBook(p.book),
 });
 
 export default async (req) => {
@@ -70,7 +94,8 @@ export default async (req) => {
     return v || [];
   };
 
-  if (res === "config" && m === "GET") return json({ clientId: process.env.GOOGLE_CLIENT_ID || null });
+  if (res === "config" && m === "GET")
+    return json({ clientId: process.env.GOOGLE_CLIENT_ID || null, amazonTag: process.env.AMAZON_TAG || null });
 
   if (res === "login" && m === "POST") {
     if (!configured()) return json({ error: "not configured" }, 503);
@@ -79,7 +104,12 @@ export default async (req) => {
   }
 
   if (res === "site" && m === "GET") return json((await store.get("site", { type: "json" })) || null);
-  if (res === "posts" && m === "GET" && !id) return json(await load("posts"));
+  if (res === "posts" && m === "GET" && !id) {
+    const [own, auto, hidden] = await Promise.all([load("posts"), autoPosts(req), load("hidden")]);
+    const ids = new Set(own.map((p) => p.id));
+    const hide = new Set(hidden);
+    return json([...own, ...auto.filter((p) => p && p.id && !ids.has(p.id) && !hide.has(p.id)).map(clean)]);
+  }
 
   // everything below changes data or reads drafts
   if (!configured()) return json({ error: "not configured" }, 503);
@@ -106,10 +136,18 @@ export default async (req) => {
       const p = clean({ ...(await req.json()), id });
       if (res === "posts" && !p.date) p.date = Date.now();
       await store.setJSON(res, [p, ...rest]);
+      if (res === "posts") {
+        const hidden = await load("hidden");
+        if (hidden.includes(id)) await store.setJSON("hidden", hidden.filter((h) => h !== id));
+      }
       return json(p);
     }
     if (m === "DELETE") {
       await store.setJSON(res, rest);
+      if (res === "posts") {
+        const hidden = await load("hidden");
+        if (!hidden.includes(id)) await store.setJSON("hidden", [...hidden, id]);
+      }
       return new Response(null, { status: 204 });
     }
   }

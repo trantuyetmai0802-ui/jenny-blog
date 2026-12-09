@@ -132,11 +132,20 @@ textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
 .dl{border-radius:8px;padding:26px;width:min(440px,100%)}
 .dl h3{font:italic 800 26px Fraunces,serif;margin:0 0 12px}
 .dl .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:8px}
+/* book reviews */
+.cvr{float:right;width:84px;margin:0 0 8px 14px;border-radius:3px;box-shadow:3px 4px 0 rgba(26,36,64,.3);background:#d9cfb4;aspect-ratio:2/3;object-fit:cover}
+.feat .cvr{width:104px}
+.bk{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;margin:26px 0;padding:20px;border:1.5px dashed rgba(28,34,64,.25);border-radius:10px;background:rgba(255,255,255,.3)}
+.bk img{width:100%;border-radius:3px;box-shadow:4px 5px 0 rgba(26,36,64,.3);aspect-ratio:2/3;object-fit:cover;background:#d9cfb4}
+.bk h3{font:italic 800 24px/1.15 Fraunces,serif;margin:0 0 4px}.bk .by{color:var(--soft);margin:0 0 14px}
+.bk small{display:block;margin-top:10px;color:var(--soft);font-size:12.5px}
+.disc{font-size:12.5px;opacity:.7;padding-bottom:20px}
+@media(max-width:560px){.bk{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px}.bk h3{font-size:19px}}
 footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px;align-items:center}
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
-<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> Painted in thick strokes · <span id="count"></span><a href="#" id="authB" style="margin-left:auto;opacity:.8">Sign in</a></div></footer>
+<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> Painted in thick strokes · <span id="count"></span><a href="#" id="authB" style="margin-left:auto;opacity:.8">Sign in</a></div><div class="wrap disc" id="disc" hidden></div></footer>
 
 <script>
 {
@@ -149,6 +158,14 @@ const fmt=ms=>new Date(ms).toLocaleDateString('en-US',{day:'numeric',month:'long
 const words=t=>(t.trim().match(/\S+/g)||[]).length;
 const mins=t=>Math.max(1,Math.round(words(t)/220));
 const stroke=c=>`<svg class="stroke" viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><path d="M6 12 C70 5 150 17 220 9 S285 12 294 10" stroke="${esc(c)}" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#rough)"/></svg>`;
+
+const amazon=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';
+  if(b.isbn10)return'https://www.amazon.com/dp/'+b.isbn10+(tag?'?'+tag:'');
+  const k=b.isbn13||(b.title+' '+b.author);return'https://www.amazon.com/s?k='+encodeURIComponent(k)+(tag?'&'+tag:'')};
+const okCover=u=>/^https:\/\/covers\.openlibrary\.org\//.test(u||'');
+const cvr=(b,alt)=>b&&okCover(b.cover)?`<img class="cvr" src="${esc(b.cover)}" alt="Cover of ${esc(b.title)}" loading="lazy" onerror="this.remove()">`:'';
+const buy=(b,label)=>`<a class="btn pri" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${label||'Get the book on Amazon'} →</a>`;
+const bookBox=p=>!p.book?'':`<aside class="bk">${okCover(p.book.cover)?`<img src="${esc(p.book.cover)}" alt="Cover of ${esc(p.book.title)}" onerror="this.style.visibility='hidden'">`:'<span></span>'}<div><h3>${esc(p.book.title)}</h3><p class="by">by ${esc(p.book.author)}</p>${buy(p.book)}${st.amazonTag?'<small>As an Amazon Associate I earn from qualifying purchases.</small>':''}</div></aside>`;
 
 /* ---------- the painting ---------- */
 function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
@@ -236,20 +253,20 @@ function nav(){
   let h='<a class="btn" href="#home">Home</a>';
   if(st.edit)h+='<button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);
-  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');const ab=$('#authB');if(ab){ab.textContent=st.edit?'Sign out':'Sign in';ab.hidden=!st.api}
+  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent=(st.amazonTag?'As an Amazon Associate I earn from qualifying purchases. ':'')+'Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.edit?'Sign out':'Sign in';ab.hidden=!st.api}
 }
 
 function home(){
   const tags=[...new Set(st.posts.flatMap(p=>p.tags||[]))];const q=st.q.toLowerCase();
   const list=st.posts.filter(p=>(!st.tag||(p.tags||[]).includes(st.tag))&&(!q||(p.title+' '+p.body).toLowerCase().includes(q)));
   const top=st.posts[0];
-  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}<div class="k">Latest · ${fmt(top.date)}</div><h2><a href="#p-${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="#p-${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
+  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book)}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="#p-${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="#p-${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
   let h=hero('',`<div class="wrap cov"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${feat}</div>`)+'<div class="wrap">';
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
     h+=`<h3 class="h3">All stories</h3><div class="tools"><input id="q" type="search" placeholder="Search posts…" value="${esc(st.q)}" aria-label="Search"></div><div class="tools">${['',...tags].map(t=>`<button class="chip${st.tag===t?' on':''}" data-t="${esc(t)}">${t?'#'+esc(t):'All'}</button>`).join('')}</div>`;
-    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}<div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,140))}</p><div class="meta">${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
+    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book)}<div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,140))}</p><div class="meta">${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
   h+='</div>';$('#view').innerHTML=h;mountCanvas();
   const qi=$('#q');if(qi)qi.addEventListener('input',e=>{st.q=e.target.value;lastView='';refresh()});
@@ -260,7 +277,7 @@ function post(id){
   const i=st.posts.findIndex(p=>p.id===id),p=st.posts[i];
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1];
-  $('#view').innerHTML=hero('small','')+`<article class="post paper">${stroke(p.color||'#3d5a95')}<h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span>${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div><div class="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}<nav class="pn">${pv?`<a href="#p-${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#p-${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>`;
+  $('#view').innerHTML=hero('small','')+`<article class="post paper">${stroke(p.color||'#3d5a95')}<h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span>${(p.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div>${bookBox(p)}<div class="prose">${md(p.body)}</div>${p.book?`<div style="margin-top:28px">${buy(p.book,'Read the full book')}</div>`:''}${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}<nav class="pn">${pv?`<a href="#p-${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#p-${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>`;
   mountCanvas();
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
@@ -360,7 +377,7 @@ function signOut(){try{google.accounts.id.disableAutoSelect()}catch(e){}KEY='';t
 document.addEventListener('click',e=>{if(e.target.closest('#authB')){e.preventDefault();st.edit?signOut():signIn()}});
 
 (async()=>{
-  try{CLIENT=(await api('config')).clientId;st.api=true}catch(e){st.api=false}
+  try{const cf=await api('config');CLIENT=cf.clientId;st.amazonTag=cf.amazonTag||'';st.api=true}catch(e){st.api=false}
   if(!st.api){const L=local();st.posts=sortP(Object.values(L.posts));st.drafts=sortP(Object.values(L.drafts));if(L.site)st.site=L.site;
     st.edit=true;st.loaded=true;note('Preview mode: no server found, posts are saved in this browser only.');lastView='';refresh();return}
   st.edit=!!KEY;
