@@ -25,11 +25,12 @@ so they understand why it matters and want to read the whole thing (the site sho
    - if there is no cover id: `https://covers.openlibrary.org/b/isbn/<isbn13>-L.jpg`
    - if the ISBN can't be verified after 3 tries, choose a different book.
    (Do not use openlibrary.org/search.json — it is blocked for automated fetches.)
-4. Write the post in **English**, 350–600 words (short and punchy), Markdown, with exactly this shape
+4. Write the post in **English**, about 400 words (380–480), Markdown, with exactly this shape
    (the site turns these headings into styled cards, so keep the wording of the headings):
    - 1 short hook paragraph (the problem the book solves)
    - `## The book in one sentence`
    - 4–6 sections `## Lesson N: <idea>` numbered 1, 2, 3… — each explains one key idea and how to apply it
+   - `## Try this today` — 4–5 bullets, each starting with a **bold action** followed by one practical sentence
    - `## Who should read it`
    - `## The takeaway` — why the full book is worth reading
    - optionally end with one `> ` line nudging the reader to the full book
