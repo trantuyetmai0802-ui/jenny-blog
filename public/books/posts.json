@@ -1,5 +1,27 @@
 [
  {
+  "id": "book-20261210-autobiography-of-benjamin-franklin",
+  "title": "The Autobiography of Benjamin Franklin: 5 Lessons on Building Character and a Useful Life",
+  "tags": [
+   "books",
+   "history",
+   "self-improvement",
+   "habits"
+  ],
+  "color": "#5b7458",
+  "genre": "history-biography",
+  "date": 1796860409875,
+  "updated": 1796860409875,
+  "body": "Most of us want to become better people, but we rarely have a plan for it. Benjamin Franklin did. *The Autobiography of Benjamin Franklin*, tells how a runaway printer's apprentice turned himself into a successful businessman, inventor, civic builder and statesman, and it shows the habits behind that climb.\n\n## The book in one sentence\n\nCharacter and success can be built deliberately, through daily habits, useful work and steady self-examination.\n\n## Lesson 1: Treat self-improvement as a project\n\nFranklin famously chose thirteen virtues, including temperance, order, frugality, industry and humility, and focused on one each week, marking his slips in a small notebook. He never reached perfection, but believed the attempt made him better. The lesson: pick one trait at a time and track it.\n\n## Lesson 2: Give your day a structure\n\nHe planned his hours around a simple routine and began each morning by asking what good he would do that day, then reviewed what he had done each evening. Order was the virtue he found hardest.\n\n## Lesson 3: Teach yourself relentlessly\n\nWith only about two years of schooling, Franklin educated himself by reading constantly and practising writing, rebuilding essays he admired from his own notes and comparing the results. Deliberate practice became his path to becoming one of the clearest writers of his age.\n\n## Lesson 4: Build with other people\n\nHe formed the Junto, a club of tradesmen who met to discuss ideas and help one another, and from that circle came projects such as a subscription library. He often presented his plans as the work of a group of friends, because ideas spread faster when others share the credit.\n\n## Lesson 5: Persuade with modesty\n\nAs a young man he loved winning arguments. He later dropped blunt contradiction and phrases of certainty, offering opinions more tentatively instead. He found people listened far more readily, and his proposals were adopted more often.\n\n## Try this today\n\n- **Pick one virtue** to focus on this week and write it at the top of a page.\n- **Ask a morning question** about what good you will do today, and answer it in one line.\n- **Review your evening** for two minutes, noting one win and one slip.\n- **Rewrite a passage** you admire from memory, then compare it with the original.\n- **Soften one opinion** in your next disagreement by saying \"it seems to me\" instead of \"obviously\".\n\n## Who should read it\n\nAnyone interested in self-improvement, early American history, or how an ordinary start can lead to an extraordinary life.\n\n## The takeaway\n\nThe book is short, candid and often funny. Reading it in full shows the man behind the virtues chart, with his practical wisdom and his contradictions.\n\n> Spend a few evenings with Franklin and you may come away with a plan of your own.",
+  "book": {
+   "title": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "isbn10": "0486290735",
+   "isbn13": "9780486290737",
+   "cover": "https://covers.openlibrary.org/b/id/8598330-L.jpg"
+  }
+ },
+ {
   "id": "book-20261209-atomic-habits",
   "title": "Atomic Habits: 5 Lessons on Building Habits That Actually Stick",
   "tags": [
