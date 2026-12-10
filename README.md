@@ -1,4 +1,4 @@
-# Jenny Tran's Notebook — blog trên Netlify
+# 5lessonbybook — blog tóm tắt sách trên Netlify
 
 ## Cấu trúc
 - `public/index.html` — toàn bộ giao diện blog (tranh cánh đồng lúa mì, danh sách bài, trang đọc, trình soạn thảo).
@@ -51,3 +51,12 @@ npx netlify-cli deploy --build --prod
 
 ## Tên miền riêng
 Netlify: **Domain management → Add a domain**. Nhớ thêm tên miền đó vào **Authorized JavaScript origins** ở Google (Bước 2.5).
+
+
+## Google (SEO)
+- Mỗi bài có địa chỉ riêng `/book/<id>`, được máy chủ dựng sẵn tiêu đề, mô tả, ảnh bìa và nội dung (hàm `netlify/functions/pages.mjs`), nên Google đọc được.
+- `/sitemap.xml` tự liệt kê mọi bài đã đến ngày đăng; `/robots.txt` trỏ tới sitemap.
+- Xác minh với Google Search Console: chọn cách **HTML tag**, chép phần `content="..."` vào biến `GOOGLE_SITE_VERIFICATION` trên Netlify, deploy lại, rồi bấm Verify và gửi sitemap.
+
+## Lưu ý credits Netlify (gói Free)
+Mỗi lần đẩy lên nhánh `main` = 1 production deploy = 15 credits; gói Free có 300 credits/tháng (~20 deploy). Tác vụ hằng tháng làm việc trên nhánh riêng và chỉ cập nhật `main` một lần. Hạn chế sửa lẻ tẻ nhiều lần trong tháng.
