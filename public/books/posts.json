@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20270114-hard-thing-about-hard-things",
+  "title": "The Hard Thing About Hard Things: 5 Lessons on Leading Through Struggle",
+  "tags": [
+   "books",
+   "business",
+   "leadership",
+   "startups"
+  ],
+  "color": "#c98a4b",
+  "genre": "business",
+  "date": 1799881200000,
+  "updated": 1799881200000,
+  "body": "Business books often make leadership sound simple, offering neat frameworks and success stories. Ben Horowitz, a founder turned venture capitalist, describes what it really feels like when things go wrong. *The Hard Thing About Hard Things* draws on his experience leading Loudcloud and Opsware through crises that nearly destroyed the company.\n\n## The book in one sentence\n\nThere are no easy recipes for the hardest leadership problems, but honesty, care for people and the ability to keep going through the struggle make all the difference.\n\n## Lesson 1: The struggle is normal\n\nHorowitz describes \"the struggle,\" the moments when everything seems to be failing and nobody can help. Every leader faces it. Recognizing it as part of the journey can help you keep going instead of giving up.\n\n## Lesson 2: Tell it like it is\n\nHorowitz argues that leaders build trust by sharing bad news honestly. Hiding problems makes them worse and prevents people from helping. Transparency allows the whole team to work on solutions.\n\n## Lesson 3: Take care of people first\n\nHorowitz says companies should take care of the people, the products and the profits, in that order. A good place to work helps people do their best and stay through hard times.\n\n## Lesson 4: Handle hard decisions properly\n\nWhen layoffs or firings are necessary, Horowitz insists on acting quickly, explaining the reasons clearly and having managers deliver the news themselves. Doing difficult things with respect preserves trust.\n\n## Lesson 5: Know whether you are at war or at peace\n\nHorowitz distinguishes between a \"peacetime\" leader, who focuses on growth and process, and a \"wartime\" leader, who acts decisively in a crisis. Good leaders recognize which situation they face and adapt.\n\n## Try this today\n\n- **Share one honest update** with your team, including bad news.\n- **Write down your current struggle** and one step forward.\n- **Ask how your team is doing** and listen to their concerns.\n- **Review a delayed decision** and decide whether to act now.\n- **Identify your mode** as wartime or peacetime and adjust your focus.\n\n## Who should read it\n\nFounders, executives, managers and anyone leading through uncertainty, as well as readers who want an honest look at startup life.\n\n## The takeaway\n\nThe full book is candid, funny and packed with practical advice on hiring, training, managing executives and handling your own psychology as a leader. It is a reassuring companion for anyone facing tough decisions.\n\n> Read it when things get hard and you'll know you are not alone.",
+  "book": {
+   "title": "The Hard Thing About Hard Things",
+   "author": "Ben Horowitz",
+   "isbn10": "0062273205",
+   "isbn13": "9780062273208",
+   "cover": "https://covers.openlibrary.org/b/id/15051998-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270113-team-of-rivals",
+  "title": "Team of Rivals: 5 Lessons on Leadership from Abraham Lincoln",
+  "tags": [
+   "books",
+   "history",
+   "leadership",
+   "biography"
+  ],
+  "color": "#b8553f",
+  "genre": "history-biography",
+  "date": 1799794800000,
+  "updated": 1799794800000,
+  "body": "When Abraham Lincoln won the presidency in 1860, he did something surprising: he invited the men he had defeated for the Republican nomination to join his cabinet. Historian Doris Kearns Goodwin's *Team of Rivals* tells how Lincoln turned these proud competitors into colleagues and led the nation through the Civil War.\n\n## The book in one sentence\n\nLincoln's leadership succeeded because of his emotional intelligence, generosity and political skill, which allowed him to unite rivals around a shared purpose.\n\n## Lesson 1: Surround yourself with strong people\n\nLincoln appointed William Seward, Salmon Chase and Edward Bates, all more experienced and better known than he was. He believed the country needed their talents. Strong leaders aren't threatened by capable people.\n\n## Lesson 2: Put purpose above ego\n\nLincoln could have nursed grudges. Instead, he even appointed Edwin Stanton, who had once treated him rudely, as Secretary of War because Stanton was the right man for the job. He focused on what the nation needed.\n\n## Lesson 3: Share credit and take blame\n\nGoodwin shows how Lincoln shared credit for successes and accepted responsibility for failures. This built loyalty among colleagues who might otherwise have worked against him.\n\n## Lesson 4: Control your anger\n\nWhen upset, Lincoln sometimes wrote angry letters and then never sent them. This simple habit allowed him to express feelings without damaging relationships. Patience and self-control were among his greatest strengths.\n\n## Lesson 5: Use humor and timing\n\nLincoln relieved tension with stories and humor, and he had a keen sense of timing, waiting for the right moment to make major decisions like the Emancipation Proclamation. Good leaders read the moment carefully.\n\n## Try this today\n\n- **Invite a strong critic** to share their view on a project.\n- **Give credit publicly** to someone who helped you succeed.\n- **Write an unsent letter** when you are angry, and wait before responding.\n- **Choose the right person** for a task even if they aren't your favorite.\n- **Use a story or humor** to ease tension in a difficult discussion.\n\n## Who should read it\n\nLeaders, managers, history enthusiasts and anyone interested in how character shapes leadership in times of crisis.\n\n## The takeaway\n\nThe full book weaves together the lives of Lincoln and his rivals, offering a rich portrait of politics, friendship and leadership. It is long but absorbing, and its lessons remain relevant to any team.\n\n> Read it and learn how a great leader turned rivals into allies.",
+  "book": {
+   "title": "Team of Rivals",
+   "author": "Doris Kearns Goodwin",
+   "isbn10": "0743270754",
+   "isbn13": "9780743270755",
+   "cover": "https://covers.openlibrary.org/b/id/12002235-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270112-silent-spring",
+  "title": "Silent Spring: 5 Lessons on Science, Nature and Responsibility",
+  "tags": [
+   "books",
+   "science",
+   "environment",
+   "nature"
+  ],
+  "color": "#5b7458",
+  "genre": "science",
+  "date": 1799708400000,
+  "updated": 1799708400000,
+  "body": "Imagine a spring morning without birdsong. Rachel Carson opens *Silent Spring* with a fable about a town where nature has fallen silent. Published in 1962, her book exposed the dangers of widespread pesticide use and is often credited with helping launch the modern environmental movement.\n\n## The book in one sentence\n\nChemicals sprayed carelessly into the environment can travel through ecosystems and harm wildlife and people, so we must use science wisely and respect nature's connections.\n\n## Lesson 1: Everything is connected\n\nCarson shows how chemicals sprayed on crops or forests enter soil, water, plants and animals. Nature is a web of relationships, and harming one part can affect many others. Think about the wider consequences of actions.\n\n## Lesson 2: Toxins can build up\n\nSome pesticides, like DDT, persist in the environment and accumulate in living things. As animals eat other animals, concentrations can increase along the food chain, affecting birds, fish and other wildlife.\n\n## Lesson 3: Short-term fixes can backfire\n\nCarson explains that heavy spraying can kill beneficial insects and that pests can become resistant to chemicals. She encouraged more careful methods, including biological controls that work with nature.\n\n## Lesson 4: The public has a right to know\n\nCarson argued that people should understand the risks of chemicals used around them. She criticized the lack of public information and called for careful testing before widespread use.\n\n## Lesson 5: Courage can change policy\n\nCarson faced fierce criticism from parts of the chemical industry, yet she grounded her arguments in research. Her work prompted public debate and government review of pesticide policy. One well-researched voice can make a difference.\n\n## Try this today\n\n- **Read the label** on one household or garden chemical and follow its safety guidance.\n- **Learn about one local species** of bird or insect and how it is protected.\n- **Try a natural alternative** for a small garden or household pest problem.\n- **Ask a question** about how a product you use affects the environment.\n- **Spend time outdoors** and notice the connections between plants and animals.\n\n## Who should read it\n\nEnvironmentally minded readers, students of science and history, gardeners and anyone curious about how one book helped change public attitudes.\n\n## The takeaway\n\nThe full book is both scientific and lyrical, filled with detailed examples of how chemicals affected ecosystems. Reading it today shows the power of clear writing and careful evidence to shape the world.\n\n> Read *Silent Spring* and listen more closely to the birds outside your window.",
+  "book": {
+   "title": "Silent Spring",
+   "author": "Rachel Carson",
+   "isbn10": "0618249060",
+   "isbn13": "9780618249060",
+   "cover": "https://covers.openlibrary.org/b/id/15265348-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270111-indistractable",
+  "title": "Indistractable: 5 Lessons on Controlling Your Attention",
+  "tags": [
+   "books",
+   "productivity",
+   "focus",
+   "technology"
+  ],
+  "color": "#d1a948",
+  "genre": "productivity",
+  "date": 1799622000000,
+  "updated": 1799622000000,
+  "body": "It's easy to blame phones and apps for our distraction. Nir Eyal, who previously wrote about how products form habits, argues that technology is only part of the problem. In *Indistractable*, he explains why we get distracted and offers a practical model for keeping our promises to ourselves.\n\n## The book in one sentence\n\nDistraction starts with uncomfortable feelings inside us, so becoming indistractable means managing those feelings, planning our time and reducing unhelpful triggers.\n\n## Lesson 1: Traction versus distraction\n\nEyal defines traction as any action that moves you toward what you want, and distraction as anything that pulls you away. The same activity, such as checking social media, can be either depending on whether you planned it.\n\n## Lesson 2: Master internal triggers\n\nMost distraction is an attempt to escape discomfort such as boredom, anxiety or uncertainty. Eyal suggests noticing the feeling, writing it down and waiting ten minutes before giving in. Often the urge passes.\n\n## Lesson 3: Make time for traction\n\nYou can't call something a distraction unless you know what it distracted you from. Eyal recommends timeboxing your calendar according to your values, including time for yourself, your relationships and your work.\n\n## Lesson 4: Hack back external triggers\n\nNotifications, emails and interruptions demand attention. Ask whether each trigger serves you, then turn off alerts, organize your phone and signal to colleagues when you need focus.\n\n## Lesson 5: Prevent distraction with pacts\n\nPrecommitments help you stick to plans. Eyal describes effort pacts that make distraction harder, price pacts that attach a cost to quitting and identity pacts that shape how you see yourself, such as declaring yourself \"indistractable.\"\n\n## Try this today\n\n- **Write down the feeling** you notice before reaching for a distraction.\n- **Use the ten-minute rule** before giving in to an urge.\n- **Timebox tomorrow** with specific blocks for work, relationships and yourself.\n- **Turn off non-essential notifications** on your phone.\n- **Make one effort pact**, such as leaving your phone in another room while you work.\n\n## Who should read it\n\nKnowledge workers, students, parents worried about technology at home and anyone who wants to regain control of their attention.\n\n## The takeaway\n\nThe full book also covers creating distraction-free workplaces and raising children who can manage technology. It avoids blaming technology entirely and instead gives readers tools to take responsibility for their attention.\n\n> Read it and reclaim the hours that quietly slip away each day.",
+  "book": {
+   "title": "Indistractable",
+   "author": "Nir Eyal",
+   "isbn10": "194883653X",
+   "isbn13": "9781948836531",
+   "cover": "https://covers.openlibrary.org/b/id/9129784-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270110-radical-candor",
+  "title": "Radical Candor: 5 Lessons on Feedback That Is Kind and Clear",
+  "tags": [
+   "books",
+   "communication",
+   "feedback",
+   "leadership"
+  ],
+  "color": "#3d5a95",
+  "genre": "communication",
+  "date": 1799535600000,
+  "updated": 1799535600000,
+  "body": "Most of us were taught that if we can't say something nice, we shouldn't say anything at all. For managers, that advice can be disastrous. Kim Scott, who worked in leadership roles at Google and Apple, wrote *Radical Candor* to show how to give honest feedback while showing real care.\n\n## The book in one sentence\n\nGreat bosses care personally about their people and challenge them directly, creating trust and helping everyone do the best work of their lives.\n\n## Lesson 1: Care personally and challenge directly\n\nScott maps feedback on two dimensions: how much you care about the person and how willing you are to challenge them. Radical Candor combines both. It means telling people the truth because you want them to succeed.\n\n## Lesson 2: Avoid ruinous empathy\n\nWhen we care but don't challenge, we fall into \"ruinous empathy,\" staying silent to avoid hurt feelings. Scott argues this is the most common mistake, and it denies people the chance to improve.\n\n## Lesson 3: Recognize the other traps\n\nChallenging without caring becomes \"obnoxious aggression,\" while neither caring nor challenging leads to \"manipulative insincerity,\" such as fake praise or backstabbing. Notice which trap you drift into under stress.\n\n## Lesson 4: Ask for feedback first\n\nScott recommends that leaders start by inviting criticism of themselves. Ask a specific question, wait through the awkward silence and reward candor when you receive it. This shows that honest feedback is welcome.\n\n## Lesson 5: Make feedback humble, helpful and immediate\n\nGood feedback is delivered quickly, in person when possible, and focuses on the situation rather than the person's character. Scott suggests praising in public and criticizing in private, and making praise as specific as criticism.\n\n## Try this today\n\n- **Ask one colleague** what you could do or stop doing to make working with you easier.\n- **Give specific praise** that names exactly what someone did well.\n- **Share one piece of feedback** you have been avoiding, privately and kindly.\n- **Notice your default trap**, such as silence or harshness, during a difficult moment.\n- **Have a career conversation** with a team member about their goals.\n\n## Who should read it\n\nManagers, team leaders, founders and anyone who finds it hard to give or receive honest feedback.\n\n## The takeaway\n\nThe full book also covers building teams, guiding career growth and running effective meetings, with many stories from Scott's experience. It offers a practical, humane approach to leadership that works in offices and beyond.\n\n> Read it and your next feedback conversation may feel more caring and more useful.",
+  "book": {
+   "title": "Radical Candor",
+   "author": "Kim Scott",
+   "isbn10": "1529038340",
+   "isbn13": "9781529038347",
+   "cover": "https://covers.openlibrary.org/b/isbn/9781529038347-L.jpg"
+  }
+ },
+ {
   "id": "book-20270109-random-walk-down-wall-street",
   "title": "A Random Walk Down Wall Street: 5 Lessons on Investing Without Guesswork",
   "tags": [
