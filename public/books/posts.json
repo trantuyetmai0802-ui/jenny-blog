@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20261225-daring-greatly",
+  "title": "Daring Greatly: 5 Lessons on the Courage to Be Vulnerable",
+  "tags": [
+   "books",
+   "self-improvement",
+   "courage",
+   "vulnerability"
+  ],
+  "color": "#c98a4b",
+  "genre": "self-improvement",
+  "date": 1798153200000,
+  "updated": 1798153200000,
+  "body": "Many of us protect ourselves by hiding our true feelings, avoiding risks and trying to appear perfect. Researcher Brené Brown argues that this armor keeps us from the very things we want most. In *Daring Greatly*, she shows why vulnerability is not weakness but the source of courage, connection and creativity.\n\n## The book in one sentence\n\nShowing up and letting ourselves be seen, despite uncertainty and the risk of failure, is the path to love, belonging, joy and meaningful work.\n\n## Lesson 1: Vulnerability is courage\n\nBrown defines vulnerability as uncertainty, risk and emotional exposure. Starting a project, sharing an idea or saying \"I love you\" first all require it. The title comes from a Theodore Roosevelt speech about the person who actually enters the arena.\n\n## Lesson 2: Shame thrives in silence\n\nBrown distinguishes shame, \"I am bad,\" from guilt, \"I did something bad.\" Guilt can motivate change, while shame tends to make people hide or lash out. Talking about shame with someone we trust reduces its power.\n\n## Lesson 3: Notice your armor\n\nPeople protect themselves with perfectionism, numbing and what Brown calls \"foreboding joy,\" the habit of imagining disaster when things are going well. Brown suggests practising gratitude in those moments instead.\n\n## Lesson 4: Challenge the culture of \"never enough\"\n\nBrown describes a sense of scarcity: never good enough, safe enough or successful enough. Recognizing this mindset helps us replace comparison with a sense of worthiness, the belief that we are enough as we are.\n\n## Lesson 5: Lead and parent with openness\n\nBrown applies her ideas to families, schools and workplaces. Leaders and parents who admit mistakes and welcome feedback create environments where others can take healthy risks and learn.\n\n## Try this today\n\n- **Share one honest feeling** with someone you trust.\n- **Notice your armor** and name one way you protect yourself from vulnerability.\n- **Practise gratitude** when you catch yourself bracing for bad news during a happy moment.\n- **Replace a shame statement** like \"I am stupid\" with \"I made a mistake.\"\n- **Take one small creative risk**, such as sharing an idea at work.\n\n## Who should read it\n\nAnyone who struggles with perfectionism, leaders and managers, parents, creative people and readers seeking deeper relationships.\n\n## The takeaway\n\nThe full book draws on Brown's years of interviews and research and offers practical strategies for building shame resilience and wholehearted living. It is warm, personal and encouraging, a good companion for a season of reflection.\n\n> Read it and you may find the courage to show up more fully in the year ahead.",
+  "book": {
+   "title": "Daring Greatly",
+   "author": "Brené Brown",
+   "isbn10": "1592407331",
+   "isbn13": "9781592407330",
+   "cover": "https://covers.openlibrary.org/b/id/14653987-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261224-leonardo-da-vinci",
+  "title": "Leonardo da Vinci: 5 Lessons on Curiosity and Creative Genius",
+  "tags": [
+   "books",
+   "biography",
+   "creativity",
+   "curiosity"
+  ],
+  "color": "#b8553f",
+  "genre": "history-biography",
+  "date": 1798066800000,
+  "updated": 1798066800000,
+  "body": "We often think of genius as a mysterious gift that ordinary people can't share. Biographer Walter Isaacson sees Leonardo da Vinci differently. Drawing on thousands of pages of Leonardo's notebooks, *Leonardo da Vinci* shows that his brilliance came largely from habits anyone can practise: curiosity, observation and imagination.\n\n## The book in one sentence\n\nLeonardo's genius grew from relentless curiosity, careful observation and a willingness to connect art and science in ways no one else did.\n\n## Lesson 1: Be curious for its own sake\n\nLeonardo filled his notebooks with questions and to-do lists, from why the sky is blue to how a woodpecker's tongue works. Many had no practical purpose. Isaacson suggests that this playful curiosity was a central source of his creativity.\n\n## Lesson 2: Learn from experience\n\nBorn outside marriage and with little formal schooling, Leonardo called himself a disciple of experience. He trusted observation and experiment more than ancient authorities. Testing ideas yourself can be more valuable than memorizing what others say.\n\n## Lesson 3: Connect different fields\n\nLeonardo studied anatomy, optics, geology and engineering, and these studies improved his art. His dissections helped him paint more lifelike faces and bodies. Ideas from one field often spark breakthroughs in another.\n\n## Lesson 4: Observe details closely\n\nHe studied the movement of water, the flight of birds and the way light falls on objects. Paying close attention to details gave his paintings their depth and realism. Seeing carefully is a skill that improves with practice.\n\n## Lesson 5: Perfectionism has two sides\n\nLeonardo left many projects unfinished and kept refining others, like the *Mona Lisa*, for years. Isaacson treats this as both a flaw and part of his genius. Know when to keep refining and when to deliver.\n\n## Try this today\n\n- **Write a list of questions** you're curious about, even if they seem useless.\n- **Observe something ordinary**, such as clouds or a flowing tap, and sketch or describe it.\n- **Learn a little** about a subject far from your work.\n- **Test an assumption** through your own small experiment.\n- **Keep a notebook** for ideas, sketches and observations.\n\n## Who should read it\n\nArtists, scientists, entrepreneurs, students, creative professionals and anyone who wants to think more broadly and imaginatively.\n\n## The takeaway\n\nThe full book is richly illustrated and examines Leonardo's paintings, inventions and personal life in detail. Isaacson also ends with practical lessons drawn from Leonardo's life, making it inspiring as well as informative.\n\n> Read it and you might start your own notebook of wonderful questions.",
+  "book": {
+   "title": "Leonardo da Vinci",
+   "author": "Walter Isaacson",
+   "isbn10": "1471166767",
+   "isbn13": "9781471166761",
+   "cover": "https://covers.openlibrary.org/b/id/8283870-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261223-your-money-or-your-life",
+  "title": "Your Money or Your Life: 5 Lessons on Spending Your Life Energy Wisely",
+  "tags": [
+   "books",
+   "money",
+   "frugality",
+   "values"
+  ],
+  "color": "#d1a948",
+  "genre": "money",
+  "date": 1797980400000,
+  "updated": 1797980400000,
+  "body": "Many people work longer hours to afford more things, yet feel no happier. Vicki Robin and Joe Dominguez offer a different approach in *Your Money or Your Life*, a classic program for transforming your relationship with money and reaching financial independence.\n\n## The book in one sentence\n\nMoney is something we trade our life energy for, so spending it consciously and in line with our values leads to both financial freedom and a more fulfilling life.\n\n## Lesson 1: Money equals life energy\n\nEvery purchase costs hours of your life spent earning the money. Seeing money as life energy makes every spending decision more meaningful. Ask whether something is worth the hours it took to earn.\n\n## Lesson 2: Calculate your real hourly wage\n\nThe authors suggest subtracting work-related expenses, such as commuting, work clothes and stress-relief spending, from your income, and adding all the extra hours work consumes. The resulting real hourly wage is often much lower than you think.\n\n## Lesson 3: Track every cent\n\nThe program asks you to record all the money that comes in and goes out. Then each month, you evaluate each spending category against three questions: Did it bring fulfillment in proportion to the life energy spent? Was it aligned with my values? How would it change if I didn't need to work for money?\n\n## Lesson 4: Discover what is \"enough\"\n\nThe book describes a fulfillment curve: spending increases happiness up to a point, after which more consumption brings clutter and stress. Finding your point of \"enough\" frees you from endless wanting.\n\n## Lesson 5: Aim for the crossover point\n\nBy reducing expenses and saving the difference, you can build investments that eventually cover your monthly costs. The point where investment income exceeds expenses is financial independence, giving you freedom to choose how to spend your time.\n\n## Try this today\n\n- **Calculate your real hourly wage** using your actual work costs and hours.\n- **Record every expense** for the next seven days.\n- **Ask the three questions** about your largest spending category this month.\n- **Define what \"enough\"** looks like for one area of your life.\n- **Convert one planned purchase** into hours of work before you buy it.\n\n## Who should read it\n\nPeople who feel stuck in the earn-and-spend cycle, those interested in financial independence, and anyone looking for a calmer relationship with money during a spending-heavy season.\n\n## The takeaway\n\nThe full book lays out nine practical steps in detail and includes many stories from readers who transformed their finances. It is both a practical guide and a thoughtful reflection on what truly matters.\n\n> Read it this season and you may give yourself the gift of more freedom.",
+  "book": {
+   "title": "Your Money or Your Life",
+   "author": "Vicki Robin and Joe Dominguez",
+   "isbn10": "0143115766",
+   "isbn13": "9780143115762",
+   "cover": "https://covers.openlibrary.org/b/id/12481752-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261222-cosmos",
+  "title": "Cosmos: 5 Lessons on Our Place in the Universe",
+  "tags": [
+   "books",
+   "science",
+   "space",
+   "curiosity"
+  ],
+  "color": "#5b7458",
+  "genre": "science",
+  "date": 1797894000000,
+  "updated": 1797894000000,
+  "body": "On a clear winter night, the stars can make us feel small and curious at the same time. Astronomer Carl Sagan turned that feeling into a book and television series that inspired generations. *Cosmos* is a journey through space, time and the history of science, written with poetry and wonder.\n\n## The book in one sentence\n\nScience is a way of exploring the universe that reveals our deep connection to the cosmos and our responsibility to protect life on Earth.\n\n## Lesson 1: Science is a way of thinking\n\nSagan presents science not as a collection of facts but as a method: ask questions, test ideas against evidence and remain open to being wrong. He shows how even ancient thinkers used careful reasoning to discover remarkable truths, such as estimating the size of the Earth with shadows and geometry.\n\n## Lesson 2: We are made of star stuff\n\nThe elements in our bodies, including carbon and iron, were forged inside stars long ago. Sagan uses this idea to show that we are not separate from the universe but part of it. That perspective can inspire both humility and wonder.\n\n## Lesson 3: Knowledge can be lost\n\nSagan tells the story of the great library of Alexandria and the scholars who worked there, and laments how much of their knowledge disappeared. Progress is fragile. Cultures must value learning to keep it alive.\n\n## Lesson 4: Other worlds teach us about our own\n\nBy exploring planets like Venus and Mars, Sagan shows how studying other worlds helps us understand Earth's climate and history. The extreme heat of Venus, for example, illustrates how a runaway greenhouse effect can transform a planet.\n\n## Lesson 5: Our survival is our responsibility\n\nWriting during the Cold War, Sagan warned about the dangers of nuclear weapons and environmental damage. He believed science gives us both the power to destroy ourselves and the knowledge to make wiser choices.\n\n## Try this today\n\n- **Look at the night sky** for five minutes and find one planet or constellation.\n- **Ask a big question** about the universe and research one answer.\n- **Test a belief** against the evidence rather than accepting it on authority.\n- **Support learning** by visiting a library or sharing a good science book.\n- **Talk with a child** about the stars and enjoy their questions.\n\n## Who should read it\n\nCurious readers of all ages, space enthusiasts, students and anyone who needs a reminder of how astonishing the universe is.\n\n## The takeaway\n\nThe full book is beautifully written and covers evolution, the history of astronomy, the search for life elsewhere and much more. Decades after publication, its sense of wonder and its call for wisdom still feel urgent.\n\n> Read *Cosmos* and the night sky will never look quite the same.",
+  "book": {
+   "title": "Cosmos",
+   "author": "Carl Sagan",
+   "isbn10": "0349107033",
+   "isbn13": "9780349107035",
+   "cover": "https://covers.openlibrary.org/b/id/15221804-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261221-difficult-conversations",
+  "title": "Difficult Conversations: 5 Lessons on Talking About What Matters Most",
+  "tags": [
+   "books",
+   "communication",
+   "conflict",
+   "relationships"
+  ],
+  "color": "#3d5a95",
+  "genre": "communication",
+  "date": 1797807600000,
+  "updated": 1797807600000,
+  "body": "We all put off certain conversations: asking for a raise, giving hard feedback, raising a sore point with family. When we finally speak, it often goes badly. Douglas Stone, Bruce Patton and Sheila Heen of the Harvard Negotiation Project wrote *Difficult Conversations* to show why these talks are so hard and how to handle them better.\n\n## The book in one sentence\n\nEvery difficult conversation is really three conversations, about what happened, about feelings and about identity, and handling each one with curiosity turns conflict into learning.\n\n## Lesson 1: Stop arguing about who is right\n\nIn the \"What happened?\" conversation, each person believes their version is the truth. The authors suggest exploring how each of you sees the situation instead. Different information and interpretations explain most disagreements.\n\n## Lesson 2: Separate intent from impact\n\nWe tend to assume others meant to hurt us, while judging ourselves by our good intentions. Explain how their actions affected you without claiming to know their motives. Ask about their intentions instead of guessing.\n\n## Lesson 3: Replace blame with contribution\n\nBlame looks backward and makes people defensive. Mapping how everyone contributed to the problem, including yourself, helps you understand it and find a way forward.\n\n## Lesson 4: Feelings are part of the problem\n\nUnspoken emotions leak into tone and words anyway. The authors encourage you to identify your feelings and express them clearly without judging or blaming. Acknowledging the other person's feelings matters just as much.\n\n## Lesson 5: Ground your identity\n\nHard conversations often threaten how we see ourselves: as competent, good or lovable. Accepting that you can make mistakes and still be a good person makes you steadier and less defensive.\n\n## Try this today\n\n- **Describe the \"third story\"** that a neutral observer would tell about the disagreement.\n- **Ask one curious question** about how the other person sees the situation.\n- **Share impact, not accusations**, by saying how something affected you.\n- **Name your own contribution** to a problem before discussing theirs.\n- **Use \"and\" instead of \"but\"** to hold two perspectives at once.\n\n## Who should read it\n\nManagers, couples, parents, teachers, colleagues and anyone heading into a family gathering with something that needs to be said.\n\n## The takeaway\n\nThe full book offers detailed guidance on preparing for a conversation, opening it well, listening and problem-solving together, with many realistic examples. It can make the conversations you dread far less frightening.\n\n> Read it before your next hard talk and you may find it goes better than you feared.",
+  "book": {
+   "title": "Difficult Conversations",
+   "author": "Douglas Stone, Bruce Patton and Sheila Heen",
+   "isbn10": "014028852X",
+   "isbn13": "9780140288520",
+   "cover": "https://covers.openlibrary.org/b/id/100770-L.jpg"
+  }
+ },
+ {
   "id": "book-20261220-why-zebras-dont-get-ulcers",
   "title": "Why Zebras Don't Get Ulcers: 5 Lessons on Stress and Your Health",
   "tags": [
