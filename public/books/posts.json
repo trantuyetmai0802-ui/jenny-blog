@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20270104-einstein",
+  "title": "Einstein: 5 Lessons on Imagination, Rebellion and Discovery",
+  "tags": [
+   "books",
+   "biography",
+   "science",
+   "creativity"
+  ],
+  "color": "#c98a4b",
+  "genre": "history-biography",
+  "date": 1799017200000,
+  "updated": 1799017200000,
+  "body": "Albert Einstein is a symbol of genius, but few know the person behind the famous hair and equations. Walter Isaacson's *Einstein: His Life and Universe* uses letters and archives to show how a rebellious young patent clerk transformed our understanding of space, time and light.\n\n## The book in one sentence\n\nEinstein's breakthroughs came from imagination, curiosity and a willingness to question accepted ideas, qualities that also shaped his politics and personal life.\n\n## Lesson 1: Imagination drives discovery\n\nEinstein used thought experiments, such as imagining what it would be like to ride alongside a beam of light. These mental pictures led to his theory of special relativity. Picturing a problem can be as powerful as calculating it.\n\n## Lesson 2: Question authority\n\nEinstein disliked rote learning and rigid authority. That independence helped him challenge long-held assumptions about absolute time and space. Isaacson connects his scientific creativity with his nonconformist personality.\n\n## Lesson 3: Great work can come from unlikely places\n\nIn 1905, while working at the Swiss patent office, Einstein published papers on light, the motion of particles and relativity that changed physics. You don't need a prestigious position to do important work.\n\n## Lesson 4: Persistence matters\n\nGeneral relativity took Einstein years of difficult work and mathematical struggle. His predictions were confirmed by observations of a solar eclipse in 1919, which made him world famous. Big ideas often require long effort.\n\n## Lesson 5: Even geniuses have blind spots\n\nEinstein helped create quantum theory but later resisted its randomness, spending years searching for a unified theory without success. Isaacson also explores his complicated family life. The lesson is to stay humble about your own certainty.\n\n## Try this today\n\n- **Run a thought experiment** by imagining a problem from an unusual perspective.\n- **Question one assumption** in your work or studies.\n- **Spend time on a hard problem** without expecting quick results.\n- **Do small, focused work** even if your job seems ordinary.\n- **Stay open to new ideas** that challenge your current beliefs.\n\n## Who should read it\n\nScience enthusiasts, students, creative thinkers, history lovers and anyone curious about how great ideas are born.\n\n## The takeaway\n\nThe full book explains the physics clearly without heavy math and covers Einstein's life as a refugee from Nazi Germany, his activism and his reflections on religion and freedom. It is an inspiring portrait of curiosity in action.\n\n> Read it and discover the very human story behind the world's most famous scientist.",
+  "book": {
+   "title": "Einstein: His Life and Universe",
+   "author": "Walter Isaacson",
+   "isbn10": "0786295287",
+   "isbn13": "9780786295289",
+   "cover": "https://covers.openlibrary.org/b/id/1474459-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270103-the-gene",
+  "title": "The Gene: 5 Lessons on the History and Future of Heredity",
+  "tags": [
+   "books",
+   "science",
+   "genetics",
+   "history"
+  ],
+  "color": "#b8553f",
+  "genre": "science",
+  "date": 1798930800000,
+  "updated": 1798930800000,
+  "body": "Genes shape our health, our appearance and in some ways our behavior, yet most of us understand them only vaguely. Physician and writer Siddhartha Mukherjee tells their story in *The Gene: An Intimate History*, combining science, history and his own family's experience with mental illness.\n\n## The book in one sentence\n\nThe idea of the gene, from Mendel's garden to modern genetic engineering, is one of the most powerful in science, bringing great promise and serious ethical responsibility.\n\n## Lesson 1: Heredity is information\n\nMukherjee traces how scientists discovered that traits are passed on through units of information. Gregor Mendel's experiments with pea plants, largely ignored in his lifetime, revealed patterns that later became the foundation of genetics.\n\n## Lesson 2: Discovery is a human story\n\nThe book follows researchers such as Charles Darwin, Thomas Hunt Morgan, Rosalind Franklin, James Watson and Francis Crick. Their rivalries, insights and mistakes show that science advances through collaboration and competition.\n\n## Lesson 3: Knowledge can be misused\n\nMukherjee does not hide the dark history of eugenics, when ideas about heredity were used to justify discrimination, forced sterilization and atrocities. This history is a warning about using science to judge human worth.\n\n## Lesson 4: Genes are not destiny\n\nGenes interact with environment and chance in complex ways. A gene may raise the risk of a condition without guaranteeing it. Understanding this helps us avoid simplistic conclusions about who we are.\n\n## Lesson 5: New powers raise new questions\n\nMukherjee discusses technologies that allow scientists to read and edit genes. He asks what we should do with this power and who should decide. Informed citizens need to take part in these debates.\n\n## Try this today\n\n- **Learn one basic concept**, such as how DNA codes for proteins.\n- **Talk with family** about your shared health history.\n- **Question claims** that a single gene determines complex traits.\n- **Read about one scientist** mentioned in the book.\n- **Think through an ethical question** about gene editing and discuss it with a friend.\n\n## Who should read it\n\nReaders interested in science, medicine and history, students considering biology, and anyone curious about what genes really mean for their lives.\n\n## The takeaway\n\nThe full book is long, but it reads like a narrative and is beautifully written. Mukherjee's personal story adds emotional depth to a scientific history that affects everyone.\n\n> Read it and you'll understand one of the most important ideas of our time.",
+  "book": {
+   "title": "The Gene",
+   "author": "Siddhartha Mukherjee",
+   "isbn10": "147673352X",
+   "isbn13": "9781476733524",
+   "cover": "https://covers.openlibrary.org/b/id/12002334-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270102-getting-to-yes",
+  "title": "Getting to Yes: 5 Lessons on Negotiating Without Giving In",
+  "tags": [
+   "books",
+   "communication",
+   "negotiation",
+   "conflict"
+  ],
+  "color": "#d1a948",
+  "genre": "communication",
+  "date": 1798844400000,
+  "updated": 1798844400000,
+  "body": "We negotiate all the time: with colleagues, clients, landlords and family members. Most people think they must choose between being soft, and getting taken advantage of, or being hard, and damaging relationships. Roger Fisher and William Ury of the Harvard Negotiation Project propose a third way in *Getting to Yes*.\n\n## The book in one sentence\n\nPrincipled negotiation focuses on interests, creative options and fair standards, helping both sides reach wise agreements while preserving relationships.\n\n## Lesson 1: Separate the people from the problem\n\nNegotiations involve emotions, perceptions and communication as well as substance. Treat the other person as a partner tackling a shared problem. Be soft on the people and hard on the problem.\n\n## Lesson 2: Focus on interests, not positions\n\nPositions are what people say they want; interests are why they want it. The authors tell of two people in a library arguing over whether to open a window. By asking why, a librarian found a solution that satisfied both: opening a window in the next room.\n\n## Lesson 3: Invent options for mutual gain\n\nInstead of splitting the difference, brainstorm several possible solutions before deciding. Separate inventing from judging so creativity isn't shut down. Look for ways to make the pie larger.\n\n## Lesson 4: Insist on objective criteria\n\nWhen interests clash, base decisions on fair standards such as market value, expert opinion or precedent. This avoids a battle of wills and makes agreements easier to accept.\n\n## Lesson 5: Know your BATNA\n\nYour Best Alternative to a Negotiated Agreement is what you will do if no deal is reached. Knowing it protects you from accepting a bad agreement and gives you confidence.\n\n## Try this today\n\n- **Ask \"why?\"** to uncover the interests behind someone's position.\n- **List three options** before your next negotiation instead of one.\n- **Find an objective standard** to support your request.\n- **Write down your BATNA** before an important discussion.\n- **Describe the problem together** with the other person rather than arguing about solutions.\n\n## Who should read it\n\nProfessionals, managers, entrepreneurs, parents, students and anyone who wants to handle disagreements more calmly and effectively.\n\n## The takeaway\n\nThe full book also covers how to deal with people who are more powerful, who refuse to play fair or who use dirty tricks. It is short, practical and one of the most respected books on negotiation.\n\n> Read it and your next negotiation may end with both sides saying yes.",
+  "book": {
+   "title": "Getting to Yes",
+   "author": "Roger Fisher, William Ury and Bruce Patton",
+   "isbn10": "0143118757",
+   "isbn13": "9780143118756",
+   "cover": "https://covers.openlibrary.org/b/id/12563696-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270101-in-defense-of-food",
+  "title": "In Defense of Food: 5 Lessons on Eating Well Without Obsession",
+  "tags": [
+   "books",
+   "health",
+   "nutrition",
+   "food"
+  ],
+  "color": "#5b7458",
+  "genre": "health",
+  "date": 1798758000000,
+  "updated": 1798758000000,
+  "body": "Nutrition advice seems to change every year, leaving many people confused about what to eat. Journalist Michael Pollan cuts through the noise in *In Defense of Food*, which begins with a famous seven-word answer: \"Eat food. Not too much. Mostly plants.\" The rest of the book explains why this simple guidance works.\n\n## The book in one sentence\n\nInstead of focusing on individual nutrients, we should return to eating real, minimally processed food, mostly plants, in reasonable amounts and with pleasure.\n\n## Lesson 1: Beware of nutritionism\n\nPollan describes \"nutritionism,\" the habit of thinking about food only as a collection of nutrients like fats or carbohydrates. This approach can make us forget that whole foods are more than the sum of their parts, and it has encouraged highly processed products marketed with health claims.\n\n## Lesson 2: Eat real food\n\nPollan suggests simple rules: avoid foods your great-grandmother wouldn't recognize as food, and be cautious about products with long lists of unfamiliar ingredients. These rules steer you toward whole foods.\n\n## Lesson 3: Mostly plants\n\nVegetables, fruits, whole grains and legumes form the core of a healthy diet in Pollan's view. Meat can be part of it, but as a side rather than the center of every meal.\n\n## Lesson 4: Not too much\n\nPollan encourages eating slowly, at a table and with others, rather than snacking constantly or eating in front of screens. Paying attention to meals helps you notice when you've had enough.\n\n## Lesson 5: Food is culture\n\nTraditional diets around the world, despite their differences, have often supported good health. Pollan suggests learning from food traditions and cooking more at home, treating food as part of family and community life.\n\n## Try this today\n\n- **Cook one meal** from whole ingredients instead of a packaged product.\n- **Read an ingredient list** and choose an option with fewer, recognizable ingredients.\n- **Fill half your plate** with vegetables at your next meal.\n- **Eat at a table** without screens and notice how full you feel.\n- **Shop at a market** or the fresh food sections of your store.\n\n## Who should read it\n\nAnyone confused by diet trends, people making healthy resolutions this January, home cooks and readers interested in food culture.\n\n## The takeaway\n\nThe full book explains how the Western diet developed and why nutrition science has struggled to give clear answers, then offers many practical rules for eating well. It is thoughtful, readable and refreshingly free of fads.\n\n> Read it this January and let your resolutions start in the kitchen.",
+  "book": {
+   "title": "In Defense of Food",
+   "author": "Michael Pollan",
+   "isbn10": "0143114964",
+   "isbn13": "9780143114963",
+   "cover": "https://covers.openlibrary.org/b/id/9323757-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261231-courage-to-be-disliked",
+  "title": "The Courage to Be Disliked: 5 Lessons on Freedom from Approval",
+  "tags": [
+   "books",
+   "self-improvement",
+   "philosophy",
+   "freedom"
+  ],
+  "color": "#3d5a95",
+  "genre": "self-improvement",
+  "date": 1798671600000,
+  "updated": 1798671600000,
+  "body": "Many of us live according to other people's expectations, worrying constantly about what they think. Ichiro Kishimi and Fumitake Koga offer an alternative based on the psychology of Alfred Adler. *The Courage to Be Disliked* is written as a dialogue between a skeptical young man and a philosopher, exploring how we can become free and happy.\n\n## The book in one sentence\n\nYour past does not have to determine your future, and real freedom comes from living by your own values rather than seeking everyone's approval.\n\n## Lesson 1: Your past is not your destiny\n\nThe philosopher argues, following Adler, that we are not simply driven by past causes. Instead, we act according to present goals, sometimes using the past as an excuse. Asking \"what is my goal?\" opens the possibility of change.\n\n## Lesson 2: Problems are about relationships\n\nAccording to Adler, nearly all our worries involve other people: comparison, competition, rejection. Understanding this helps us see that improving relationships is central to happiness.\n\n## Lesson 3: Separate your tasks from others' tasks\n\nA key idea is the \"separation of tasks.\" Ask whose task this is by considering who ultimately bears the consequences. How others judge you is their task; how you act is yours. Stop trying to control what belongs to someone else.\n\n## Lesson 4: Freedom means accepting disapproval\n\nIf you try to please everyone, you will never live your own life. Being disliked by some people is the price of acting freely. The book does not encourage rudeness; it encourages honesty and courage.\n\n## Lesson 5: Build equal relationships and live now\n\nThe philosopher prefers encouragement over praise or blame, since both can imply a hierarchy. He also urges the young man to focus on the present moment rather than a distant future or a regretted past, and to find happiness in contributing to others.\n\n## Try this today\n\n- **Ask \"whose task is this?\"** when you worry about someone's reaction.\n- **Name your goal** behind a habit you blame on your past.\n- **Say one honest thing** you have been holding back to avoid disapproval.\n- **Encourage someone** by thanking them instead of praising or judging them.\n- **Focus on this moment** by giving full attention to the task at hand.\n\n## Who should read it\n\nPeople pleasers, anyone stuck in comparison, readers curious about Adlerian psychology and those making resolutions for the year ahead.\n\n## The takeaway\n\nThe dialogue format makes complex ideas easy to follow, as the young man raises the same objections many readers will have. The full book develops these ideas further, including community feeling and the meaning of happiness.\n\n> Read it on the last day of the year and step into the next one a little freer.",
+  "book": {
+   "title": "The Courage to Be Disliked",
+   "author": "Ichiro Kishimi and Fumitake Koga",
+   "isbn10": "1982100397",
+   "isbn13": "9781982100391",
+   "cover": "https://covers.openlibrary.org/b/isbn/9781982100391-L.jpg"
+  }
+ },
+ {
   "id": "book-20261230-total-money-makeover",
   "title": "The Total Money Makeover: 5 Lessons on Getting Out of Debt and Building Wealth",
   "tags": [
