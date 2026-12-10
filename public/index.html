@@ -139,7 +139,7 @@ textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
 .bk img{width:100%;border-radius:3px;box-shadow:4px 5px 0 rgba(26,36,64,.3);aspect-ratio:2/3;object-fit:cover;background:#d9cfb4}
 .bk h3{font:italic 800 24px/1.15 Fraunces,serif;margin:0 0 4px}.bk .by{color:var(--soft);margin:0 0 14px}
 .bk small{display:block;margin-top:10px;color:var(--soft);font-size:12.5px}
-.disc{font-size:12.5px;opacity:.7;padding-bottom:20px}
+.disc{font-size:13px;opacity:.85;padding-bottom:22px;line-height:1.5}
 @media(max-width:560px){.bk{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px}.bk h3{font-size:19px}}
 /* genres, lively posts, reviews */
 .gtabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:0 0 6px;scrollbar-width:thin}
@@ -226,7 +226,7 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
-<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> Painted in thick strokes · <span id="count"></span><a href="#" id="authB" style="margin-left:auto;opacity:.8">Sign in</a></div><div class="wrap disc" id="disc" hidden></div></footer>
+<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> Painted in thick strokes · <span id="count"></span><a href="#" id="authB" style="margin-left:auto;opacity:.8">Sign in</a></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
 
 <script>
 {
@@ -252,7 +252,7 @@ const cvr=(b,g)=>cw(b,'',g);
 const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
 const buy=(b,label)=>`<a class="btn pri" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${label||'Get the book on Amazon'} →</a>`;
 const bookBox=p=>'';
-const disc=()=>st.amazonTag?'<small style="display:block;margin-top:8px;color:var(--soft);font-size:12.5px">As an Amazon Associate I earn from qualifying purchases.</small>':'';
+const disc=()=>'<small style="display:block;margin-top:8px;font-size:12.5px;opacity:.75">As an Amazon Associate I earn from qualifying purchases.</small>';
 
 /* ---------- the painting ---------- */
 function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
@@ -340,7 +340,7 @@ function nav(){
   let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ Book of the week</a>':'');
   if(st.edit)h+='<button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);
-  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent=(st.amazonTag?'As an Amazon Associate I earn from qualifying purchases. ':'')+'Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.edit?'Sign out':'Sign in';ab.hidden=!st.api}
+  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent='Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.edit?'Sign out':'Sign in';ab.hidden=!st.api}
 }
 
 st.weekly=[];
