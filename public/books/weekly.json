@@ -1,5 +1,65 @@
 [
  {
+  "week": "2027-01-11",
+  "postId": "book-20261228-four-thousand-weeks",
+  "title": "Four Thousand Weeks",
+  "author": "Oliver Burkeman",
+  "isbn10": "1250849357",
+  "isbn13": "9781250849359",
+  "cover": "https://covers.openlibrary.org/b/id/11990973-L.jpg",
+  "genre": "productivity",
+  "headline": "Ambitious goals meet a finite calendar",
+  "pitch": "By the second week of January, many of us have already noticed the gap between our new year plans and the hours available to complete them. Oliver Burkeman's *Four Thousand Weeks* is the perfect book for that moment.\n\nNamed after the approximate length of a human life, it argues that we will never get everything done, and that accepting this is a relief rather than a defeat. Burkeman shows how to choose what to neglect, limit work in progress and give full attention to what really matters.\n\nRead it this week to make your goals more realistic and more meaningful. Instead of trying to squeeze more into every day, you'll learn to choose wisely and enjoy the time you have. It's honest, funny and deeply reassuring."
+ },
+ {
+  "week": "2027-01-04",
+  "postId": "book-20261226-blue-zones",
+  "title": "The Blue Zones",
+  "author": "Dan Buettner",
+  "isbn10": "1426204000",
+  "isbn13": "9781426204005",
+  "cover": "https://covers.openlibrary.org/b/id/6302240-L.jpg",
+  "genre": "health",
+  "headline": "Healthy habits from the world's longest lives",
+  "pitch": "The first full week of January is when gyms fill up and diet plans multiply. Before you choose a strict program, spend some time with Dan Buettner's *The Blue Zones*.\n\nBuettner visited communities around the world where unusually many people live long, healthy lives, and found that they don't rely on willpower or extreme routines. Their days include natural movement, plant-rich meals, a sense of purpose, time to slow down and strong ties to family and friends.\n\nThat makes this book a gentler, more sustainable guide for the new year. Instead of punishing yourself, you can borrow a few simple habits that fit into everyday life. Read it this week and you may set goals that you are still happily keeping long after January ends."
+ },
+ {
+  "week": "2026-12-28",
+  "postId": "book-20261209-atomic-habits",
+  "title": "Atomic Habits",
+  "author": "James Clear",
+  "isbn10": "0735211299",
+  "isbn13": "9780735211292",
+  "cover": "https://covers.openlibrary.org/b/id/12886417-L.jpg",
+  "genre": "self-improvement",
+  "headline": "Make this the year your resolutions stick",
+  "pitch": "The week between Christmas and New Year is when most of us make big promises to ourselves, and by February many of those promises are gone. James Clear's *Atomic Habits* explains why, and what to do instead.\n\nRather than relying on motivation, Clear shows how tiny changes, repeated consistently, compound into remarkable results. He explains how to make good habits obvious, attractive, easy and satisfying, and how to design your environment so the right choice becomes the default.\n\nRead it before January 1st and turn vague resolutions into small, specific systems. Instead of \"get fit,\" you might start with putting your shoes by the door. It's practical, clear and full of ideas you can apply immediately, which makes it the ideal book to carry into a new year."
+ },
+ {
+  "week": "2026-12-21",
+  "postId": "book-20261209-love-languages",
+  "title": "The 5 Love Languages",
+  "author": "Gary Chapman",
+  "isbn10": "080241270X",
+  "isbn13": "9780802412706",
+  "cover": "https://covers.openlibrary.org/b/id/15270513-L.jpg",
+  "genre": "communication",
+  "headline": "The gift that fits every person you love",
+  "pitch": "This is the week of family dinners, gift lists and long conversations with the people closest to us. It is also when misunderstandings happen most easily. Gary Chapman's *The 5 Love Languages* is a perfect companion for it.\n\nChapman's insight is that people give and receive love in different ways: words, time, gifts, acts of service or physical touch. When we speak our own language instead of theirs, our care can go unnoticed.\n\nRead it before the holidays and you'll look at your family gatherings differently. You may find that the most meaningful present for someone isn't in a box at all, but an hour of undivided attention or a few sincere words. It's a quick, warm read with ideas you can try the same day."
+ },
+ {
+  "week": "2026-12-14",
+  "postId": "book-20261209-essentialism",
+  "title": "Essentialism",
+  "author": "Greg McKeown",
+  "isbn10": "0804137382",
+  "isbn13": "9780804137386",
+  "cover": "https://covers.openlibrary.org/b/id/7285986-L.jpg",
+  "genre": "productivity",
+  "headline": "Less, but better, before the holidays",
+  "pitch": "December has a way of filling every evening: parties, gifts, year-end deadlines and a dozen small obligations. That is exactly why this is the week for Greg McKeown's *Essentialism*.\n\nThe book's idea is simple and freeing: almost everything is noise, and only a few things truly matter. McKeown shows how to tell the difference, how to say no gracefully, and how to protect time for the people and projects you care about most.\n\nRead it now, before the busiest weeks of the season arrive. You'll come away with a clearer sense of which invitations to accept, which tasks to drop, and how to end the year with more energy instead of less. It might be the most useful gift you give yourself this month."
+ },
+ {
   "week": "2026-12-07",
   "postId": "book-20261209-psychology-of-money",
   "title": "The Psychology of Money",
