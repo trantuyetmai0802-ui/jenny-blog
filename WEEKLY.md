@@ -1,4 +1,6 @@
-# "Book of the week" — instructions for the weekly task
+# "Book of the week" — how to write a pick
+
+> The monthly task follows **QUEUE.md**, which uses steps 2–6 below for each future Monday.
 
 Each Monday, add ONE new pick at the **start** of `public/books/weekly.json` and push to `main`.
 The home page shows the newest pick in a large yellow band; `#weekly` lists every past pick.

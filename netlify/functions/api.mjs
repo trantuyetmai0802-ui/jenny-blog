@@ -136,7 +136,14 @@ export default async (req, context) => {
     const [own, auto, hidden] = await Promise.all([load("posts"), autoPosts(req), load("hidden")]);
     const ids = new Set(own.map((p) => p.id));
     const hide = new Set(hidden);
-    return json([...own, ...auto.filter((p) => p && p.id && !ids.has(p.id) && !hide.has(p.id)).map(clean)]);
+    // Queued posts (date in the future) stay hidden until their day; the signed-in owner sees them marked "scheduled".
+    const now = Date.now();
+    const admin = req.headers.get("authorization") && configured() ? (await check(req)) === "ok" : false;
+    const visible = auto
+      .filter((p) => p && p.id && !ids.has(p.id) && !hide.has(p.id))
+      .filter((p) => admin || !(Number(p.date) > now))
+      .map((p) => ({ ...clean(p), ...(Number(p.date) > now ? { scheduled: true } : {}) }));
+    return json([...own, ...visible]);
   }
 
   // everything below changes data or reads drafts

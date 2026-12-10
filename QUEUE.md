@@ -1,0 +1,38 @@
+# Monthly queue — instructions for the monthly task
+
+The blog publishes one book summary per day and one "Book of the week" every Monday, but the
+writing happens **once a month**: this run fills a queue of future-dated entries. The site hides
+any post whose `date` is in the future (and any weekly pick whose `week` is in the future), so each
+entry appears automatically on its day. Nothing else needs to run in between.
+
+Use Asia/Saigon time for every date (Python: `zoneinfo.ZoneInfo("Asia/Saigon")`).
+
+## 1. Work out the gap to fill
+- `today` = today's date in Asia/Saigon. `horizon` = `today` + 35 days.
+- Read `public/books/posts.json`. Convert each post's `date` (ms) to an Asia/Saigon date.
+  `start` = the day after the latest post date, or tomorrow if that is earlier.
+- If `start` > `horizon`, there is nothing to write for posts — skip to step 3.
+- Write at most **40** posts in one run.
+
+## 2. Write one post per day from `start` to `horizon`
+For each day, write a post following **AUTOMATION.md steps 2–6** (book choice, Open Library check,
+~400-word English summary with the exact headings, entry shape), with these differences:
+- `date` and `updated` = that day at **06:00 Asia/Saigon**, in milliseconds.
+- `id` = `book-YYYYMMDD-short-slug` using that day's date.
+- Genre balance and "no repeated book" count every post in the file, including the ones you
+  just added in this run. Never give two consecutive days the same genre.
+- Keep the array sorted newest first (largest `date` first).
+
+Work in batches of **5 posts**: after each batch, run the validation from AUTOMATION.md step 7,
+then `git commit -m "Queue: <first date> to <last date>"` and push to `main`
+(if rejected: `git pull --rebase`, push once more). Small batches mean progress is never lost.
+
+## 3. Weekly picks up to the horizon
+Read `public/books/weekly.json`. For every **Monday** after the latest `week` already in the file,
+up to `horizon`, add one pick following **WEEKLY.md steps 2–6**, with one extra rule: the chosen
+book's post `date` must be on or before that Monday, so its summary is already visible that week.
+Keep the array sorted newest first. Validate, commit `Weekly picks: <dates>` and push.
+
+## 4. Report
+Finish with a short report in Vietnamese for the blog owner: how many posts and weekly picks were
+queued, the date range covered, and any book that was skipped and why.

@@ -344,7 +344,7 @@ function nav(){
 }
 
 st.weekly=[];
-async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:'no-cache'});if(r.ok){const w=await r.json();st.weekly=Array.isArray(w)?w:[];lastView='';refresh()}}catch(e){}}
+async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:'no-cache'});if(r.ok){const w=await r.json();const t=new Date(),today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');st.weekly=(Array.isArray(w)?w:[]).filter(x=>x&&x.week&&x.week<=today).sort((a,b)=>a.week<b.week?1:-1);lastView='';refresh()}}catch(e){}}
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
 function weekBand(){const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
@@ -359,7 +359,7 @@ function home(){
   const q=st.q.toLowerCase(),g=st.genre||'';
   const counts={};st.posts.forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
   const list=st.posts.filter(p=>(!g||gOf(p)===g)&&(!q||(p.title+' '+p.body+' '+(p.book?p.book.title+' '+p.book.author:'')).toLowerCase().includes(q)));
-  const top=st.posts[0];
+  const top=st.posts.find(p=>!p.scheduled);
   const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="#p-${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="#p-${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
   let h=hero('',`<div class="wrap cov"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${feat}</div>`)+'<div class="wrap">'+weekBand()+'';
@@ -367,7 +367,7 @@ function home(){
   if(st.posts.length){
     const tabs=[['','All',st.posts.length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
     h+=`<h3 class="h3" id="stories">${g?esc(gName(g)):'Browse by shelf'}</h3><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav><div class="tools"><input id="q" type="search" placeholder="Search books, authors, ideas…" value="${esc(st.q)}" aria-label="Search"></div>`;
-    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a></div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
+    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="#p-${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
   h+='</div>';$('#view').innerHTML=h;mountCanvas();
   const qi=$('#q');if(qi)qi.addEventListener('input',e=>{st.q=e.target.value;lastView='';refresh()});

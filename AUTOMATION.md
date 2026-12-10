@@ -1,4 +1,7 @@
-# Daily "Book of the day" post — instructions for the scheduled task
+# Book summary posts — how to write one
+
+> The monthly task follows **QUEUE.md**, which uses steps 2–7 below for each queued post and sets
+> the dates. The steps also work for adding a single post by hand.
 
 Each run adds ONE new book-summary post to `public/books/posts.json` and pushes it to `main`.
 Netlify redeploys automatically and the site shows the new post at the top.
