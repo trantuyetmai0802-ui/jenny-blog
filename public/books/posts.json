@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20270109-random-walk-down-wall-street",
+  "title": "A Random Walk Down Wall Street: 5 Lessons on Investing Without Guesswork",
+  "tags": [
+   "books",
+   "money",
+   "investing",
+   "markets"
+  ],
+  "color": "#c98a4b",
+  "genre": "money",
+  "date": 1799449200000,
+  "updated": 1799449200000,
+  "body": "Every year, people try to pick winning stocks or time the market, and many end up disappointed. Economist Burton Malkiel's *A Random Walk Down Wall Street*, first published in the 1970s and updated many times, explains why beating the market is so difficult and offers a simpler path for ordinary investors.\n\n## The book in one sentence\n\nBecause stock prices are hard to predict, most investors are better off with diversified, low-cost index funds held for the long term.\n\n## Lesson 1: Markets are hard to beat\n\nMalkiel explains the efficient market hypothesis: prices quickly reflect available information, so future price movements are largely unpredictable. This is the \"random walk\" of the title. Even many professional fund managers fail to outperform the market over time.\n\n## Lesson 2: Beware of bubbles\n\nThe book reviews manias from tulip bulbs in the Netherlands to the internet stock boom. When excitement drives prices far beyond reasonable value, painful losses follow. Remember history when everyone seems sure of easy gains.\n\n## Lesson 3: Costs matter\n\nFees, trading costs and taxes reduce returns year after year. Malkiel strongly favors low-cost index funds, which track the whole market instead of trying to beat it.\n\n## Lesson 4: Diversify and allocate wisely\n\nSpreading investments across asset classes reduces risk. Malkiel explains how your age, goals and tolerance for risk should influence the mix of stocks, bonds and other assets, and why rebalancing keeps that mix on track.\n\n## Lesson 5: Invest regularly and patiently\n\nInvesting a fixed amount on a regular schedule, called dollar-cost averaging, reduces the temptation to time the market. Long-term discipline usually matters more than clever predictions.\n\n## Try this today\n\n- **Check the fees** on your current investments and look for lower-cost options.\n- **Review your asset allocation** to see whether it fits your age and goals.\n- **Set up automatic investing** of a fixed amount each month.\n- **Write down your plan** for what you will do when markets fall.\n- **Ignore one hot tip** and stick to your long-term strategy.\n\n## Who should read it\n\nBeginning investors, people saving for retirement, anyone tempted by stock-picking or trends and readers who want to understand financial markets.\n\n## The takeaway\n\nThe full book covers stock valuation, behavioral finance, new investment products and practical guidance for different life stages. It is one of the most respected introductions to investing for ordinary people. This summary isn't financial advice, but the book is an excellent place to start.\n\n> Read it before you make your next investment decision.",
+  "book": {
+   "title": "A Random Walk Down Wall Street",
+   "author": "Burton G. Malkiel",
+   "isbn10": "0393358380",
+   "isbn13": "9780393358384",
+   "cover": "https://covers.openlibrary.org/b/id/10328035-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270108-being-mortal",
+  "title": "Being Mortal: 5 Lessons on Medicine and What Matters in the End",
+  "tags": [
+   "books",
+   "health",
+   "aging",
+   "medicine"
+  ],
+  "color": "#b8553f",
+  "genre": "health",
+  "date": 1799362800000,
+  "updated": 1799362800000,
+  "body": "Modern medicine is very good at extending life, but often less good at helping people live well as they age or face serious illness. Surgeon Atul Gawande explores this gap in *Being Mortal*, a compassionate book about aging, care and the conversations families often avoid.\n\n## The book in one sentence\n\nMedicine should aim not just to prolong life but to support well-being, which means understanding what matters most to each person as life nears its end.\n\n## Lesson 1: Safety is not the only goal\n\nGawande describes how many care settings for older people prioritize safety and routine over choice. While well meant, this can strip people of independence and purpose. A good life includes some risk and freedom.\n\n## Lesson 2: Small changes can restore meaning\n\nThe book highlights people who reimagined elder care, such as an assisted-living pioneer who wanted residents to keep their privacy and a doctor who brought plants, animals and children into a nursing home. These changes helped residents feel more alive.\n\n## Lesson 3: Ask what matters most\n\nGawande learned from palliative care specialists to ask patients what they understand about their situation, what they fear, what goals matter to them and what trade-offs they are willing to make. These questions guide better decisions.\n\n## Lesson 4: More treatment isn't always better\n\nAggressive treatment can sometimes reduce quality of life without meaningfully extending it. Gawande shows how honest conversations and hospice care can help people spend their remaining time in ways they value.\n\n## Lesson 5: Courage in facing mortality\n\nGawande shares his own father's illness and death, showing the difficulty and importance of these choices. Facing mortality takes courage from patients, families and doctors.\n\n## Try this today\n\n- **Ask an older relative** what makes a good day for them.\n- **Talk about your own wishes** for care with someone close to you.\n- **Write down your priorities** and the trade-offs you would accept.\n- **Visit or call someone** living in care and ask about their interests.\n- **Learn about palliative care** and how it differs from end-of-life care.\n\n## Who should read it\n\nAdult children of aging parents, caregivers, healthcare professionals, and anyone who wants to think about how they would like to live in their final years.\n\n## The takeaway\n\nThe full book is moving, honest and filled with real stories. It provides practical guidance for some of life's hardest decisions and a deeper understanding of what makes life worth living to the very end.\n\n> Read it with your family and start a conversation that truly matters.",
+  "book": {
+   "title": "Being Mortal",
+   "author": "Atul Gawande",
+   "isbn10": "1846685826",
+   "isbn13": "9781846685828",
+   "cover": "https://covers.openlibrary.org/b/id/12069724-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270107-four-agreements",
+  "title": "The Four Agreements: 5 Lessons on Finding Personal Freedom",
+  "tags": [
+   "books",
+   "self-improvement",
+   "mindset",
+   "wisdom"
+  ],
+  "color": "#5b7458",
+  "genre": "self-improvement",
+  "date": 1799276400000,
+  "updated": 1799276400000,
+  "body": "Many of us carry rules and beliefs we never consciously chose, absorbed from family, school and culture. Don Miguel Ruiz, drawing on the Toltec wisdom tradition of his upbringing in Mexico, calls this process \"domestication.\" *The Four Agreements* proposes four simple commitments to replace self-limiting beliefs with greater freedom and peace.\n\n## The book in one sentence\n\nBy keeping four agreements with ourselves, we can free ourselves from beliefs that create suffering and live with more honesty, peace and love.\n\n## Lesson 1: Be impeccable with your word\n\nRuiz argues that words have great power. Use them to speak truthfully and kindly, and avoid gossip and self-criticism. Your words can build up or tear down, including in the way you speak to yourself.\n\n## Lesson 2: Don't take anything personally\n\nWhat others say and do usually reflects their own beliefs and experiences, not your worth. When you stop taking things personally, you become less vulnerable to criticism and needless suffering.\n\n## Lesson 3: Don't make assumptions\n\nWe often assume we know what others think or intend, and then feel hurt by those assumptions. Ruiz recommends asking questions and communicating clearly to avoid misunderstandings.\n\n## Lesson 4: Always do your best\n\nYour best changes from day to day depending on your energy and circumstances. Doing your best, no more and no less, helps you avoid both self-judgment and regret. It also means taking action rather than only thinking.\n\n## Lesson 5: Practice makes the agreements real\n\nRuiz acknowledges that old habits are strong. Breaking agreements that cause suffering takes patience and repetition. When you fail, start again without harsh judgment.\n\n## Try this today\n\n- **Notice your self-talk** and replace one harsh statement with a kinder truth.\n- **Let one comment go** by reminding yourself it reflects the other person's view.\n- **Ask a clarifying question** instead of assuming what someone means.\n- **Do your best on one task** today and accept the result without overthinking.\n- **Write the four agreements** on a card and keep it where you'll see it.\n\n## Who should read it\n\nReaders who struggle with criticism or overthinking, anyone seeking a simple spiritual guide and people looking for a gentle start to a new year.\n\n## The takeaway\n\nThe full book is short and easy to read, but its ideas can take a lifetime to practise. It explains the origins of these beliefs and how to break old agreements, offering a clear framework for daily life.\n\n> Read it in an afternoon and carry its four ideas with you all year.",
+  "book": {
+   "title": "The Four Agreements",
+   "author": "Don Miguel Ruiz",
+   "isbn10": "1878424947",
+   "isbn13": "9781878424945",
+   "cover": "https://covers.openlibrary.org/b/id/15101528-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270106-drive",
+  "title": "Drive: 5 Lessons on What Really Motivates Us",
+  "tags": [
+   "books",
+   "psychology",
+   "motivation",
+   "work"
+  ],
+  "color": "#d1a948",
+  "genre": "psychology",
+  "date": 1799190000000,
+  "updated": 1799190000000,
+  "body": "Bonuses, commissions and incentive schemes are everywhere, based on the idea that people work harder for rewards. Daniel Pink argues that this approach often fails for creative and complex work. In *Drive*, he draws on decades of motivation research to explain what really drives us.\n\n## The book in one sentence\n\nFor most modern work, people are motivated less by carrots and sticks than by autonomy, mastery and purpose.\n\n## Lesson 1: Carrots and sticks have limits\n\nPink describes research showing that rewards can work for simple, routine tasks but can harm performance and creativity on tasks that require insight. Rewards can also reduce interest in activities people already enjoy.\n\n## Lesson 2: Upgrade the operating system\n\nPink compares motivation to computer operating systems. An early version was based on survival, a second on rewards and punishments. He argues that we need a third version built on intrinsic motivation, the desire to do things because they matter to us.\n\n## Lesson 3: Autonomy\n\nPeople want control over their task, time, technique and team. Pink describes companies that gave employees time to work on projects of their choice, producing new ideas. Even small amounts of autonomy can increase engagement.\n\n## Lesson 4: Mastery\n\nWe enjoy getting better at things that matter. Mastery requires effort and deliberate practice, and it is never fully reached, which keeps it motivating. Pink emphasizes \"flow,\" the state of deep engagement when challenge matches skill.\n\n## Lesson 5: Purpose\n\nPeople perform best when they connect their work to something larger than themselves. Organizations that emphasize purpose, not just profit, can inspire deeper commitment.\n\n## Try this today\n\n- **Pay fairly**, if you manage people, so money isn't a distraction, then focus on other motivators.\n- **Give yourself one hour** of autonomous time to work on something you choose.\n- **Practise a skill deliberately** for twenty minutes, aiming slightly beyond your comfort zone.\n- **Write down the purpose** behind your current project.\n- **Replace one \"if-then\" reward** with praise or feedback that focuses on progress.\n\n## Who should read it\n\nManagers, teachers, parents, entrepreneurs and anyone trying to understand their own motivation at work.\n\n## The takeaway\n\nThe full book includes a toolkit with practical exercises for individuals, organizations, parents and educators. It challenges assumptions about rewards and offers a more human view of what makes work satisfying.\n\n> Read it and rethink how you motivate yourself and others this year.",
+  "book": {
+   "title": "Drive",
+   "author": "Daniel H. Pink",
+   "isbn10": "1594488843",
+   "isbn13": "9781594488849",
+   "cover": "https://covers.openlibrary.org/b/id/6294820-L.jpg"
+  }
+ },
+ {
+  "id": "book-20270105-high-output-management",
+  "title": "High Output Management: 5 Lessons on Managing for Results",
+  "tags": [
+   "books",
+   "business",
+   "management",
+   "leadership"
+  ],
+  "color": "#3d5a95",
+  "genre": "business",
+  "date": 1799103600000,
+  "updated": 1799103600000,
+  "body": "Many new managers are promoted for being great individual contributors, then struggle because no one taught them how to manage. Andrew Grove, longtime leader of Intel, wrote *High Output Management* to fill that gap. It treats management as a craft with clear principles, and it remains a favorite in Silicon Valley.\n\n## The book in one sentence\n\nA manager's output is the output of their team and of the groups they influence, so the job is to choose the activities that create the most leverage.\n\n## Lesson 1: Measure output, not activity\n\nGrove argues that a manager's results are measured by what their organization achieves, not by how busy they look. Ask which of your activities most increases the team's output, and spend more time there.\n\n## Lesson 2: Think like a factory\n\nGrove explains production principles using a simple breakfast factory that serves eggs, toast and coffee. Identifying the limiting step, detecting problems early and testing at the right stage apply to any process, including knowledge work.\n\n## Lesson 3: Use good indicators\n\nTrack a few measures that predict problems, not just report them. Grove recommends pairing indicators so that improving one, such as speed, doesn't secretly harm another, such as quality.\n\n## Lesson 4: Make one-on-ones count\n\nGrove considers regular one-on-one meetings a high-leverage activity. They belong to the team member, who sets the agenda, and they help managers share information, teach skills and spot issues early.\n\n## Lesson 5: Match your style to experience\n\nGrove introduces \"task-relevant maturity\": how experienced someone is with a specific task. People new to a task need structure and guidance; experienced people need more freedom. He also stresses that training your team is one of a manager's most valuable activities.\n\n## Try this today\n\n- **List your weekly activities** and mark the ones with the most leverage.\n- **Find the limiting step** in one of your team's processes.\n- **Choose a paired indicator** for a metric you already track.\n- **Schedule a one-on-one** and let the other person set the agenda.\n- **Teach one skill** to a teammate instead of doing the task yourself.\n\n## Who should read it\n\nNew and experienced managers, founders, team leads and anyone who wants to understand how organizations actually produce results.\n\n## The takeaway\n\nThe full book also covers meetings, decision-making, planning, performance reviews and motivation, with practical examples from Grove's experience. Its ideas remain clear, useful and surprisingly timeless.\n\n> Read it at the start of the year and manage with more leverage.",
+  "book": {
+   "title": "High Output Management",
+   "author": "Andrew S. Grove",
+   "isbn10": "0394532341",
+   "isbn13": "9780394532349",
+   "cover": "https://covers.openlibrary.org/b/id/6511761-L.jpg"
+  }
+ },
+ {
   "id": "book-20270104-einstein",
   "title": "Einstein: 5 Lessons on Imagination, Rebellion and Discovery",
   "tags": [
