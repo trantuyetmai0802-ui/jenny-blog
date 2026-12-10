@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20261215-emotional-intelligence",
+  "title": "Emotional Intelligence: 5 Lessons on Why Feelings Matter as Much as IQ",
+  "tags": [
+   "books",
+   "psychology",
+   "emotions",
+   "relationships"
+  ],
+  "color": "#c98a4b",
+  "genre": "psychology",
+  "date": 1797289200000,
+  "updated": 1797289200000,
+  "body": "Why do some brilliant people struggle in life while others with average grades thrive? Psychologist and journalist Daniel Goleman argues that intelligence alone does not explain success. In *Emotional Intelligence*, he makes the case that the ability to understand and manage emotions is just as important.\n\n## The book in one sentence\n\nEmotional skills such as self-awareness, self-control, empathy and handling relationships shape our lives deeply, and, unlike IQ, they can be learned and improved.\n\n## Lesson 1: Emotions can hijack your reasoning\n\nGoleman explains how the brain's alarm system, centered on the amygdala, can react before the thinking brain has a chance to weigh in. That is why we sometimes say things in anger that we instantly regret. Recognizing this \"hijack\" is the first step to managing it.\n\n## Lesson 2: Self-awareness comes first\n\nYou cannot manage a feeling you have not noticed. Emotionally intelligent people name their emotions as they arise. That small act of noticing creates space between feeling and action.\n\n## Lesson 3: Self-control and motivation can be trained\n\nGoleman discusses the famous marshmallow studies, in which children chose between one treat now or two later. The ability to delay gratification and keep going despite setbacks is a skill. Practice it in small daily choices.\n\n## Lesson 4: Empathy is reading what is unsaid\n\nMuch emotional communication happens through tone, expression and body language. Empathy means tuning into these signals and understanding how others feel. It is the foundation of care, leadership and good teamwork.\n\n## Lesson 5: Relationships are a skill\n\nHandling conflict, calming others and building trust all depend on emotional competence. Goleman shows how these abilities affect marriages, workplaces and health, and argues that schools should teach them.\n\n## Try this today\n\n- **Name your emotion** the next time you feel upset, using a precise word.\n- **Pause before replying** when you notice anger rising, even for a few breaths.\n- **Practise delayed gratification** by postponing one small pleasure until a task is finished.\n- **Watch for unspoken signals** in your next conversation and reflect back what you notice.\n- **Repair one tension** by acknowledging how the other person might feel.\n\n## Who should read it\n\nParents, teachers, managers, couples and anyone who wants to understand why smart people sometimes act unwisely.\n\n## The takeaway\n\nThe full book combines brain science, research and real-life cases to show how emotional skills develop from childhood through adulthood. It shaped how schools and companies think about character and social learning, and it remains a valuable guide to living wisely with our feelings.\n\n> Read Goleman's classic and you may start seeing your emotions as information, not enemies.",
+  "book": {
+   "title": "Emotional Intelligence",
+   "author": "Daniel Goleman",
+   "isbn10": "055338371X",
+   "isbn13": "9780553383713",
+   "cover": "https://covers.openlibrary.org/b/id/370147-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261214-millionaire-next-door",
+  "title": "The Millionaire Next Door: 5 Lessons on How Wealth Is Really Built",
+  "tags": [
+   "books",
+   "money",
+   "wealth",
+   "frugality"
+  ],
+  "color": "#d1a948",
+  "genre": "money",
+  "date": 1797202800000,
+  "updated": 1797202800000,
+  "body": "When we picture millionaires, we imagine luxury cars, designer clothes and huge houses. Researchers Thomas Stanley and William Danko spent years studying wealthy Americans and found that many look nothing like that. *The Millionaire Next Door* reveals the ordinary habits behind real wealth.\n\n## The book in one sentence\n\nWealth is usually the result of years of hard work, disciplined spending and saving, not of high income or showy consumption.\n\n## Lesson 1: Income is not wealth\n\nMany high earners have surprisingly little net worth because they spend almost everything they make. The authors offer a simple rule of thumb to judge your progress: multiply your age by your annual pretax income and divide by ten. Compare your net worth with that figure.\n\n## Lesson 2: Live below your means\n\nThe typical millionaire in their research lives in a modest house, drives an ordinary car and is careful about everyday spending. They do not feel deprived; they simply value financial independence more than status.\n\n## Lesson 3: Budget and plan\n\nWealth builders know where their money goes. They set goals, track spending and make deliberate plans for investing. Controlling consumption is what turns income into lasting wealth.\n\n## Lesson 4: Beware of \"big hat, no cattle\"\n\nThe authors borrow this Texas phrase for people who look rich but own little. Buying the symbols of wealth can prevent you from ever building the real thing. Judge success by what you keep, not by what you show.\n\n## Lesson 5: Help your children become independent\n\nThe book warns that large, ongoing financial gifts to adult children can weaken their drive to build their own wealth. Teaching discipline, responsibility and self-reliance often helps more than money does.\n\n## Try this today\n\n- **Calculate your expected net worth** with the age and income formula and compare it with reality.\n- **Track every expense** for one month to see where your money really goes.\n- **Delay one status purchase** and put the money into savings or investments instead.\n- **Set one clear financial goal** with a target date and a monthly amount.\n- **Talk with your family** about how money is earned, saved and invested.\n\n## Who should read it\n\nYoung professionals starting their careers, high earners who feel they should have more to show for it, and parents who want to raise financially capable children.\n\n## The takeaway\n\nThe full book is built on surveys and interviews, and it explores occupations, spending patterns and family dynamics in much more detail. It can change how you think about success and what kind of life you are really working toward.\n\n> Read the book and you may never look at a luxury car the same way again.",
+  "book": {
+   "title": "The Millionaire Next Door",
+   "author": "Thomas J. Stanley and William D. Danko",
+   "isbn10": "0743517830",
+   "isbn13": "9780743517836",
+   "cover": "https://covers.openlibrary.org/b/id/480082-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261213-made-to-stick",
+  "title": "Made to Stick: 6 Lessons on Making Your Ideas Unforgettable",
+  "tags": [
+   "books",
+   "communication",
+   "storytelling",
+   "ideas"
+  ],
+  "color": "#b8553f",
+  "genre": "communication",
+  "date": 1797116400000,
+  "updated": 1797116400000,
+  "body": "You give a presentation full of good data, and a week later nobody remembers a word. Meanwhile, urban legends spread effortlessly. Brothers Chip and Dan Heath asked why, and *Made to Stick* is their answer: a practical framework for making ideas understood, remembered and acted upon.\n\n## The book in one sentence\n\nIdeas stick when they are Simple, Unexpected, Concrete, Credible, Emotional and told as Stories, a checklist the authors call SUCCESs.\n\n## Lesson 1: Simple means finding the core\n\nSimple does not mean dumbed down. It means stripping an idea to its most important point. The authors borrow the military idea of \"commander's intent\": the one goal that should guide everyone when plans fall apart. Ask what single message matters most.\n\n## Lesson 2: Unexpected grabs attention\n\nSurprise makes people pay attention, and curiosity keeps them listening. Open a gap in your audience's knowledge, then fill it. Break a pattern they expect before delivering your point.\n\n## Lesson 3: Concrete beats abstract\n\nPeople remember things they can picture. Replace vague language like \"maximize value\" with specific images, examples and sensory details. Concrete language helps experts and beginners understand the same thing.\n\n## Lesson 4: Credible ideas carry their own proof\n\nAuthority helps, but so do vivid details and statistics put on a human scale. Even better, let people test the claim for themselves. Give your audience a way to check your idea rather than demanding trust.\n\n## Lesson 5: Emotional ideas make people care\n\nPeople act on feelings more than on facts. The authors show that appeals to one person's situation move us more than large numbers do. Connect your message to something your audience already cares about.\n\n## Lesson 6: Stories make ideas actionable\n\nStories work like mental rehearsal. They show people what to do and inspire them to do it. Collect real stories that illustrate your message, especially from the people you serve.\n\n## Try this today\n\n- **Write your core message** in one short sentence before your next talk or email.\n- **Open with a surprise** that challenges what your listeners expect.\n- **Swap one abstraction** for a concrete example people can picture.\n- **Add a human story** to support your next piece of data.\n- **Test for the curse of knowledge** by explaining your idea to someone outside your field.\n\n## Who should read it\n\nTeachers, managers, marketers, writers, nonprofit leaders and anyone whose job depends on getting ideas across.\n\n## The takeaway\n\nThe book also explains the \"curse of knowledge\", the reason experts struggle to explain what they know, and it is packed with before-and-after examples that show each principle in action.\n\n> Read the full book and your next message may be the one people remember.",
+  "book": {
+   "title": "Made to Stick",
+   "author": "Chip Heath and Dan Heath",
+   "isbn10": "1400064287",
+   "isbn13": "9781400064281",
+   "cover": "https://covers.openlibrary.org/b/id/746519-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261212-short-history-nearly-everything",
+  "title": "A Short History of Nearly Everything: 5 Lessons on the Wonder of Science",
+  "tags": [
+   "books",
+   "science",
+   "curiosity",
+   "history"
+  ],
+  "color": "#3d5a95",
+  "genre": "science",
+  "date": 1797030000000,
+  "updated": 1797030000000,
+  "body": "Many of us left school with a pile of scientific facts and no feeling for how anyone discovered them. Travel writer Bill Bryson felt the same, so he set out to understand how we know what we know. *A Short History of Nearly Everything* is the result: a funny, readable tour from the Big Bang to the rise of humans.\n\n## The book in one sentence\n\nThe story of science is a story of curious, stubborn and often eccentric people slowly working out how the universe, the Earth and life came to be.\n\n## Lesson 1: Ask how we know, not just what we know\n\nBryson's guiding question is not \"what is the age of the Earth?\" but \"how did anyone work that out?\" Facts stick far better when you understand the detective work behind them. Apply this habit to any claim you read.\n\n## Lesson 2: The universe is stranger and bigger than intuition allows\n\nFrom the emptiness of the solar system to the tiny scale of atoms, Bryson keeps showing how poorly everyday intuition handles real sizes and timescales. Accepting that common sense has limits is the first step toward scientific thinking.\n\n## Lesson 3: Science is made by people\n\nThe book is full of personalities: rivals who feuded, geniuses who were ignored, and amateurs who made major discoveries. Progress depends on human qualities like patience, luck and persistence as much as on brilliance.\n\n## Lesson 4: Life on Earth is improbable and fragile\n\nBryson describes the long chain of lucky conditions that allowed life to appear and survive, along with mass extinctions that nearly wiped it out. The lesson is gratitude for our existence and care for the planet that supports it.\n\n## Lesson 5: Much remains unknown\n\nBryson is refreshingly honest about the gaps in our knowledge. Science is not a finished list of answers but an ongoing process of asking better questions. Being comfortable with \"we don't know yet\" is a sign of a curious mind.\n\n## Try this today\n\n- **Ask \"how do we know?\"** about one fact you take for granted and look up the answer.\n- **Picture the scale** of something huge or tiny by comparing it to an everyday object.\n- **Read one scientist's story** and notice the mistakes and luck along the way.\n- **Share a surprising fact** with a friend and explain how it was discovered.\n- **Write down one open question** that you would love science to answer.\n\n## Who should read it\n\nAnyone who found science dull at school, curious readers who enjoy history, and parents who want to answer their children's endless \"why\" questions.\n\n## The takeaway\n\nThe full book covers far more ground than a summary can, including geology, chemistry, evolution and human origins, all told with warmth and humor. It restores the sense of wonder that textbooks often remove.\n\n> Pick up Bryson's book and rediscover how astonishing ordinary reality is.",
+  "book": {
+   "title": "A Short History of Nearly Everything",
+   "author": "Bill Bryson",
+   "isbn10": "0767908171",
+   "isbn13": "9780767908177",
+   "cover": "https://covers.openlibrary.org/b/id/12725621-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261211-spark",
+  "title": "Spark: 5 Lessons on How Exercise Rebuilds Your Brain",
+  "tags": [
+   "books",
+   "exercise",
+   "brain",
+   "health"
+  ],
+  "color": "#5b7458",
+  "genre": "health",
+  "date": 1796943600000,
+  "updated": 1796943600000,
+  "body": "Most of us exercise for our waistline or our heart. Psychiatrist John Ratey argues we are missing the biggest benefit of all. In *Spark*, he shows that moving your body is one of the most powerful things you can do for your mood, focus and memory.\n\n## The book in one sentence\n\nExercise is not just good for the body; it is one of the best tools we have for building a sharper, calmer and more resilient brain.\n\n## Lesson 1: Movement grows the brain\n\nRatey explains that physical activity raises levels of BDNF, a protein that helps brain cells grow and connect. He calls it \"Miracle-Gro for the brain.\" When you exercise, you are preparing your brain to learn, not just burning calories.\n\n## Lesson 2: Exercise before you learn\n\nThe book opens with a school program in Naperville, Illinois, where students did demanding fitness classes before their academic lessons. Ratey uses it to show how activity can prime attention and readiness to learn. Schedule your hardest thinking soon after a workout.\n\n## Lesson 3: It is a natural stress buffer\n\nStress is useful in small doses and damaging when it never switches off. Regular exercise trains the body to handle stress better, so everyday pressure feels less overwhelming. Think of a brisk walk as rehearsal for staying calm.\n\n## Lesson 4: It helps with anxiety, low mood and attention\n\nRatey describes how exercise affects the same brain chemicals that many medications target, such as serotonin, dopamine and norepinephrine. He presents it as a strong complement to professional treatment, not a replacement, for anxiety, depression and attention problems.\n\n## Lesson 5: Mix intensity with skill\n\nAerobic work is the foundation, but Ratey also values short bursts of harder effort and activities that demand coordination, like dance, martial arts or climbing. Learning complex movements challenges the brain as well as the muscles.\n\n## Try this today\n\n- **Walk before deep work** for ten to twenty minutes, then start your most demanding task.\n- **Add one harder interval** to your usual exercise by speeding up for a minute.\n- **Pick a skill-based activity** such as dancing or a new sport and try one class.\n- **Move when stress spikes** by taking a quick walk instead of reaching for your phone.\n- **Schedule exercise like a meeting** so it gets the same priority as your other commitments.\n\n## Who should read it\n\nStudents, parents, teachers, anyone who struggles with stress or focus, and anyone who needs a better reason to exercise than appearance.\n\n## The takeaway\n\nThe full book walks through the science chapter by chapter, covering learning, anxiety, addiction, hormones and aging, with practical guidance on how much and what kind of exercise to do. It turns exercise from a chore into a deliberate investment in your mind.\n\n> Read *Spark* and your next workout may feel like brain training.",
+  "book": {
+   "title": "Spark",
+   "author": "John J. Ratey",
+   "isbn10": "0316113506",
+   "isbn13": "9780316113502",
+   "cover": "https://covers.openlibrary.org/b/id/2379210-L.jpg"
+  }
+ },
+ {
   "id": "book-20261210-autobiography-of-benjamin-franklin",
   "title": "The Autobiography of Benjamin Franklin: 5 Lessons on Building Character and a Useful Life",
   "tags": [
