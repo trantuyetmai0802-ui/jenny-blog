@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20261220-why-zebras-dont-get-ulcers",
+  "title": "Why Zebras Don't Get Ulcers: 5 Lessons on Stress and Your Health",
+  "tags": [
+   "books",
+   "health",
+   "stress",
+   "biology"
+  ],
+  "color": "#c98a4b",
+  "genre": "health",
+  "date": 1797721200000,
+  "updated": 1797721200000,
+  "body": "A zebra chased by a lion experiences intense stress, but once the danger passes, its body calms down. Humans, on the other hand, can stay stressed for weeks about deadlines, money or a comment someone made. Neuroscientist Robert Sapolsky explains why that difference matters in *Why Zebras Don't Get Ulcers*.\n\n## The book in one sentence\n\nThe stress response evolved for short physical emergencies, and when we switch it on constantly with psychological worries, it can damage our health.\n\n## Lesson 1: Stress is meant to be short\n\nThe stress response mobilizes energy, increases heart rate and pauses long-term projects like digestion and repair. This is perfect for escaping a predator. The problem arises when the emergency never ends.\n\n## Lesson 2: Chronic stress affects the whole body\n\nSapolsky walks through how prolonged stress can affect the heart, digestion, immunity, growth, sleep and memory. Stress rarely causes disease alone, but it can make the body more vulnerable. Taking stress seriously is part of taking health seriously.\n\n## Lesson 3: Our thoughts can trigger the response\n\nHumans can activate the stress response just by thinking about a problem, even one that may never happen. Recognizing anticipatory worry helps you separate real threats from imagined ones.\n\n## Lesson 4: Some factors make stress worse\n\nSapolsky highlights psychological factors that intensify stress: lack of control, lack of predictability, lack of outlets for frustration, lack of social support and a sense that things are getting worse. Improving any of these can soften the impact.\n\n## Lesson 5: Social life shapes stress\n\nDrawing on his long research with baboons, Sapolsky shows that social rank and relationships influence stress levels. In humans, social status and support play similar roles. Strong connections are protective.\n\n## Try this today\n\n- **Notice what is in your control** in a stressful situation and act on one part.\n- **Create predictability** by planning tomorrow's schedule tonight.\n- **Find a healthy outlet** such as a walk, exercise or a hobby.\n- **Reach out to one friend** and share what has been weighing on you.\n- **Question one worry** by asking whether the threat is real and immediate.\n\n## Who should read it\n\nAnyone living with ongoing stress, health-conscious readers, students of biology and psychology, and people who enjoy science explained with humor.\n\n## The takeaway\n\nSapolsky is both an expert and a witty storyteller. The full book explains the biology in detail, including the links between stress, depression, sleep and aging, and ends with practical thoughts on managing stress better.\n\n> Read it and you'll understand your own stress in a completely new way.",
+  "book": {
+   "title": "Why Zebras Don't Get Ulcers",
+   "author": "Robert M. Sapolsky",
+   "isbn10": "0805073698",
+   "isbn13": "9780805073690",
+   "cover": "https://covers.openlibrary.org/b/id/581148-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261219-checklist-manifesto",
+  "title": "The Checklist Manifesto: 5 Lessons on Getting Things Right",
+  "tags": [
+   "books",
+   "productivity",
+   "checklists",
+   "teamwork"
+  ],
+  "color": "#b8553f",
+  "genre": "productivity",
+  "date": 1797634800000,
+  "updated": 1797634800000,
+  "body": "Experts are highly trained, yet they still make avoidable mistakes. Surgeon and writer Atul Gawande argues that the problem is not a lack of knowledge but the sheer complexity of modern work. In *The Checklist Manifesto*, he shows how a humble tool can help skilled people perform at their best.\n\n## The book in one sentence\n\nIn complex work, simple well-designed checklists catch the routine mistakes that even experts make and improve how teams communicate.\n\n## Lesson 1: Failures of ineptitude are preventable\n\nGawande distinguishes between failures of ignorance, when we don't know enough, and failures of ineptitude, when we know but fail to apply what we know. Today, the second kind is more common. Checklists target it.\n\n## Lesson 2: Aviation shows the way\n\nThe book recalls how pilots adopted checklists in the 1930s after a sophisticated new bomber crashed during a test flight because of a simple oversight. Instead of more training, they created a short list of essential checks. The practice became standard in aviation.\n\n## Lesson 3: Good checklists are short and practical\n\nEffective checklists are not detailed manuals. They focus on the critical steps most often missed, fit on one page and are used at clear pause points. Gawande describes two types: \"read-do\" and \"do-confirm.\"\n\n## Lesson 4: Checklists improve teamwork\n\nGawande helped develop a surgical safety checklist for the World Health Organization. Some of its most important items make team members introduce themselves and discuss concerns before an operation. Communication is part of safety.\n\n## Lesson 5: Discipline is humbling but powerful\n\nExperts often resist checklists because they seem beneath them. Gawande argues that accepting our limits is a sign of professionalism, not weakness. Using a checklist frees the mind to focus on the hard, unpredictable parts.\n\n## Try this today\n\n- **Identify one recurring mistake** in your work or home routine.\n- **Write a five-item checklist** for that task, focusing only on steps people skip.\n- **Choose a pause point**, such as before sending or before leaving, to run it.\n- **Add a communication step** asking teammates whether anyone has concerns.\n- **Revise the list after a week** to remove anything that is not essential.\n\n## Who should read it\n\nDoctors, managers, engineers, pilots, project leads and anyone whose work involves many steps where small errors have serious consequences.\n\n## The takeaway\n\nThe full book combines gripping stories from operating rooms, skyscraper construction and investing with Gawande's honest account of trying to improve his own field. It turns an ordinary tool into a powerful idea.\n\n> Read it and you might write your first checklist before you finish the last chapter.",
+  "book": {
+   "title": "The Checklist Manifesto",
+   "author": "Atul Gawande",
+   "isbn10": "0805091742",
+   "isbn13": "9780805091748",
+   "cover": "https://covers.openlibrary.org/b/id/11015669-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261218-e-myth-revisited",
+  "title": "The E-Myth Revisited: 5 Lessons on Building a Business That Works Without You",
+  "tags": [
+   "books",
+   "business",
+   "entrepreneurship",
+   "systems"
+  ],
+  "color": "#5b7458",
+  "genre": "business",
+  "date": 1797548400000,
+  "updated": 1797548400000,
+  "body": "Many people start a business to gain freedom, only to find they have bought themselves a demanding job with no time off. Michael Gerber calls this the entrepreneurial myth, the \"E-Myth.\" In *The E-Myth Revisited*, he explains why so many small businesses struggle and how to build one that runs on systems rather than heroics.\n\n## The book in one sentence\n\nA successful small business is built by working on it, designing systems that let it run predictably, not just by working in it every day.\n\n## Lesson 1: Being good at the work isn't enough\n\nGerber says most small businesses are started by \"technicians\": skilled people such as bakers, plumbers or designers who assume that knowing the work means knowing how to run a business. These are different skills, and confusing them leads to burnout.\n\n## Lesson 2: Balance three roles\n\nEvery owner has three personalities: the Entrepreneur who dreams about the future, the Manager who wants order, and the Technician who wants to do the work. Healthy businesses need all three. Notice which role you neglect.\n\n## Lesson 3: Work on your business, not just in it\n\nGerber's central advice is to step back and design how the business should work. Treat your company like a product to be improved, not a place where you do everything yourself.\n\n## Lesson 4: Think like a franchise\n\nGerber points to successful franchises as models: they run on documented systems so that ordinary people can deliver consistent results. Build your business as if you were going to replicate it many times, even if you never do.\n\n## Lesson 5: Innovate, measure, systematize\n\nHis development process has three steps: innovate to find better ways of doing things, quantify the results, and orchestrate the best methods into routine. Improvement becomes an ongoing habit, not an emergency.\n\n## Try this today\n\n- **List your three roles** and rate how much time you give each.\n- **Write down one process** you repeat often, step by step.\n- **Set aside an hour weekly** to work on the business rather than in it.\n- **Create a simple checklist** someone else could use to do a task as well as you.\n- **Measure one result**, such as response time or customer satisfaction, before changing anything.\n\n## Who should read it\n\nSmall business owners, freelancers, aspiring founders and anyone who feels trapped in a business they started.\n\n## The takeaway\n\nThe full book follows a pie shop owner named Sarah as Gerber guides her through these ideas, making the concepts easy to picture. It also offers detailed steps for organization, people and marketing strategies.\n\n> Read it before your next busy season and start building a business that serves your life.",
+  "book": {
+   "title": "The E-Myth Revisited",
+   "author": "Michael E. Gerber",
+   "isbn10": "0887307280",
+   "isbn13": "9780887307287",
+   "cover": "https://covers.openlibrary.org/b/id/14840294-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261217-make-your-bed",
+  "title": "Make Your Bed: 5 Lessons on Small Habits and Big Courage",
+  "tags": [
+   "books",
+   "self-improvement",
+   "discipline",
+   "resilience"
+  ],
+  "color": "#d1a948",
+  "genre": "self-improvement",
+  "date": 1797462000000,
+  "updated": 1797462000000,
+  "body": "Changing your life can feel overwhelming, so most of us never start. Admiral William McRaven, a retired Navy SEAL, believes change begins with something tiny. *Make Your Bed* grew from his famous 2014 commencement speech at the University of Texas and shares ten lessons from his SEAL training and career.\n\n## The book in one sentence\n\nSmall disciplined acts, teamwork, courage and refusing to quit can help anyone change their own life and maybe the world.\n\n## Lesson 1: Start the day with a small win\n\nIn SEAL training, recruits had to make their beds perfectly every morning. McRaven explains that completing one task first thing gives you a sense of pride and encourages the next. If the day goes badly, you still come home to a made bed.\n\n## Lesson 2: You can't paddle alone\n\nTrainees rowed small boats in teams, and no one could reach the finish without others. Life works the same way. Find people who help you paddle, and be that person for someone else.\n\n## Lesson 3: Life is not fair, keep going\n\nMcRaven describes being punished during training for things beyond his control. The point was to learn that unfairness happens and that complaining doesn't help. Accept it, then push forward.\n\n## Lesson 4: Failure can make you stronger\n\nSetbacks in training forced recruits to work harder and grow tougher. McRaven argues that failing, then learning from it, builds strength that success never could. Treat failure as part of the process.\n\n## Lesson 5: Never ring the bell\n\nAny trainee could quit by ringing a brass bell. Those who refused, even when exhausted, made it through. When things are hardest, remember that quitting is a choice you do not have to make.\n\n## Try this today\n\n- **Make your bed** as soon as you get up and notice how it feels.\n- **Thank someone who helps you paddle** through a difficult week.\n- **Drop one complaint** about something unfair and focus on your next step.\n- **Write down a recent failure** and the lesson it taught you.\n- **Choose one hard task** you will finish today instead of giving up.\n\n## Who should read it\n\nGraduates, young professionals, anyone facing a tough transition, and readers who like short, practical books with memorable stories.\n\n## The takeaway\n\nThe full book can be read in an evening, but each of its ten chapters, including lessons on courage, hope and rising to the occasion, pairs a principle with a story from McRaven's career. It is a compact source of motivation worth keeping on your nightstand.\n\n> Read it tonight, and make your bed tomorrow morning.",
+  "book": {
+   "title": "Make Your Bed",
+   "author": "William H. McRaven",
+   "isbn10": "1455570249",
+   "isbn13": "9781455570249",
+   "cover": "https://covers.openlibrary.org/b/id/7984714-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261216-wright-brothers",
+  "title": "The Wright Brothers: 5 Lessons on Persistence from the Inventors of Flight",
+  "tags": [
+   "books",
+   "history",
+   "innovation",
+   "persistence"
+  ],
+  "color": "#3d5a95",
+  "genre": "history-biography",
+  "date": 1797375600000,
+  "updated": 1797375600000,
+  "body": "How did two bicycle makers from Dayton, Ohio, with no university degrees and little money, solve a problem that had defeated well-funded experts? Historian David McCullough answers that question in *The Wright Brothers*, a vivid portrait of Wilbur and Orville Wright and the first powered, controlled flight at Kitty Hawk on December 17, 1903.\n\n## The book in one sentence\n\nCuriosity, careful observation, hard work and an unbreakable partnership allowed two ordinary brothers to achieve something the world thought impossible.\n\n## Lesson 1: Feed your curiosity\n\nThe Wrights grew up in a home full of books, and their father encouraged them to read widely and think for themselves. Their interest in flight began with reading and grew into a disciplined study. Curiosity is the raw material of every breakthrough.\n\n## Lesson 2: Observe before you build\n\nWilbur spent hours watching birds and noticed how they twisted their wings to keep balance. That insight led to the brothers' system of wing-warping for control. Careful observation of how things really work beats copying what others assume.\n\n## Lesson 3: Test your assumptions\n\nWhen their gliders performed worse than published data predicted, the brothers built their own wind tunnel and tested many wing shapes. They trusted measurement over reputation. When results surprise you, check the numbers yourself.\n\n## Lesson 4: Choose the right conditions\n\nThey picked the remote beaches of Kitty Hawk, North Carolina, for its steady winds and soft sand, accepting hard living conditions to get the best testing ground. Success often depends on putting yourself where progress is possible.\n\n## Lesson 5: Persist through doubt and ridicule\n\nEven after their first flights, many people, including newspapers, ignored or doubted them. The brothers kept improving their machines and finally won worldwide fame with public demonstrations in France and the United States. Quiet persistence outlasted the skeptics.\n\n## Try this today\n\n- **Read outside your field** for thirty minutes to spark new ideas.\n- **Observe a problem closely** before attempting a solution, and write down what you notice.\n- **Test one assumption** you have been accepting without proof.\n- **Find a trusted partner** to share a challenging project with.\n- **Keep going after one failure** by noting what you learned and trying again.\n\n## Who should read it\n\nHistory lovers, engineers, entrepreneurs, students and anyone working on a long, difficult project that others do not yet understand.\n\n## The takeaway\n\nMcCullough draws on the family's letters and diaries to bring the brothers, and their devoted sister Katharine, vividly to life. The full book reads like an adventure story and shows how character shaped one of history's great achievements.\n\n> Read it and you may look up at the next plane overhead with new admiration.",
+  "book": {
+   "title": "The Wright Brothers",
+   "author": "David McCullough",
+   "isbn10": "1476728747",
+   "isbn13": "9781476728742",
+   "cover": "https://covers.openlibrary.org/b/id/7317364-L.jpg"
+  }
+ },
+ {
   "id": "book-20261215-emotional-intelligence",
   "title": "Emotional Intelligence: 5 Lessons on Why Feelings Matter as Much as IQ",
   "tags": [
