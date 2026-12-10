@@ -1,5 +1,115 @@
 [
  {
+  "id": "book-20261230-total-money-makeover",
+  "title": "The Total Money Makeover: 5 Lessons on Getting Out of Debt and Building Wealth",
+  "tags": [
+   "books",
+   "money",
+   "debt",
+   "budgeting"
+  ],
+  "color": "#c98a4b",
+  "genre": "money",
+  "date": 1798585200000,
+  "updated": 1798585200000,
+  "body": "Debt can feel normal: car payments, credit cards and student loans are part of everyday life for many people. Radio host Dave Ramsey argues that this normal is keeping people broke and stressed. *The Total Money Makeover* offers a step-by-step plan for getting out of debt and building wealth, with an emphasis on behavior over theory.\n\n## The book in one sentence\n\nPersonal finance is mostly about behavior, and a focused, step-by-step plan can help anyone escape debt and build lasting wealth.\n\n## Lesson 1: Money is mostly behavior\n\nRamsey believes that most people know what they should do with money but struggle to do it. Changing habits and attitudes matters more than finding the perfect investment. Start by taking responsibility for your choices.\n\n## Lesson 2: Challenge debt myths\n\nHe criticizes common beliefs, such as that debt is necessary to build credit or that car payments are unavoidable. Whether or not you agree with every point, questioning these assumptions can reveal new options.\n\n## Lesson 3: Follow the baby steps\n\nRamsey's plan begins with a small starter emergency fund, then paying off all debts except the mortgage, then building a fuller emergency fund of several months of expenses. Later steps focus on retirement investing, saving for children's education, paying off the home early and building wealth.\n\n## Lesson 4: Use the debt snowball\n\nList debts from smallest to largest balance, pay minimums on all but the smallest and attack that one with every extra dollar. Each paid-off debt builds motivation. Ramsey values these quick wins more than mathematical optimization.\n\n## Lesson 5: Give every dollar a job\n\nRamsey recommends a written monthly budget in which every dollar of income is assigned a purpose before the month begins. Some people use cash envelopes to keep spending in check.\n\n## Try this today\n\n- **List all your debts** from smallest to largest balance.\n- **Write a zero-based budget** for next month, assigning every dollar a purpose.\n- **Start a small emergency fund** to avoid new debt when surprises happen.\n- **Cancel one unnecessary expense** and direct the money to your smallest debt.\n- **Talk with your partner** about shared financial goals for the year.\n\n## Who should read it\n\nPeople struggling with debt, families who want a clear financial plan and readers who prefer motivational, straightforward advice.\n\n## The takeaway\n\nThe full book includes many stories from people who followed the plan and explains each step in detail. Some of Ramsey's advice is debated by other experts, but his focus on discipline and clear goals has helped many readers change their finances.\n\n> Read it before the new year and start your own money makeover.",
+  "book": {
+   "title": "The Total Money Makeover",
+   "author": "Dave Ramsey",
+   "isbn10": "1595555277",
+   "isbn13": "9781595555274",
+   "cover": "https://covers.openlibrary.org/b/id/7282912-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261229-blue-ocean-strategy",
+  "title": "Blue Ocean Strategy: 5 Lessons on Making the Competition Irrelevant",
+  "tags": [
+   "books",
+   "business",
+   "strategy",
+   "innovation"
+  ],
+  "color": "#b8553f",
+  "genre": "business",
+  "date": 1798498800000,
+  "updated": 1798498800000,
+  "body": "Most companies fight for customers in crowded markets, cutting prices and copying rivals until profits shrink. Professors W. Chan Kim and Renée Mauborgne suggest another path. In *Blue Ocean Strategy*, they argue that the best opportunities come from creating new market space where competition doesn't yet exist.\n\n## The book in one sentence\n\nInstead of battling rivals in crowded \"red oceans,\" businesses can create \"blue oceans\" of uncontested demand by offering a leap in value at lower cost.\n\n## Lesson 1: Red oceans versus blue oceans\n\nRed oceans are existing industries where companies compete for a fixed share of demand. Blue oceans are new markets where demand is created rather than fought over. The authors encourage leaders to look for the second.\n\n## Lesson 2: Pursue value innovation\n\nTraditional strategy says you must choose between differentiation and low cost. Blue ocean strategy aims for both by rethinking what customers truly value. Cirque du Soleil, a key example, combined elements of circus and theater to create something new.\n\n## Lesson 3: Use the four actions framework\n\nThe authors ask four questions: Which factors should be eliminated? Which should be reduced? Which should be raised? Which should be created? This framework helps you redesign your offering instead of copying competitors.\n\n## Lesson 4: Look beyond current customers\n\nBlue oceans often lie among noncustomers: people who don't use an industry's products at all. Understanding why they stay away reveals ideas for new offerings and markets.\n\n## Lesson 5: Execute with fair process\n\nStrategy fails if people resist it. The authors emphasize involving employees, explaining decisions and setting clear expectations, so the team understands and supports the change.\n\n## Try this today\n\n- **Draw a simple strategy canvas** comparing your offering with competitors on key factors.\n- **Apply the four questions** to one product or service.\n- **Talk to a noncustomer** about why they don't buy from your industry.\n- **Look at alternative industries** that solve the same problem differently.\n- **Explain a decision clearly** to your team, including the reasons behind it.\n\n## Who should read it\n\nEntrepreneurs, managers, strategists, marketers and anyone looking for fresh ideas in a competitive market.\n\n## The takeaway\n\nThe full book contains detailed tools, frameworks and case studies across many industries, showing how to formulate and execute a blue ocean strategy. It is a practical guide for anyone tired of competing on price alone.\n\n> Read it and you might discover a market no one else has noticed yet.",
+  "book": {
+   "title": "Blue Ocean Strategy",
+   "author": "W. Chan Kim and Renée Mauborgne",
+   "isbn10": "1596590688",
+   "isbn13": "9781596590687",
+   "cover": "https://covers.openlibrary.org/b/id/876869-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261228-four-thousand-weeks",
+  "title": "Four Thousand Weeks: 5 Lessons on Time Management for Mortals",
+  "tags": [
+   "books",
+   "productivity",
+   "time",
+   "meaning"
+  ],
+  "color": "#d1a948",
+  "genre": "productivity",
+  "date": 1798412400000,
+  "updated": 1798412400000,
+  "body": "Most productivity books promise that with the right system you'll finally get everything done. Oliver Burkeman argues the opposite. In *Four Thousand Weeks*, named after the approximate length of an average human life, he says accepting our limits is the key to using our time well.\n\n## The book in one sentence\n\nSince we can never do everything, a meaningful life comes from facing our limits, choosing what to neglect and fully committing to what matters.\n\n## Lesson 1: Efficiency won't save you\n\nBurkeman explains the efficiency trap: the faster you get through tasks, the more tasks appear. Answering emails quickly generates more emails. Trying to clear the decks forever is a losing battle.\n\n## Lesson 2: Choose what to neglect\n\nBecause time is finite, every choice means giving up others. Rather than trying to fit everything in, decide consciously which ambitions and tasks you will leave undone. This frees energy for what you value most.\n\n## Lesson 3: Limit your work in progress\n\nBurkeman suggests working on only a few projects at once and finishing one before starting another. Focusing your attention makes progress visible and reduces overwhelm.\n\n## Lesson 4: Embrace patience and rest\n\nMany valuable things, such as relationships, skills and creative work, take time and can't be rushed. Burkeman also defends rest and hobbies done for their own sake, not as tools for productivity.\n\n## Lesson 5: Find freedom in your smallness\n\nBurkeman offers what he calls \"cosmic insignificance therapy\": in the vastness of the universe, our lives are brief and small. Rather than depressing, this can relieve pressure to achieve something extraordinary and help you enjoy ordinary moments.\n\n## Try this today\n\n- **Write a list of things to neglect** this week to make room for priorities.\n- **Limit active projects** to three and finish one before adding another.\n- **Do the important task first**, even if only for a short block.\n- **Schedule a hobby** that you do purely for enjoyment.\n- **Accept one unfinished task** without guilt.\n\n## Who should read it\n\nBusy professionals, people who feel constantly behind, productivity enthusiasts who are tired of hacks and anyone reflecting on how they want to spend the year ahead.\n\n## The takeaway\n\nThe full book blends philosophy, psychology and practical advice in an honest and humorous voice, and offers many more ideas for living with finite time. It can change how you think about plans and goals, especially at the turn of a new year.\n\n> Read it and you may find relief in finally letting go of doing it all.",
+  "book": {
+   "title": "Four Thousand Weeks",
+   "author": "Oliver Burkeman",
+   "isbn10": "1250849357",
+   "isbn13": "9781250849359",
+   "cover": "https://covers.openlibrary.org/b/id/11990973-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261227-paradox-of-choice",
+  "title": "The Paradox of Choice: 5 Lessons on Why More Options Can Make Us Less Happy",
+  "tags": [
+   "books",
+   "psychology",
+   "decisions",
+   "happiness"
+  ],
+  "color": "#3d5a95",
+  "genre": "psychology",
+  "date": 1798326000000,
+  "updated": 1798326000000,
+  "body": "We assume that more options mean more freedom and more happiness. Yet standing in front of a wall of choices often leaves us anxious and unsatisfied. Psychologist Barry Schwartz explores this puzzle in *The Paradox of Choice*, explaining how abundance can backfire and what we can do about it.\n\n## The book in one sentence\n\nBeyond a certain point, more choice increases stress, regret and dissatisfaction, so learning to limit and simplify our decisions can make us happier.\n\n## Lesson 1: Too many options can paralyze\n\nSchwartz discusses research in which shoppers offered a smaller selection of jams were more likely to buy than those offered a large one. When choices multiply, deciding becomes harder and we may avoid choosing at all.\n\n## Lesson 2: Maximizers versus satisficers\n\nMaximizers try to find the best possible option, while satisficers look for one that is good enough. Schwartz argues that maximizers often make objectively good choices but feel worse about them. Aim for \"good enough\" in most decisions.\n\n## Lesson 3: Every choice has hidden costs\n\nChoosing one option means giving up others. Thinking about those missed alternatives, called opportunity costs, can reduce satisfaction with what we chose. Too much comparison spoils good decisions.\n\n## Lesson 4: Regret and high expectations\n\nWith so many options, we expect perfection and blame ourselves when results disappoint. Schwartz suggests lowering expectations and accepting that no choice is flawless.\n\n## Lesson 5: Choose when to choose\n\nSchwartz recommends deciding which decisions really matter and simplifying the rest with rules, habits or defaults. Making some choices final rather than reversible can also increase satisfaction.\n\n## Try this today\n\n- **Pick one area** where good enough really is good enough.\n- **Set a rule** to limit options, such as comparing only three products.\n- **Make one decision final** instead of keeping your options open.\n- **Practise gratitude** for something you chose rather than thinking about alternatives.\n- **Reduce comparisons** by unfollowing one source that fuels envy.\n\n## Who should read it\n\nAnyone overwhelmed by decisions, chronic perfectionists, shoppers facing endless options and readers who enjoy practical psychology.\n\n## The takeaway\n\nThe full book examines decision-making, adaptation, social comparison and depression in more depth, and ends with practical steps for managing choice. In a world of endless options, it offers welcome clarity and relief.\n\n> Read it and you may find that making fewer choices brings more peace.",
+  "book": {
+   "title": "The Paradox of Choice",
+   "author": "Barry Schwartz",
+   "isbn10": "0060005696",
+   "isbn13": "9780060005696",
+   "cover": "https://covers.openlibrary.org/b/id/20381-L.jpg"
+  }
+ },
+ {
+  "id": "book-20261226-blue-zones",
+  "title": "The Blue Zones: 5 Lessons on Living Longer from the Longest-Lived People",
+  "tags": [
+   "books",
+   "health",
+   "longevity",
+   "lifestyle"
+  ],
+  "color": "#5b7458",
+  "genre": "health",
+  "date": 1798239600000,
+  "updated": 1798239600000,
+  "body": "Most longevity advice focuses on supplements, strict diets or intense workouts. Explorer and writer Dan Buettner took a different approach. Working with National Geographic and teams of researchers, he visited communities where unusually many people live long, healthy lives. *The Blue Zones* describes what they have in common.\n\n## The book in one sentence\n\nThe world's longest-lived people don't chase longevity; their environments and daily routines quietly support movement, purpose, moderate eating and strong social ties.\n\n## Lesson 1: Move naturally\n\nPeople in the blue zones, such as Sardinia in Italy and Okinawa in Japan, rarely go to gyms. Instead, they walk, garden, do housework and climb hills as part of daily life. Design your days so movement happens without needing willpower.\n\n## Lesson 2: Have a reason to get up\n\nOkinawans speak of *ikigai* and people in Costa Rica's Nicoya Peninsula of a *plan de vida*, a sense of purpose. Knowing why you wake up in the morning gives energy and direction at every age.\n\n## Lesson 3: Eat a little less, and mostly plants\n\nOkinawans follow a saying reminding them to stop eating when they are about 80 percent full. Across the blue zones, diets are rich in vegetables, beans and whole grains, with meat eaten sparingly.\n\n## Lesson 4: Slow down\n\nEveryone experiences stress, but long-lived people have routines that shed it, such as prayer, naps, remembering ancestors or gathering with friends. Build a daily ritual that helps you downshift.\n\n## Lesson 5: Belong to the right tribe\n\nStrong families, faith communities such as the Seventh-day Adventists of Loma Linda, California, and close circles of friends are common threads. The people around us shape our habits, so choose companions who support healthy living.\n\n## Try this today\n\n- **Add natural movement** by walking or cycling for one errand.\n- **Write down your reason** for getting up in the morning.\n- **Stop at 80 percent full** at your next meal and notice how you feel.\n- **Create a downshift ritual**, such as a short walk or quiet tea in the afternoon.\n- **Plan time with loved ones** who encourage healthy habits.\n\n## Who should read it\n\nAnyone interested in health and longevity, people planning healthy routines for the year ahead and readers who enjoy travel stories.\n\n## The takeaway\n\nThe full book introduces individual centenarians and their communities in rich detail, then distills the findings into practical lessons. It is as much about community, purpose and joy as about diet, which makes it unusually encouraging.\n\n> Read it and you may start designing a life that helps you live longer without trying so hard.",
+  "book": {
+   "title": "The Blue Zones",
+   "author": "Dan Buettner",
+   "isbn10": "1426204000",
+   "isbn13": "9781426204005",
+   "cover": "https://covers.openlibrary.org/b/id/6302240-L.jpg"
+  }
+ },
+ {
   "id": "book-20261225-daring-greatly",
   "title": "Daring Greatly: 5 Lessons on the Courage to Be Vulnerable",
   "tags": [
