@@ -6,12 +6,12 @@
 <title>5 Book Lessons</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233d5a95'/%3E%3Cpath d='M12 22c8-3 14-2 20 3 6-5 12-6 20-3v24c-8-3-14-2-20 3-6-5-12-6-20-3z' fill='%23f4ecd6' stroke='%23efc55a' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M32 25v24' stroke='%23efc55a' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE: expressive, warm, hand-made — a painter's journal
    IDEA: every page is a canvas; the blog lives under a swirling, brush-stroked night sky
    PICTURE: an original post-impressionist landscape painted live in thick dabs of paint
-   COLOUR and TYPE: ultramarine night, chrome yellow, olive and ochre; Fraunces italic titles, Lora reading, Be Vietnam Pro interface
+   COLOUR and TYPE: ultramarine night, chrome yellow, olive and ochre; Be Vietnam Pro (sans-serif) everywhere
    LAYOUT: painted hero with the cover story, then paper-canvas cards scattered on the night */
 :root{color-scheme:dark;--night:#1a2440;--night2:#253256;--sky:#3d5a95;--gold:#dcb64e;--ochre:#c79a45;--olive:#5b7458;--red:#b8553f;--paper:#ece3cc;--ink:#1c2240;--soft:#5c5a6e;--cream:#f3ead2;--line:rgba(28,34,64,.15)}
 *{box-sizing:border-box;min-width:0}
@@ -40,11 +40,21 @@ a{color:inherit}
 .logo .mk .spin{animation:turn 9s linear infinite;transform-origin:0 0}
 .logo:hover .mk .spin{animation-duration:3s}
 @keyframes turn{to{transform:rotate(360deg)}}
-#siteName{display:inline-block;font:italic 800 28px/1.05 Fraunces,serif;color:#2f4f9a;text-shadow:0 0 12px rgba(240,232,210,.95),0 0 3px rgba(240,232,210,.9)}
-.logo small{display:block;font:italic 400 15px/1.3 Lora,serif;color:#3f5c3c;margin-top:3px;text-shadow:0 0 10px rgba(240,232,210,.95),0 0 3px rgba(240,232,210,.9)}
+#siteName{display:inline-block;font:800 28px/1.05 "Be Vietnam Pro",sans-serif;color:#2f4f9a;text-shadow:0 0 12px rgba(240,232,210,.95),0 0 3px rgba(240,232,210,.9)}
+.logo small{display:block;font:400 15px/1.3 "Be Vietnam Pro",sans-serif;color:#3f5c3c;margin-top:3px;text-shadow:0 0 10px rgba(240,232,210,.95),0 0 3px rgba(240,232,210,.9)}
 .nav{display:flex;gap:8px;flex-wrap:wrap}
 .nav .btn{background:rgba(26,36,64,.6)}
 .nav .btn.pri{background:var(--gold)}
+.logo{margin-right:0!important}
+.hs{flex:1 1 240px;max-width:400px;margin:0 auto 0 8px;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(243,234,210,.4);background:rgba(26,36,64,.72);color:var(--cream);backdrop-filter:blur(4px)}
+.hs:focus-within{border-color:var(--gold)}
+.hs span{opacity:.75;font-size:18px}
+.hs input{all:unset;flex:1;min-width:0;font-size:15.5px;color:var(--cream)}
+.hs input::placeholder{color:rgba(243,234,210,.65)}
+.nav #signB{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.avb{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:800 19px "Be Vietnam Pro",sans-serif;color:#f6efdc;text-decoration:none;box-shadow:0 0 0 2px var(--gold);overflow:hidden}
+.avb img{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.hs{order:9;flex-basis:100%;max-width:none;margin:2px 0 0}.nav .btn{min-height:40px;padding:0 14px;font-size:14px}.avb{width:40px;height:40px}.cov{padding-top:250px!important}.hero.small{min-height:300px!important}}
 .note{position:relative;z-index:4;background:var(--gold);color:var(--ink);font-size:14px;padding:8px max(4vw,16px);text-align:center}
 .hero{position:relative;min-height:clamp(560px,78vh,760px);overflow:hidden;isolation:isolate}
 .hero.small{min-height:260px}
@@ -52,25 +62,55 @@ a{color:inherit}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 75%,var(--night))}
 </style>
+<style>
+/* try-this-today footer, my progress, dashboard */
+.prose .try .rnd{font-size:13px;font-weight:600;color:#f6efdc;opacity:.8;margin-left:6px;letter-spacing:0}
+.prose .try .tfoot{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:14px 0 12px;padding:14px 16px;border-radius:10px;background:rgba(246,239,220,.14);font-size:14.5px;line-height:1.5}
+.prose .try .tfoot .btn{min-height:40px;font-size:14px;border-color:#efc55a;color:#efc55a}
+.prose .try .tfoot a{color:#efc55a;font-weight:600}
+.dash{position:relative;z-index:2;margin-top:-110px;padding-bottom:60px}
+.dh{font:800 34px/1.1 "Be Vietnam Pro",sans-serif;color:var(--gold);margin:0 0 8px}
+.who2{margin:0 0 18px;opacity:.85}.mut{font-size:13.5px;opacity:.75}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin:0 0 16px}
+.tile{padding:16px 18px;border-radius:10px}.tile b{display:block;font:800 30px/1.1 "Be Vietnam Pro",sans-serif}.tile span{font-size:13px;color:var(--soft)}
+.dc{padding:20px 22px;border-radius:10px;margin:0 0 16px}.dc h2{font:800 20px "Be Vietnam Pro",sans-serif;margin:0 0 14px}.dc .mut{opacity:1;color:var(--soft)}
+.bdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.bdg div{padding:12px;border-radius:10px;border:1.5px solid var(--line);opacity:.55}.bdg div.on{opacity:1;background:rgba(239,197,90,.35);border-color:#d6a93a}
+.bdg b{display:block;font-size:15px}.bdg small{font-size:12.5px;color:var(--soft)}
+.mb{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.mb b{display:block}.mb small{display:block;font-size:12.5px;color:var(--soft)}.mb i,.bl i{display:block;height:8px;border-radius:4px;background:rgba(28,34,64,.12);overflow:hidden;margin-top:6px}.mb u,.bl u{display:block;height:100%;background:#5b7458;text-decoration:none}
+.rng{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.chart{display:flex;align-items:flex-end;gap:2px;height:120px}.chart i{flex:1;height:100%;display:flex;align-items:flex-end}.chart u{display:block;width:100%;min-height:2px;background:#3d5a95;border-radius:2px 2px 0 0}
+.cx{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:6px}
+.tw{overflow-x:auto}.dc table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}.dc th{text-align:left;font-weight:700;padding:8px 6px;border-bottom:1.5px solid var(--line)}.dc td{padding:8px 6px;border-bottom:1px solid var(--line)}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) 90px 36px;gap:10px;align-items:center;font-size:13.5px;padding:3px 0}.bl i{margin:0}.bl u{background:#3d5a95}.bl b{text-align:right}
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.dc select.f{max-width:520px}
+details.dc summary{cursor:pointer}
+@media(max-width:820px){.dash{margin-top:-60px}}
+</style>
 <div class="note" id="note" hidden></div>
 <header class="mast">
   <div class="wrap">
     <a class="logo" href="#home"><span class="mk" aria-hidden="true"><svg viewBox="-25 -25 50 50"><g class="spin"><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(0)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(30)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(60)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(90)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(120)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(150)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(180)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(210)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(240)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(270)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(300)" stroke="#e9c45a" stroke-width="3.2" stroke-linecap="round" fill="none"/><path d="M0 -9 C5 -13 6 -18 3 -22" transform="rotate(330)" stroke="#c98a4b" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle r="7.5" fill="#e9c45a"/><path d="M-4 -1 A4.5 4.5 0 1 0 1 -4" stroke="#c98a4b" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></svg></span><span><span id="siteName">5 Book Lessons</span><small id="siteTag">One book a day, five lessons that stick</small></span></a>
+    <label class="hs"><span aria-hidden="true">⌕</span><input id="hq" type="search" placeholder="Search books, authors, ideas…" aria-label="Search books" autocomplete="off"></label>
     <nav class="nav" id="nav"><a class="btn" href="#home">Home</a></nav>
   </div>
 </header>
 
 <style>
 .cov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:32px;align-items:end;padding-top:150px;padding-bottom:56px;min-height:inherit}
-.cov h1{margin:0;align-self:center;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:italic 600 clamp(34px,5vw,64px)/1.1 Fraunces,serif;color:#efc55a;letter-spacing:.005em}
+.cov h1{margin:0;align-self:center;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:600 clamp(34px,5vw,64px)/1.1 "Be Vietnam Pro",sans-serif;color:#efc55a;letter-spacing:.005em}
 .cov h1 span{display:inline-block;padding:.12em .55em .2em .45em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .5' numOctaves='2' seed='3'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='14'/%3E%3C/filter%3E%3Cpath filter='url(%23r)' d='M14 22 C120 8 280 14 388 18 L392 78 C280 92 130 86 10 82 Z' fill='%2334507f'/%3E%3Cpath filter='url(%23r)' d='M30 30 C150 22 260 26 370 30' stroke='%23456495' stroke-width='6' fill='none' opacity='.7'/%3E%3Cpath filter='url(%23r)' d='M24 70 C150 76 270 72 380 66' stroke='%23293f6b' stroke-width='7' fill='none' opacity='.7'/%3E%3C/svg%3E") center/100% 100% no-repeat;text-shadow:1px 2px 0 rgba(26,36,64,.45)}
 .cov h1 span:nth-child(2){margin-left:.9em;transform:rotate(-1.2deg)}
 .feat{align-self:end;padding:26px 28px 24px;border-radius:6px;transform:rotate(1.2deg);transition:transform .35s}
 .feat:hover{transform:rotate(0) translateY(-4px)}
 .feat .k{font-size:13px;font-weight:600;color:var(--red)}
-.feat h2{font:italic 800 32px/1.1 Fraunces,serif;margin:6px 0 10px;text-wrap:balance}
+.feat h2{font:800 32px/1.1 "Be Vietnam Pro",sans-serif;margin:6px 0 10px;text-wrap:balance}
 .feat h2 a{text-decoration:none}
-.feat p{font:16px/1.65 Lora,serif;margin:0 0 18px;color:#3a3a4a}
+.feat p{font:16px/1.65 "Be Vietnam Pro",sans-serif;margin:0 0 18px;color:#3a3a4a}
+.tb1{display:block}.tsub{display:block;margin-top:.35em;font-size:.56em;font-weight:600;line-height:1.3;color:var(--red);letter-spacing:0}
+.card h2 .tb1,.feat h2 .tb1{font-size:1.08em;letter-spacing:-.01em}.post h1 .tb1{letter-spacing:-.015em}.post h1 .tsub{font-size:.46em;color:#3d5a95}
 .stroke{display:block;width:100%;height:22px;margin:-6px 0 8px}
 @media(max-width:820px){.cov{grid-template-columns:1fr;padding-top:180px}.cov h1{align-self:start;font-size:clamp(28px,8.5vw,42px)}.hero.small{min-height:250px}.post,.ed{margin-top:-50px}}
 </style>
@@ -81,14 +121,14 @@ a{color:inherit}
 .tools input::placeholder{color:rgba(243,234,210,.6)}
 .chip{min-height:38px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(243,234,210,.35);background:transparent;cursor:pointer;font-size:14px;color:var(--cream)}
 .chip.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
-.h3{font:italic 800 30px/1.1 Fraunces,serif;color:var(--gold);margin:40px 0 18px}
+.h3{font:800 30px/1.1 "Be Vietnam Pro",sans-serif;color:var(--gold);margin:40px 0 18px}
 .grid{list-style:none;padding:0;margin:0 0 72px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px}
 .card{padding:22px 24px 20px;border-radius:5px;transition:transform .3s}
 .card:nth-child(3n+1){transform:rotate(-.8deg)}.card:nth-child(3n+2){transform:rotate(.7deg)}
 .card:hover{transform:rotate(0) translateY(-5px)}
-.card h2{font:italic 800 25px/1.15 Fraunces,serif;margin:2px 0 8px;text-wrap:balance}
+.card h2{font:800 25px/1.15 "Be Vietnam Pro",sans-serif;margin:2px 0 8px;text-wrap:balance}
 .card h2 a{text-decoration:none}.card h2 a:hover{color:var(--sky)}
-.card p{font:15.5px/1.6 Lora,serif;margin:0 0 12px;color:#3a3a4a}
+.card p{font:15.5px/1.6 "Be Vietnam Pro",sans-serif;margin:0 0 12px;color:#3a3a4a}
 .meta{font-size:13.5px;color:var(--soft);display:flex;gap:6px 12px;flex-wrap:wrap}
 .tag{color:var(--sky);font-weight:600}
 .empty{padding:48px 0;text-align:center;opacity:.85}
@@ -96,10 +136,10 @@ a{color:inherit}
 
 <style>
 .post{max-width:760px;margin:-120px auto 72px;padding:clamp(28px,5vw,56px);border-radius:6px;position:relative;z-index:2}
-.post h1{font:italic 800 clamp(34px,5.5vw,56px)/1.02 Fraunces,serif;margin:4px 0 14px;text-wrap:balance}
-.prose{font:18px/1.8 Lora,serif}
-.prose h2{font:italic 800 28px/1.2 Fraunces,serif;margin:1.5em 0 .4em}.prose h3{font:italic 600 22px Fraunces,serif;margin:1.3em 0 .3em}
-.prose blockquote{margin:1.4em 0;padding:6px 0 6px 22px;border-left:5px solid var(--gold);font-style:italic;color:#4a4a5a}
+.post h1{font:800 clamp(34px,5.5vw,56px)/1.02 "Be Vietnam Pro",sans-serif;margin:4px 0 14px;text-wrap:balance}
+.prose{font:18px/1.8 "Be Vietnam Pro",sans-serif}
+.prose h2{font:800 28px/1.2 "Be Vietnam Pro",sans-serif;margin:1.5em 0 .4em}.prose h3{font:600 22px "Be Vietnam Pro",sans-serif;margin:1.3em 0 .3em}
+.prose blockquote{margin:1.4em 0;padding:6px 0 6px 22px;border-left:5px solid var(--gold);color:#4a4a5a}
 .prose pre{background:rgba(28,34,64,.08);padding:16px;border-radius:8px;overflow-x:auto;font-size:14px}
 .prose code{font-size:.86em;background:rgba(28,34,64,.08);padding:2px 5px;border-radius:4px}.prose pre code{background:none;padding:0}
 .prose hr{border:0;text-align:center;margin:2em 0}.prose hr::after{content:"✺ ✺ ✺";color:var(--ochre);letter-spacing:.6em}
@@ -107,7 +147,7 @@ a{color:inherit}
 .prose a{color:var(--sky)}
 .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px dashed var(--line)}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.pn a{display:block;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;text-decoration:none;font:italic 600 17px Fraunces,serif}
+.pn a{display:block;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;text-decoration:none;font:600 17px "Be Vietnam Pro",sans-serif}
 .pn small{display:block;font:500 13px "Be Vietnam Pro";color:var(--soft);font-style:normal}
 </style>
 
@@ -116,29 +156,29 @@ a{color:inherit}
 .ed .pane{padding:24px;border-radius:6px}
 .ed label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
 .f{width:100%;min-height:44px;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:rgba(255,255,255,.55);color:var(--ink);font-size:16px;margin-bottom:16px}
-.ttl{font:italic 800 26px/1.25 Fraunces,serif}
-textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
+.ttl{font:800 26px/1.25 "Be Vietnam Pro",sans-serif}
+textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:vertical}
 .tb{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
 .tb button{min-width:44px;min-height:40px;border:1.5px solid var(--line);background:rgba(255,255,255,.5);border-radius:8px;cursor:pointer;font-weight:700;color:var(--ink)}
 .sw{display:flex;gap:10px;margin-bottom:18px}
 .sw button{width:38px;height:38px;border-radius:50% 45% 52% 48%;border:3px solid transparent;cursor:pointer}
 .sw button.on{border-color:var(--ink)}
 .pv{max-height:82vh;overflow:auto}
-.pv h1{font:italic 800 34px/1.08 Fraunces,serif;margin:4px 0 12px}
+.pv h1{font:800 34px/1.08 "Be Vietnam Pro",sans-serif;margin:4px 0 12px}
 .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;grid-column:1/-1;position:sticky;bottom:0;background:var(--night);padding:12px 0;border-top:1px solid rgba(243,234,210,.2);z-index:3}
 .bar span{margin-right:auto;font-size:14px;opacity:.85}
 .pvt{display:none!important}
 @media(max-width:820px){.ed{grid-template-columns:1fr}.pv{display:none}.ed.show .pv{display:block}.ed.show .wr{display:none}.pvt{display:inline-flex!important}}
 .ov{position:fixed;inset:0;background:rgba(6,12,30,.65);display:grid;place-items:center;padding:16px;z-index:9}
 .dl{border-radius:8px;padding:26px;width:min(440px,100%)}
-.dl h3{font:italic 800 26px Fraunces,serif;margin:0 0 12px}
+.dl h3{font:800 26px "Be Vietnam Pro",sans-serif;margin:0 0 12px}
 .dl .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:8px}
 /* book reviews */
 .cvr{float:right;width:84px;margin:0 0 8px 14px;border-radius:3px;box-shadow:3px 4px 0 rgba(26,36,64,.3);background:#d9cfb4;aspect-ratio:2/3;object-fit:cover}
 .feat .cvr{width:104px}
 .bk{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;margin:26px 0;padding:20px;border:1.5px dashed rgba(28,34,64,.25);border-radius:10px;background:rgba(255,255,255,.3)}
 .bk img{width:100%;border-radius:3px;box-shadow:4px 5px 0 rgba(26,36,64,.3);aspect-ratio:2/3;object-fit:cover;background:#d9cfb4}
-.bk h3{font:italic 800 24px/1.15 Fraunces,serif;margin:0 0 4px}.bk .by{color:var(--soft);margin:0 0 14px}
+.bk h3{font:800 24px/1.15 "Be Vietnam Pro",sans-serif;margin:0 0 4px}.bk .by{color:var(--soft);margin:0 0 14px}
 .bk small{display:block;margin-top:10px;color:var(--soft);font-size:12.5px}
 .disc{font-size:13px;opacity:.85;padding-bottom:22px;line-height:1.5}
 @media(max-width:560px){.bk{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px}.bk h3{font-size:19px}}
@@ -152,67 +192,67 @@ textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
 .cw{position:relative;display:block;aspect-ratio:2/3;border-radius:3px;overflow:hidden;box-shadow:4px 5px 0 rgba(26,36,64,.32);background:var(--pc,#3d5a95)}
 .cw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cw .pc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12% 10%;color:#f6efdc;background:linear-gradient(160deg,rgba(255,255,255,.12),transparent 40%),repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 6px,transparent 6px 14px)}
-.cw .pc b{font:italic 800 clamp(11px,1.6vw,17px)/1.1 Fraunces,serif}.cw .pc i{font-size:11px;opacity:.85}
+.cw .pc b{font:800 clamp(11px,1.6vw,17px)/1.1 "Be Vietnam Pro",sans-serif}.cw .pc i{font-size:11px;opacity:.85}
 .card .cw{float:right;width:84px;margin:0 0 8px 14px}.feat .cw{float:right;width:104px;margin:0 0 8px 16px}
 #prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:8;transition:width .1s}
 .bh{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px;align-items:center;margin:6px 0 26px}
 .bh .cw{transform:rotate(-3deg);box-shadow:8px 10px 0 rgba(26,36,64,.3)}
-.bh h1{margin:10px 0 6px}.bh .by{font:italic 400 19px Lora,serif;color:var(--soft);margin:0 0 14px}
+.bh h1{margin:10px 0 6px}.bh .by{font:400 19px "Be Vietnam Pro",sans-serif;color:var(--soft);margin:0 0 14px}
 .bh .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.facts{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--soft)}.facts b{color:var(--ink);font-size:18px;display:block;font-family:Fraunces,serif}
+.facts{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--soft)}.facts b{color:var(--ink);font-size:18px;display:block;font-family:"Be Vietnam Pro",sans-serif}
 .glance{background:#3d5a95;color:#f6efdc;border-radius:12px;padding:22px 26px;margin:0 0 30px;position:relative}
-.glance h3{font:italic 800 22px Fraunces,serif;margin:0 0 12px;color:#efc55a}
+.glance h3{font:800 22px "Be Vietnam Pro",sans-serif;margin:0 0 12px;color:#efc55a}
 .glance ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:g}
 .glance li{counter-increment:g;display:flex;gap:12px;align-items:baseline}
-.glance li::before{content:counter(g);flex:none;width:26px;height:26px;border-radius:50%;background:#efc55a;color:#1c2240;font:800 14px/26px Fraunces,serif;text-align:center}
-.glance button{all:unset;cursor:pointer;font:16px/1.45 Lora,serif;border-bottom:1px dashed rgba(246,239,220,.45)}.glance button:hover{color:#efc55a}
+.glance li::before{content:counter(g);flex:none;width:26px;height:26px;border-radius:50%;background:#efc55a;color:#1c2240;font:800 14px/26px "Be Vietnam Pro",sans-serif;text-align:center}
+.glance button{all:unset;cursor:pointer;font:16px/1.45 "Be Vietnam Pro",sans-serif;border-bottom:1px dashed rgba(246,239,220,.45)}.glance button:hover{color:#efc55a}
 .prose .onecard{margin:28px 0;padding:26px 28px;border-radius:12px;background:#efc55a;color:#1c2240;transform:rotate(-.6deg)}
 .prose .onecard h2{margin:0 0 6px;font-size:16px;font-style:normal;font-family:"Be Vietnam Pro";text-transform:none;opacity:.75}
-.prose .onecard p{font:italic 600 24px/1.4 Fraunces,serif;margin:0}
+.prose .onecard p{font:600 24px/1.4 "Be Vietnam Pro",sans-serif;margin:0}
 .prose .lcard{margin:26px 0;padding:22px 24px 8px 24px;border-radius:12px;background:rgba(255,255,255,.45);border:1.5px solid rgba(28,34,64,.12);position:relative}
 .prose .lcard h2{display:flex;gap:14px;align-items:center;margin:0 0 10px;font-size:24px}
-.prose .lcard h2 .n{flex:none;width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;font:800 22px Fraunces,serif;color:#f6efdc;background:var(--lc,#3d5a95);box-shadow:2px 3px 0 rgba(26,36,64,.25)}
+.prose .lcard h2 .n{flex:none;width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;font:800 22px "Be Vietnam Pro",sans-serif;color:#f6efdc;background:var(--lc,#3d5a95);box-shadow:2px 3px 0 rgba(26,36,64,.25)}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
-.prose blockquote{font:italic 600 21px/1.5 Fraunces,serif;color:#3d5a95;border-left:6px solid #efc55a;padding:8px 0 8px 22px}
-.rel{margin-top:40px}.rel h3{font:italic 800 24px Fraunces,serif;margin:0 0 14px}
+.prose blockquote{font:600 21px/1.5 "Be Vietnam Pro",sans-serif;color:#3d5a95;border-left:6px solid #efc55a;padding:8px 0 8px 22px}
+.rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.rel a{text-decoration:none;display:block}.rel a b{display:block;font:italic 700 15px/1.25 Fraunces,serif;margin-top:10px}.rel a small{color:var(--soft)}
+.rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
 .rv{margin-top:44px;padding-top:28px;border-top:2px dashed rgba(28,34,64,.18)}
-.rv>h3{font:italic 800 28px Fraunces,serif;margin:0 0 6px}
+.rv>h3{font:800 28px "Be Vietnam Pro",sans-serif;margin:0 0 6px}
 .rvs{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:center;margin:14px 0 22px}
-.big{font:800 46px/1 Fraunces,serif}.stars{color:#d6a93a;letter-spacing:2px}
+.big{font:800 46px/1 "Be Vietnam Pro",sans-serif}.stars{color:#d6a93a;letter-spacing:2px}
 .bars div{display:grid;grid-template-columns:44px minmax(0,1fr) 30px;gap:8px;align-items:center;font-size:13px;color:var(--soft)}
 .bars i{display:block;height:9px;border-radius:5px;background:rgba(28,34,64,.1);overflow:hidden}.bars i b{display:block;height:100%;background:#d6a93a}
 .rvc{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid rgba(28,34,64,.1)}
-.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 19px Fraunces,serif;color:#f6efdc}
-.rvc .nm{font-weight:700}.rvc .dt{font-size:13px;color:var(--soft)}.rvc p{margin:6px 0 0;font:16px/1.65 Lora,serif;white-space:pre-line}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 19px "Be Vietnam Pro",sans-serif;color:#f6efdc}
+.rvc .nm{font-weight:700}.rvc .dt{font-size:13px;color:var(--soft)}.rvc p{margin:6px 0 0;font:16px/1.65 "Be Vietnam Pro",sans-serif;white-space:pre-line}
 .rvc .x{all:unset;cursor:pointer;color:var(--red);font-size:13px;margin-left:10px}
 .rvf{margin-top:22px;padding:20px;border-radius:12px;background:rgba(255,255,255,.45)}
-.rvf h4{font:italic 800 20px Fraunces,serif;margin:0 0 12px}
+.rvf h4{font:800 20px "Be Vietnam Pro",sans-serif;margin:0 0 12px}
 .pick{display:flex;gap:4px;margin:0 0 14px}.pick button{all:unset;cursor:pointer;font-size:30px;line-height:1;color:rgba(28,34,64,.22);padding:2px}.pick button.on{color:#d6a93a}
 .pick button:focus-visible{outline:3px solid var(--gold)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .rvf .msg{font-size:14px;margin:8px 0 0;min-height:1.3em}
 .amzr{display:inline-flex;gap:6px;align-items:center;font-weight:600;color:#3d5a95}
 .sbuy{position:fixed;left:12px;right:12px;bottom:12px;z-index:7;display:none;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--paper);color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.sbuy.show{display:flex}.sbuy .cw{width:36px;flex:none}.sbuy b{flex:1;font:italic 700 15px/1.2 Fraunces,serif;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sbuy .btn{min-height:40px;padding:0 14px;font-size:14px}
+.sbuy.show{display:flex}.sbuy .cw{width:36px;flex:none}.sbuy b{flex:1;font:700 15px/1.2 "Be Vietnam Pro",sans-serif;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sbuy .btn{min-height:40px;padding:0 14px;font-size:14px}
 @media(min-width:821px){.sbuy{display:none!important}}
 @media(max-width:600px){.bh{grid-template-columns:1fr;gap:18px}.bh .cw{width:130px}.bh h1{font-size:28px}.bh .by{font-size:16px}.rel .rg{grid-template-columns:repeat(2,minmax(0,1fr))}.rvs{grid-template-columns:1fr}.prose .onecard p{font-size:20px}.glance{padding:18px}}
 .wk{position:relative;margin:0 0 10px}
 .wk .in{display:grid;grid-template-columns:220px minmax(0,1fr);gap:36px;align-items:center;padding:30px 34px;border-radius:14px;background:#efc55a;color:#1c2240;box-shadow:6px 7px 0 rgba(10,14,28,.35);transform:rotate(-.4deg)}
 .wk .cw{transform:rotate(3deg);box-shadow:8px 10px 0 rgba(26,36,64,.35)}
 .wk .lbl{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:13px;background:#1c2240;color:#efc55a;padding:4px 12px;border-radius:999px}
-.wk h2{font:italic 800 clamp(28px,3.6vw,42px)/1.05 Fraunces,serif;margin:12px 0 4px}
-.wk .by{font:italic 17px Lora,serif;margin:0 0 12px;opacity:.85}
-.wk .pitch{font:17px/1.7 Lora,serif;margin:0 0 16px}.wk .pitch p{margin:0 0 10px}
+.wk h2{font:800 clamp(28px,3.6vw,42px)/1.05 "Be Vietnam Pro",sans-serif;margin:12px 0 4px}
+.wk .by{font:17px "Be Vietnam Pro",sans-serif;margin:0 0 12px;opacity:.85}
+.wk .pitch{font:17px/1.7 "Be Vietnam Pro",sans-serif;margin:0 0 16px}.wk .pitch p{margin:0 0 10px}
 .wk .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .wk .btn{border-color:#1c2240}.wk .btn.pri{background:#1c2240;color:#efc55a;border-color:#1c2240}
 .wk .past{font-weight:600;color:#1c2240}
 .wl{list-style:none;padding:0;margin:0 0 70px;display:grid;gap:22px}
 .wl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;padding:22px;border-radius:8px}
-.wl .wkd{font-size:13px;font-weight:700;color:var(--red)}.wl h3{font:italic 800 24px Fraunces,serif;margin:4px 0 2px}
+.wl .wkd{font-size:13px;font-weight:700;color:var(--red)}.wl h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:4px 0 2px}
 .prose .try{margin:26px 0;padding:22px 24px 12px;border-radius:12px;background:#5b7458;color:#f6efdc}
 .prose .try h2{color:#efc55a;margin:0 0 10px}.prose .try h2::before{content:"✓ "}
 .prose .try ul{list-style:none;padding:0;margin:0}
@@ -224,9 +264,9 @@ textarea.f{min-height:420px;font:17px/1.7 Lora,serif;resize:vertical}
 .prose .try strong{color:#efc55a}
 @media(max-width:700px){.wk .in{grid-template-columns:1fr;padding:22px;gap:20px;transform:none}.wk .cw{width:150px}.wl li{grid-template-columns:80px minmax(0,1fr);padding:16px}}
 .hero canvas{filter:blur(5px) saturate(.85);transform:scale(1.06)}
-.cov h1{font:600 clamp(36px,5.4vw,70px)/1.08 Fraunces,serif;color:#f3ead2;text-wrap:balance}
+.cov h1{font:600 clamp(36px,5.4vw,70px)/1.08 "Be Vietnam Pro",sans-serif;color:#f3ead2;text-wrap:balance}
 .cov h1 span{background:none!important;padding:0!important;text-shadow:0 2px 24px rgba(10,14,28,.7)}
-.cov h1 span:nth-child(2){margin:0!important;transform:none!important;color:#d9be7a;font-style:italic}
+.cov h1 span:nth-child(2){margin:0!important;transform:none!important;color:#d9be7a}
 #siteName{color:#f3ead2!important;text-shadow:0 1px 10px rgba(10,14,28,.6)!important}
 .logo small{color:rgba(243,234,210,.8)!important;text-shadow:none!important}
 .hero::after{background:linear-gradient(90deg,rgba(20,28,48,.55),transparent 55%),linear-gradient(180deg,transparent 75%,var(--night))!important}
@@ -234,14 +274,15 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
-<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> 5booklessons.netlify.app · Big ideas from great books · <span id="count"></span><a href="#" id="authB" style="margin-left:auto;opacity:.8">Sign in</a></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
+<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> <span id="host">5 Book Lessons</span> · Big ideas from great books · <span id="count"></span><span style="margin-left:auto;opacity:.8"><a href="/privacy">Privacy</a> · <a href="#" id="authB">Sign in</a></span></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
 
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const COLORS=['#3d5a95','#d1a948','#5b7458','#b8553f','#c98a4b'];
-const st={api:false,posts:[],drafts:[],site:{name:'5 Book Lessons',tag:'One book a day, five lessons that stick',author:'Jenny Tran'},edit:false,db:null,q:'',tag:'',genre:'',loaded:false};
+const avCol=n=>['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'][[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
+const st={user:null,prog:{},api:false,posts:[],drafts:[],site:{name:'5 Book Lessons',tag:'One book a day, five lessons that stick',author:'Jenny Tran'},edit:false,db:null,q:'',tag:'',genre:'',loaded:false};
 const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const fmt=ms=>new Date(ms).toLocaleDateString('en-US',{day:'numeric',month:'long',year:'numeric'});
 const words=t=>(t.trim().match(/\S+/g)||[]).length;
@@ -260,6 +301,8 @@ const cvr=(b,g)=>cw(b,'',g);
 const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
 const buy=(b,label)=>`<a class="btn pri" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${label||'Get the book on Amazon'} →</a>`;
 const bookBox=p=>'';
+const splitT=t=>{const m=String(t||'').match(/^(.+?):\s*((?:\d+|five|three|four|six|seven)\s+(?:key\s+)?lessons?\b.*)$/i);return m?[m[1],m[2]]:[t,'']};
+const ttl=t=>{const[a,b]=splitT(t);return`<span class="tb1">${esc(a)}</span>${b?`<span class="tsub">${esc(b)}</span>`:''}`};
 const disc=()=>'<small style="display:block;margin-top:8px;font-size:12.5px;opacity:.75">As an Amazon Associate I earn from qualifying purchases.</small>';
 
 /* ---------- the painting ---------- */
@@ -445,9 +488,11 @@ function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
   let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ Book of the week</a>':'');
-  if(st.edit)h+='<button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
-  $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);
-  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent='Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.edit?'Sign out':'Sign in';ab.hidden=!st.api}
+  if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
+  if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
+  $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);$('#signB')?.addEventListener('click',()=>signIn());
+  $('#host').textContent=location.host||'5 Book Lessons';
+  $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent='Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.user?'Sign out':'Sign in';ab.hidden=!st.api}
 }
 
 st.weekly=[];
@@ -463,21 +508,22 @@ function weekly(){
 }
 
 function home(){
-  const q=st.q.toLowerCase(),g=st.genre||'';
-  const counts={};st.posts.forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
-  const list=st.posts.filter(p=>(!g||gOf(p)===g)&&(!q||(p.title+' '+p.body+' '+(p.book?p.book.title+' '+p.book.author:'')).toLowerCase().includes(q)));
+  const q=st.q.trim().toLowerCase(),g=st.genre||'';
+  const hit=p=>!q||(p.title+' '+p.body+' '+(p.book?p.book.title+' '+p.book.author:'')).toLowerCase().includes(q);
+  const strong=p=>q&&((p.book?p.book.title+' '+p.book.author:'')+' '+p.title).toLowerCase().includes(q)?0:1;
+  const counts={};st.posts.filter(hit).forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
+  const list=st.posts.filter(p=>(!g||gOf(p)===g)&&hit(p)).map((p,i)=>[p,i]).sort((a,b)=>strong(a[0])-strong(b[0])||a[1]-b[1]).map(x=>x[0]);
   const top=st.posts.find(p=>!p.scheduled);
-  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${esc(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
+  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
-  let h=hero('',`<div class="wrap cov"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${feat}</div>`)+'<div class="wrap">'+weekBand()+'';
+  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand());
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
-    const tabs=[['','All',st.posts.length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
-    h+=`<h3 class="h3" id="stories">${g?esc(gName(g)):'Browse by shelf'}</h3><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav><div class="tools"><input id="q" type="search" placeholder="Search books, authors, ideas…" value="${esc(st.q)}" aria-label="Search"></div>`;
-    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${esc(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
+    const tabs=[['','All',st.posts.filter(hit).length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
+    h+=`<h3 class="h3" id="stories">${q?`Results for “${esc(st.q.trim())}”`:g?esc(gName(g)):'Browse by shelf'}</h3><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav>`;
+    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
   h+='</div>';$('#view').innerHTML=h;mountCanvas();
-  const qi=$('#q');if(qi)qi.addEventListener('input',e=>{st.q=e.target.value;lastView='';refresh()});
 }
 
 let sbuyOn=false;
@@ -486,13 +532,13 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><p class="by">${esc(b.title)} — by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">${esc(b.title)} — by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
-  const glance=lessons.length?`<div class="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol></div>`:'';
+  const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol></div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
-  const relH=b&&rel.length?`<section class="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Buy')}</div>`:''}`;
-  mountCanvas();enhance(p);document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
+  const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Buy')}</div>`:''}`;
+  mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
   document.querySelectorAll('.glance button').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
@@ -504,19 +550,46 @@ function enhance(p){
   [...pr.querySelectorAll('h2')].forEach(h=>{
     const t=h.textContent.trim(),m=t.match(/^Lesson\s+(\d+):\s*(.*)$/i);
     let cls=m?'lcard':/^try this today/i.test(t)?'try':/^the book in one sentence/i.test(t)?'onecard':/^who should read/i.test(t)?'who':/^the takeaway/i.test(t)?'take':'';
-    if(!cls)return;const sec=document.createElement('section');sec.className=cls;
+    if(!cls)return;const sec=document.createElement('section');sec.className=cls;sec.dataset.sec=m?'l'+m[1]:{onecard:'one'}[cls]||cls;
     if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
     h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
     if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
-    if(cls==='try'){let done=[];try{done=JSON.parse(localStorage.getItem('try-'+p.id)||'[]')}catch(e){}
-      sec.querySelectorAll('li').forEach((li,k)=>{li.innerHTML='<span>'+li.innerHTML+'</span>';li.setAttribute('role','checkbox');li.tabIndex=0;const set=v=>{li.classList.toggle('done',v);li.setAttribute('aria-checked',v)};set(done.includes(k));
-        const tg=()=>{const v=!li.classList.contains('done');set(v);done=v?[...done,k]:done.filter(x=>x!==k);try{localStorage.setItem('try-'+p.id,JSON.stringify(done))}catch(e){}};
-        li.addEventListener('click',e=>{if(e.target.closest('a'))return;tg()});li.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tg()}})})}
+    if(cls==='try')tryBox(sec,p);
   });
+}
+const today=()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const PK='blog-try-v2';
+const localProg=()=>{let o={};try{o=JSON.parse(localStorage.getItem(PK)||'{}')||{}}catch(e){}
+  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^try-/.test(k)&&!o[k.slice(4)]){const d=JSON.parse(localStorage.getItem(k)||'[]');if(d.length)o[k.slice(4)]={r:0,done:d,at:'',past:0}}}}catch(e){}return o};
+const getProg=id=>{const o=(st.user?st.prog:localProg())[id];return o&&typeof o==='object'?{r:o.r|0,done:Array.isArray(o.done)?o.done:[],at:o.at||'',past:o.past|0}:{r:0,done:[],at:'',past:0}};
+function setProg(id,v){
+  if(st.user){st.prog[id]=v;api('progress/'+encodeURIComponent(id),{method:'PUT',body:JSON.stringify(v)}).catch(fail)}
+  else{const o=localProg();o[id]=v;try{localStorage.setItem(PK,JSON.stringify(o));localStorage.removeItem('try-'+id)}catch(e){}}}
+const tryItems=b=>{const m=String(b||'').match(/(?:^|\n)## Try this today[^\n]*\n([\s\S]*?)(?=\n## |(?![\s\S]))/);return m?m[1].split('\n').filter(l=>/^[-*]\s/.test(l)).map(l=>l.slice(2)):[]};
+const rounds=p=>[tryItems(p.body),...(Array.isArray(p.tryMore)?p.tryMore.filter(r=>Array.isArray(r)&&r.length):[])];
+function progStats(){const all=st.user?st.prog:localProg();let actions=0,started=0,finished=0;const shelves=new Set(),books=[];
+  for(const[id,o0]of Object.entries(all)){const o=getProg(id);const n=(o.past|0)+o.done.length;if(!n)continue;const p=st.posts.find(x=>x.id===id);
+    actions+=n;started++;if(o.past>0||o.at)finished++;if(p)shelves.add(gOf(p));if(p)books.push([p,o])}
+  return{actions,started,finished,shelves:shelves.size,books}}
+function tryBox(sec,p){
+  const R=rounds(p);let o=getProg(p.id);
+  if(R.length>1&&o.at&&o.at<today()&&o.done.length>=(R[o.r%R.length]||[]).length){o={r:(o.r+1)%R.length,done:[],at:'',past:o.past+(R[o.r%R.length]||[]).length};setProg(p.id,o)}
+  const r=o.r%R.length,items=R[r]||[];
+  const ul=sec.querySelector('ul');if(!ul)return;
+  if(r>0)ul.innerHTML=items.map(t=>'<li>'+inline(esc(t))+'</li>').join('');
+  const h2=sec.querySelector('h2');if(h2&&R.length>1)h2.insertAdjacentHTML('beforeend',` <small class="rnd">Set ${r+1} of ${R.length}</small>`);
+  const foot=document.createElement('div');foot.className='tfoot';sec.appendChild(foot);
+  const draw=()=>{const all=o.done.length>=items.length&&items.length;
+    if(st.user){const ps=progStats();foot.innerHTML=(all?`<span>🏅 <b>All done!</b> ${R.length>1?'A fresh set of actions for this book arrives tomorrow.':'You finished every action for this book.'}</span>`:`<span>✓ Saved to your account · ${ps.actions} action${ps.actions===1?'':'s'} across ${ps.started} book${ps.started===1?'':'s'}</span>`)+'<a href="#me">My progress →</a>'}
+    else foot.innerHTML=(all?`<span>🏅 <b>All done!</b> ${R.length>1?'Come back tomorrow for a fresh set. ':''}Sign in so your badges are saved.</span>`:'<span>🔒 <b>Save your progress.</b> Sign in to keep every action you tick and collect reading badges.</span>')+(st.api?'<button class="btn" type="button">Sign in with Google</button>':'');
+    foot.querySelector('button')?.addEventListener('click',()=>signIn())};
+  sec.querySelectorAll('li').forEach((li,k)=>{li.innerHTML='<span>'+li.innerHTML+'</span>';li.setAttribute('role','checkbox');li.tabIndex=0;const set=v=>{li.classList.toggle('done',v);li.setAttribute('aria-checked',v)};set(o.done.includes(k));
+    const tg=()=>{const v=!li.classList.contains('done');set(v);o.done=v?[...new Set([...o.done,k])]:o.done.filter(x=>x!==k);o.at=o.done.length>=items.length?today():'';setProg(p.id,o);draw();track.click(v?'try-tick':'try-untick')};
+    li.addEventListener('click',e=>{if(e.target.closest('a'))return;tg()});li.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tg()}})});
+  draw();
 }
 function onScroll(){const pg=$('#prog');if(!pg)return;const d=document.documentElement,max=d.scrollHeight-innerHeight;pg.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%';const sb=$('#sbuy');if(sb){const bh=$('.bh');sb.classList.toggle('show',!!bh&&bh.getBoundingClientRect().bottom<0&&scrollY<max-300)}}
 addEventListener('scroll',onScroll,{passive:true});
-const avCol=n=>['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'][[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const starStr=r=>'★★★★★'.slice(0,r)+'☆☆☆☆☆'.slice(0,5-r);
 async function reviews(p){
   const box=$('#rvl');if(!box)return;let list=[];
@@ -527,7 +600,7 @@ async function reviews(p){
   if(p.book)h+=`<p><a class="amzr" href="${esc(amazonRev(p.book))}" target="_blank" rel="sponsored noopener">See what thousands of readers say on Amazon →</a></p>`;
   h+=n?list.map(c=>`<div class="rvc"><span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span><div><span class="nm">${esc(c.name)}</span>${st.edit?`<button class="x" data-c="${esc(c.id)}">Delete</button>`:''}<div><span class="stars">${starStr(c.rating)}</span> <span class="dt">· ${fmt(c.date)}</span></div><p>${esc(c.text)}</p></div></div>`).join(''):'<p class="dt">No reviews yet — be the first to share what you think.</p>';
   let nm='';try{nm=localStorage.getItem('blog-rv-name')||''}catch(e){}
-  h+=`<form class="rvf" id="rvf"><h4>Leave a review</h4><div class="pick" role="radiogroup" aria-label="Your rating">${[1,2,3,4,5].map(s=>`<button type="button" data-s="${s}" aria-label="${s} star${s>1?'s':''}">★</button>`).join('')}</div><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><input class="f" id="rvn" maxlength="40" placeholder="Your name" required><textarea class="f" id="rvt" maxlength="1500" placeholder="What did you think of this book or summary?" style="min-height:110px;font:16px/1.6 Lora,serif" required></textarea><button class="btn pri">Post review</button><p class="msg" id="rvm"></p><p class="dt" style="font-size:12.5px;margin:0">Your name and review will be shown publicly on this page.</p></form>`;
+  h+=`<form class="rvf" id="rvf"><h4>Leave a review</h4><div class="pick" role="radiogroup" aria-label="Your rating">${[1,2,3,4,5].map(s=>`<button type="button" data-s="${s}" aria-label="${s} star${s>1?'s':''}">★</button>`).join('')}</div><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><input class="f" id="rvn" maxlength="40" placeholder="Your name" required><textarea class="f" id="rvt" maxlength="1500" placeholder="What did you think of this book or summary?" style="min-height:110px;font:16px/1.6 "Be Vietnam Pro",sans-serif" required></textarea><button class="btn pri">Post review</button><p class="msg" id="rvm"></p><p class="dt" style="font-size:12.5px;margin:0">Your name and review will be shown publicly on this page.</p></form>`;
   box.innerHTML=h;$('#rvn').value=nm;let rating=0;
   const paint=()=>document.querySelectorAll('.pick button').forEach(b=>b.classList.toggle('on',+b.dataset.s<=rating));
   document.querySelectorAll('.pick button').forEach(b=>b.addEventListener('click',()=>{rating=+b.dataset.s;paint()}));
@@ -581,23 +654,25 @@ function settings(){
 
 const bookPath=()=>{const m=location.pathname.match(/^\/book\/([a-z0-9-]{1,60})\/?$/);return m?m[1]:''};
 const curPost=()=>location.hash.startsWith('#p-')?location.hash.slice(3):(!location.hash?bookPath():'');
-function route(){nav();const h=location.hash.slice(1);
+var route=function(){nav();const h=location.hash.slice(1);
   if(!h&&bookPath()){post(bookPath());return}
   if(!h.startsWith('p-')&&!h.startsWith('write'))st.genre=h.startsWith('genre-')?h.slice(6):'';
-  if(h==='weekly')weekly();else if(h.startsWith('p-'))post(h.slice(2));else if(st.edit&&h==='write')editor(null);else if(st.edit&&h.startsWith('write-'))editor(h.slice(6));else home()}
+  if(h==='weekly')weekly();else if(h==='me')me();else if(h==='dashboard'&&st.edit)dashboard();else if(h.startsWith('p-'))post(h.slice(2));else if(st.edit&&h==='write')editor(null);else if(st.edit&&h.startsWith('write-'))editor(h.slice(6));else home()}
 let lastView='';
-function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY,qa=document.activeElement?.id==='q'?$('#q').selectionStart:null;route();if(!/^#(p-|write)/.test(h)&&!bookPath())scrollTo(0,y);if(qa!==null){const n=$('#q');if(n){n.focus();n.setSelectionRange(qa,qa)}}}
+function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY;route();if(!/^#(p-|write|me|dashboard)/.test(h)&&!bookPath())scrollTo(0,y)}
+let qT=0;
+$('#hq').addEventListener('input',e=>{st.q=e.target.value;
+  if(bookPath()||!/^#?(home|all|genre-.*)?$/.test(location.hash))history.pushState(null,'','/#all');
+  lastView='';refresh();clearTimeout(qT);qT=setTimeout(()=>{const t=$('#stories');if(t&&st.q.trim())scrollTo({top:t.getBoundingClientRect().top+scrollY-90,behavior:'smooth'});if(st.q.trim())track.click('search')},350)});
 addEventListener('hashchange',()=>{if(location.pathname!=='/'){location.href='/'+location.hash;return}lastView='';refresh();const h=location.hash;if(/^#(genre-|all$)/.test(h)){const t=$('#stories');if(t)scrollTo(0,t.getBoundingClientRect().top+scrollY-20)}else if(!/^#(p-|write)/.test(h))scrollTo(0,0)});
 
-const LK='blog-local-v1',KK='blog-google-token';
-const tokenExp=t=>{try{return JSON.parse(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).exp*1000}catch(e){return 0}};
-let KEY='';try{KEY=localStorage.getItem(KK)||'';if(KEY&&tokenExp(KEY)<Date.now()+60000){KEY='';localStorage.removeItem(KK)}}catch(e){}
-let CLIENT=null;
+const LK='blog-local-v1';
+let CLIENT=null,GCRED='';
 const local=()=>{try{return JSON.parse(localStorage.getItem(LK))||{posts:{},drafts:{},site:null}}catch(e){return{posts:{},drafts:{},site:null}}};
 const sortP=a=>a.sort((x,y)=>(y.date||y.updated||0)-(x.date||x.updated||0));
 const saveL=L=>{try{localStorage.setItem(LK,JSON.stringify(L))}catch(e){}};
 async function api(path,opt={}){
-  const r=await fetch('/api/'+path,{...opt,headers:{'content-type':'application/json',...(KEY?{authorization:'Bearer '+KEY}:{}),...(opt.headers||{})}});
+  const r=await fetch('/api/'+path,{credentials:'same-origin',...opt,headers:{'content-type':'application/json',...(opt.headers||{})}});
   if(!r.ok){const e=new Error('http');e.status=r.status;throw e}
   return r.status===204?null:r.json();
 }
@@ -610,40 +685,112 @@ const store={
     const L=local();L.site=s;saveL(L);return true}
 };
 function fail(e){
-  if(e&&(e.status===401||e.status===403)){st.edit=false;KEY='';try{localStorage.removeItem(KK)}catch(x){}note(e.status===401?'Your Google sign-in expired — sign in again, then save.':'This Google account is not allowed to edit.');nav()}
-  else if(e&&e.status===503)note('Editing is off: set GOOGLE_CLIENT_ID and ADMIN_EMAIL in your Netlify settings.');
+  if(e&&e.status===401){st.user=null;st.edit=false;st.prog={};note('Your sign-in has expired — please sign in again.');lastView='';refresh()}
+  else if(e&&e.status===403)note('This Google account is not allowed to edit.');
+  else if(e&&e.status===503)note('The server isn’t fully set up yet: check GOOGLE_CLIENT_ID, ADMIN_EMAIL and the D1 database (DB) in Cloudflare.');
   else note('Couldn’t save — please try again in a moment.');
 }
 async function reload(){
   const[p,s]=await Promise.all([api('posts'),api('site')]);
   st.posts=sortP(p||[]);if(s)st.site={...st.site,...s};
-  if(st.edit){try{st.drafts=sortP(await api('drafts')||[])}catch(e){if(e.status===401||e.status===403){st.edit=false;KEY='';try{localStorage.removeItem(KK)}catch(x){}}}}
+  if(st.edit){try{st.drafts=sortP(await api('drafts')||[])}catch(e){if(e.status===401||e.status===403)st.edit=false}}
   st.loaded=true;lastView='';refresh();
 }
+function setUser(r){st.user=r&&r.user||null;st.prog=r&&r.progress||{};st.edit=!!st.user?.admin;track.admin=st.edit}
 function loadGIS(){return new Promise((ok,no)=>{if(window.google?.accounts?.id)return ok();const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 async function signIn(){
-  $('#modal').innerHTML=`<div class="ov"><div class="dl paper"><h3>Sign in to write</h3><p>Use the Google account that owns this blog.</p><div id="gbtn" style="min-height:44px;margin:12px 0"></div><p id="le" style="color:var(--red);margin:0 0 8px;min-height:1.4em"></p><div class="row"><button type="button" class="btn" id="cn">Cancel</button></div></div></div>`;
+  $('#modal').innerHTML=`<div class="ov"><div class="dl paper"><h3>Sign in</h3><p>Sign in with your Google account to save every “Try this today” action you tick, see your progress on any device and collect reading badges. We only use your name and email address — see our <a href="/privacy">privacy note</a>.</p><div id="gbtn" style="min-height:44px;margin:12px 0"></div><p id="le" style="color:var(--red);margin:0 0 8px;min-height:1.4em"></p><div class="row"><button type="button" class="btn" id="cn">Cancel</button></div></div></div>`;
   $('#cn').addEventListener('click',()=>$('#modal').innerHTML='');
-  if(!CLIENT){$('#le').textContent='Google sign-in isn’t set up yet: add GOOGLE_CLIENT_ID in Netlify.';return}
+  if(!CLIENT){$('#le').textContent='Google sign-in isn’t set up yet: add GOOGLE_CLIENT_ID in Cloudflare.';return}
   try{await loadGIS()}catch(e){$('#le').textContent='Couldn’t load Google sign-in. Check your connection.';return}
   google.accounts.id.initialize({client_id:CLIENT,callback:async r=>{
-    try{const res=await fetch('/api/login',{method:'POST',headers:{authorization:'Bearer '+r.credential}});
-      if(res.status===403){$('#le').textContent='This Google account is not allowed to edit this blog.';return}
-      if(res.status===503){$('#le').textContent='Add GOOGLE_CLIENT_ID and ADMIN_EMAIL in Netlify first.';return}
+    try{const res=await fetch('/api/login',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({credential:r.credential,progress:localProg()})});
+      if(res.status===503){$('#le').textContent='Sign-in isn’t set up yet on the server.';return}
       if(!res.ok){$('#le').textContent='Sign-in failed, please try again.';return}
-      KEY=r.credential;try{localStorage.setItem(KK,KEY)}catch(x){}st.edit=true;note('');$('#modal').innerHTML='';await reload()}
+      setUser(await res.json());GCRED=r.credential;try{localStorage.removeItem(PK)}catch(x){}
+      note('');$('#modal').innerHTML='';track.click('signed-in');await reload()}
     catch(x){$('#le').textContent='Can’t reach the server.'}}});
   google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'signin_with'});
 }
-function signOut(){try{google.accounts.id.disableAutoSelect()}catch(e){}KEY='';try{localStorage.removeItem(KK)}catch(e){}st.edit=false;st.drafts=[];if(/^#write/.test(location.hash))location.hash='home';lastView='';refresh()}
-document.addEventListener('click',e=>{if(e.target.closest('#authB')){e.preventDefault();st.edit?signOut():signIn()}});
+async function signOut(){try{google.accounts.id.disableAutoSelect()}catch(e){}try{await api('logout',{method:'POST',body:'{}'})}catch(e){}
+  setUser(null);st.drafts=[];if(/^#(write|me|dashboard)/.test(location.hash))location.hash='home';await reload().catch(()=>{lastView='';refresh()})}
+document.addEventListener('click',e=>{if(e.target.closest('#authB')){e.preventDefault();st.user?signOut():signIn()}});
+
+/* ---------- My progress ---------- */
+const BADGES=[['🥇','First step','Tick your first action',s=>s.actions>=1],['🔥','Getting going','Complete 5 actions',s=>s.actions>=5],['🧱','Habit builder','Complete 15 actions',s=>s.actions>=15],['🎓','Lesson master','Complete 40 actions',s=>s.actions>=40],
+  ['📗','Bookworm','Finish every action for one book',s=>s.finished>=1],['📚','Dedicated reader','Finish 5 books',s=>s.finished>=5],['🧭','Shelf explorer','Take action on books from 3 shelves',s=>s.shelves>=3],['🌍','Well-read','Take action on books from 6 shelves',s=>s.shelves>=6]];
+function me(){
+  if(!st.user){$('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">My progress</h1><div class="dc paper"><p>Sign in to save the actions you tick and collect reading badges.</p><button class="btn pri" id="mi">Sign in with Google</button></div></div>`;mountCanvas();$('#mi')?.addEventListener('click',()=>signIn());return}
+  const s=progStats(),got=BADGES.filter(b=>b[3](s)).length;
+  const books=s.books.sort((a,b)=>(b[1].past+b[1].done.length)-(a[1].past+a[1].done.length)).map(([p,o])=>{const R=rounds(p),n=(R[o.r%R.length]||[]).length||1;
+    return`<a class="mb" href="/book/${esc(p.id)}">${cw(p.book,'',gOf(p))}<div><b>${esc(p.book?p.book.title:p.title)}</b><small>${R.length>1?`Set ${o.r%R.length+1} of ${R.length} · `:''}${o.past+o.done.length} action${o.past+o.done.length===1?'':'s'} done</small><i><u style="width:${Math.min(100,o.done.length/n*100)}%"></u></i></div><span>${o.done.length}/${n}</span></a>`}).join('');
+  $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">My progress</h1><p class="who2">${esc(st.user.name||'')} · ${esc(st.user.email)} · <a href="#" id="so">Sign out</a></p>
+  <div class="tiles">${[[s.actions,'actions completed'],[s.started,'books started'],[s.finished,'books finished'],[got+'/'+BADGES.length,'badges']].map(([v,l])=>`<div class="tile paper"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
+  <div class="dc paper"><h2>Badges</h2><div class="bdg">${BADGES.map(b=>`<div class="${b[3](s)?'on':''}"><b>${b[3](s)?b[0]:'🔒'} ${esc(b[1])}</b><small>${esc(b[2])}</small></div>`).join('')}</div></div>
+  <div class="dc paper"><h2>Your books</h2>${books||'<p>No actions yet — open any book and tick an item in “Try this today”.</p>'}</div></div>`;
+  mountCanvas();$('#so').addEventListener('click',e=>{e.preventDefault();signOut()});scrollTo(0,0);
+}
+
+/* ---------- Dashboard (admin) ---------- */
+let dDays=30,dSel='';
+const secName={glance:'At a glance',one:'Book in one sentence',l1:'Lesson 1',l2:'Lesson 2',l3:'Lesson 3',l4:'Lesson 4',l5:'Lesson 5',l6:'Lesson 6',try:'Try this today',who:'Who should read it',take:'Takeaway',rel:'Related books',reviews:'Reviews'};
+const dur=s=>{s=Math.round(s||0);return s<60?s+'s':Math.floor(s/60)+'m '+String(s%60).padStart(2,'0')+'s'};
+const barList=(rows,key,lab)=>{const mx=Math.max(1,...rows.map(r=>r.n));return rows.length?rows.map(r=>`<div class="bl"><span>${esc(lab?lab(r[key]):r[key]||'—')}</span><i><u style="width:${r.n/mx*100}%"></u></i><b>${r.n}</b></div>`).join(''):'<p class="mut">No data yet.</p>'};
+async function dashboard(){
+  $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">Dashboard</h1><p class="mut">Loading…</p></div>`;mountCanvas();
+  let S,U;try{[S,U]=await Promise.all([api('stats?days='+dDays),api('readers')])}catch(e){fail(e);return}
+  if(location.hash!=='#dashboard')return;
+  const T=S.totals,title=id=>{const p=st.posts.find(x=>x.id===id);return p?splitT(p.title)[0]:id};
+  const sec=S.sections;if(!sec.some(x=>x.post===dSel))dSel=sec[0]?.post||'';const cur=sec.find(x=>x.post===dSel);
+  const keys=Object.keys(secName).filter(k=>cur&&(cur[k]>0||!/^l6$/.test(k)));
+  const days=[];for(let i=S.days-1;i>=0;i--){const d=new Date(Date.now()-i*864e5);days.push(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'))}
+  const pd=Object.fromEntries(S.perDay.map(x=>[x.day,x.n])),mx=Math.max(1,...Object.values(pd));
+  const csv=()=>'email,name,joined,last_seen,actions\n'+U.map(u=>[u.email,'"'+String(u.name||'').replace(/"/g,'""')+'"',new Date(u.joined).toISOString().slice(0,10),new Date(u.seen).toISOString().slice(0,10),u.actions].join(',')).join('\n');
+  $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">Dashboard</h1>
+  <div class="rng">${[7,30,90].map(d=>`<button class="chip ${d===dDays?'on':''}" data-d="${d}">Last ${d} days</button>`).join('')}<span class="mut">Your own visits while signed in as admin are not counted.</span></div>
+  <div class="tiles">${[[T.views,'page views'],[T.visitors,'visitors (daily unique, summed)'],[dur(T.dur),'avg. time on a page'],[Math.round(T.scroll||0)+'%','avg. scroll depth'],[T.amazon,'Amazon clicks · '+(T.views?(T.amazon/T.views*100).toFixed(1):'0')+'% of views'],[T.readers,'signed-up readers · '+T.newReaders+' new']].map(([v,l])=>`<div class="tile paper"><b>${v}</b><span>${esc(l)}</span></div>`).join('')}</div>
+  <div class="dc paper"><h2>Page views per day</h2><div class="chart">${days.map(d=>`<i title="${d}: ${pd[d]||0}"><u style="height:${(pd[d]||0)/mx*100}%"></u></i>`).join('')}</div><div class="cx"><span>${days[0]}</span><span>${days[days.length-1]}</span></div></div>
+  <div class="dc paper"><h2>Top pages</h2><div class="tw"><table><tr><th>Page</th><th>Views</th><th>Avg. time</th><th>Scroll</th><th>Amazon clicks</th></tr>${S.pages.map(r=>`<tr><td>${r.post?`<a href="/book/${esc(r.post)}">${esc(title(r.post))}</a>`:esc(r.path)}</td><td>${r.n}</td><td>${dur(r.dur)}</td><td>${Math.round(r.scroll||0)}%</td><td>${r.amazon}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">No data yet.</td></tr>'}</table></div></div>
+  <div class="dc paper"><h2>Where readers stop</h2>${cur?`<select class="f" id="dsel">${sec.map(x=>`<option value="${esc(x.post)}" ${x.post===dSel?'selected':''}>${esc(title(x.post))} (${x.n} views)</option>`).join('')}</select><p class="mut">Share of readers who scrolled each part of the article into view.</p>${keys.map(k=>`<div class="bl"><span>${secName[k]} — ${Math.round(cur[k]/cur.n*100)}%</span><i><u style="width:${cur[k]/cur.n*100}%"></u></i><b>${cur[k]}</b></div>`).join('')}`:'<p class="mut">No data yet.</p>'}</div>
+  <div class="g3"><div class="dc paper"><h2>Clicks</h2>${barList(S.clicks,'label')}</div><div class="dc paper"><h2>Where visitors come from</h2>${barList(S.refs,'ref',r=>r||'direct / unknown')}</div><div class="dc paper"><h2>Devices</h2>${barList(S.devices,'device')}</div><div class="dc paper"><h2>Countries</h2>${barList(S.countries,'country')}</div></div>
+  <div class="dc paper"><h2>Readers (${U.length})</h2><button class="btn" id="csv">Copy email list (CSV)</button> <span class="mut" id="csvm"></span><div class="tw"><table><tr><th>Email</th><th>Name</th><th>Joined</th><th>Last seen</th><th>Actions done</th></tr>${U.map(u=>`<tr><td>${esc(u.email)}</td><td>${esc(u.name||'')}</td><td>${fmt(u.joined)}</td><td>${fmt(u.seen)}</td><td>${u.actions}</td></tr>`).join('')}</table></div></div>
+  <details class="dc paper"><summary><b>Move data from the old Netlify site</b></summary><p class="mut">Copies your own posts and edits, deleted posts, blog settings, drafts and reader reviews from the old address. Safe to run more than once. Sign in again first if it’s been over an hour, so drafts can be copied too.</p><input class="f" id="imu" value="https://5booklessons.netlify.app"><button class="btn pri" id="imb">Import</button> <span id="imm"></span></details></div>`;
+  mountCanvas();
+  document.querySelectorAll('.rng .chip').forEach(b=>b.addEventListener('click',()=>{dDays=+b.dataset.d;dashboard()}));
+  $('#dsel')?.addEventListener('change',e=>{dSel=e.target.value;dashboard()});
+  $('#csv').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(csv());$('#csvm').textContent='Copied — paste it into Excel or Google Sheets.'}catch(e){$('#csvm').textContent='Couldn’t copy.'}});
+  $('#imb').addEventListener('click',async()=>{const m=$('#imm'),from=$('#imu').value.trim();m.textContent='Copying posts and settings…';
+    try{const r=await api('import',{method:'POST',body:JSON.stringify({step:'base',from,credential:GCRED})});if(r.error)throw new Error(r.error);let c=0;
+      for(let i=0;i<r.ids.length;i+=40){m.textContent=`Copying reviews… ${i}/${r.ids.length}`;c+=(await api('import',{method:'POST',body:JSON.stringify({step:'comments',from,ids:r.ids.slice(i,i+40)})})).comments||0}
+      m.textContent=`Done: ${r.posts} own/edited posts, ${r.hidden} deleted, ${r.drafts===null?'drafts skipped (sign in again to include them)':r.drafts+' drafts'}, ${c} reviews${r.site?', settings':''}.`;await reload()}
+    catch(e){m.textContent='Import failed: '+(e.message||e.status)}});
+}
+
+/* ---------- privacy-friendly analytics: no cookies, anonymous daily visitor ids ---------- */
+const track={admin:false,cur:null,
+  send(o){if(this.admin||!st.api)return;const b=JSON.stringify(o);try{if(navigator.sendBeacon&&navigator.sendBeacon('/api/t',new Blob([b],{type:'text/plain'})))return}catch(e){}fetch('/api/t',{method:'POST',body:b,keepalive:true}).catch(()=>{})},
+  view(){const path=location.pathname+(location.hash&&!/^#(write|p-)/.test(location.hash)?location.hash:'');if(this.cur&&this.cur.path===path)return;this.end();
+    const id=Math.random().toString(36).slice(2,12)+Date.now().toString(36);this.cur={id,path,post:bookPath(),t0:Date.now(),act:0,vis:document.visibilityState==='visible'?Date.now():0,max:0,secs:new Set()};
+    this.send({k:'v',id,path,post:this.cur.post,ref:document.referrer||''})},
+  end(){const c=this.cur;if(!c)return;if(c.vis){c.act+=Date.now()-c.vis;c.vis=Date.now()}this.send({k:'e',id:c.id,dur:c.act/1000,scroll:c.max,secs:[...c.secs]})},
+  click(label){const c=this.cur;this.send({k:'c',path:c?c.path:location.pathname,post:c?c.post:'',label})},
+  sections(){const c=this.cur;if(!c||!('IntersectionObserver'in window))return;this.io?.disconnect();
+    this.io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&this.cur)this.cur.secs.add(e.target.dataset.sec)}),{threshold:.35});
+    document.querySelectorAll('[data-sec]').forEach(el=>this.io.observe(el))}};
+addEventListener('scroll',()=>{const c=track.cur;if(!c)return;const d=document.documentElement,max=d.scrollHeight-innerHeight;const pct=max>0?Math.round(Math.min(100,(scrollY+innerHeight)/d.scrollHeight*100)):100;if(pct>c.max)c.max=pct},{passive:true});
+document.addEventListener('visibilitychange',()=>{const c=track.cur;if(!c)return;if(document.visibilityState==='hidden'){track.end();c.vis=0}else c.vis=Date.now()});
+addEventListener('pagehide',()=>track.end());
+document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a||a.closest('#modal'))return;
+  if(a.matches('a[rel~="sponsored"]')){track.click(/product-reviews/.test(a.href)?'amazon-reviews':'amazon-buy');return}
+  if(a.closest('.try,.pick,.tb,.sw'))return;const t=(a.textContent||a.getAttribute('aria-label')||'').replace(/\s+/g,' ').trim().slice(0,40);if(t)track.click('btn: '+t)},true);
+const _route=route;route=function(){_route();setTimeout(()=>{track.view();if(!bookPath()&&location.hash!=='')track.sections()},0)};
 
 loadWeekly();
 (async()=>{
   try{const cf=await api('config');CLIENT=cf.clientId;st.amazonTag=cf.amazonTag||'';st.api=true}catch(e){st.api=false}
   if(!st.api){const L=local();st.posts=sortP(Object.values(L.posts));st.drafts=sortP(Object.values(L.drafts));if(L.site)st.site=L.site;
     st.edit=true;st.loaded=true;note('Preview mode: no server found, posts are saved in this browser only.');lastView='';refresh();return}
-  st.edit=!!KEY;
+  try{setUser(await api('me'))}catch(e){}
   try{await reload()}catch(e){st.loaded=true;note('Couldn’t load posts.');lastView='';refresh()}
 })();
 refresh();
