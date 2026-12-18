@@ -283,6 +283,18 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .lcard ul{border-top:0;padding-top:4px}
 .prose .lcard li strong{color:inherit}
 @media (max-width:520px){.prose p{text-align:left}.prose .lcard{padding:20px 18px 10px}.prose .lcard h2{font-size:21px}.prose .lcard blockquote{font-size:16.5px}.midbuy .btn.amzb{width:100%;justify-content:center}}
+/* simpler header + neutral "full book" buttons */
+.btn.amzb{background:#1c2240;color:#f6efdc;box-shadow:0 3px 0 #0d1128,0 8px 18px rgba(28,34,64,.22)}
+.btn.amzb:hover{box-shadow:0 4px 0 #0d1128,0 10px 22px rgba(28,34,64,.28)}.btn.amzb:active{box-shadow:0 1px 0 #0d1128}
+.midbuy .btn.amzb,.sbuy .btn.amzb{background:#efc55a;color:#1c2240;box-shadow:0 3px 0 #b8902f}
+.sbuy .btn.amzb{box-shadow:0 2px 0 #b8902f}
+.bh .gpill{background:none!important;color:var(--soft);padding:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.bh .by{font:500 20px/1.35 "Be Vietnam Pro",sans-serif!important;color:var(--ink)!important;margin:2px 0 10px!important}.bh .by b{font-weight:800}
+.bh .facts{gap:0;font-size:13.5px;color:var(--soft)}.bh .facts span{display:inline}.bh .facts b{display:inline;font-size:inherit;font-weight:600;color:inherit;margin-right:4px}
+.bh .facts span+span::before{content:"·";margin:0 8px}
+.prose .lcard blockquote{background:#eef0f6;color:#1c2240}.prose .lcard blockquote::before{color:#3d5a95;opacity:1}
+.prose .lcard .lmore{background:#eef0f6}
+@media (max-width:600px){.bh .by{font-size:18px!important}}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
@@ -371,7 +383,8 @@ const cw=(b,cls,g)=>!b?'':`<span class="cw ${cls||''}" style="--pc:${gCol(g)}"><
 const cvr=(b,g)=>cw(b,'',g);
 const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
 const CART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.6 1.6 0 0 0 1.6 1.3h8.3a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></svg>';
-const buy=(b,label)=>`<a class="btn amzb" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${CART}<span>${label||'Get the book on Amazon'}</span><i>→</i></a>`;
+const BOOK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>';
+const buy=(b,label)=>`<a class="btn amzb" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${BOOK}<span>${label||'Get the full book'}</span><i>→</i></a>`;
 const bookBox=p=>'';
 const splitT=t=>{const m=String(t||'').match(/^(.+?):\s*((?:\d+|five|three|four|six|seven)\s+(?:key\s+)?lessons?\b.*)$/i);return m?[m[1],m[2]]:[t,'']};
 const ttl=t=>{const[a,b]=splitT(t);return`<span class="tb1">${esc(a)}</span>${b?`<span class="tsub">${esc(b)}</span>`:''}`};
@@ -605,12 +618,12 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">✓ Skip to Try this today ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Buy')}</div>`:''}`;
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
   document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
@@ -637,7 +650,7 @@ function shapeLesson(sec){
   ps[0].outerHTML=`<blockquote><p>${key}</p></blockquote>`+parts.map(x=>`<p>${x.join(' ')}</p>`).join('')+`<ul class="ltake"><li><strong>Takeaway:</strong> ${last}</li></ul>`;
 }
 function enhance(p){
-  const pr=$('#prose');if(!pr)return;const cols=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'];
+  const pr=$('#prose');if(!pr)return;const cols=['#3d5a95'];
   [...pr.querySelectorAll('h2')].forEach(h=>{
     const t=h.textContent.trim(),m=t.match(/^Lesson\s+(\d+):\s*(.*)$/i);
     let cls=m?'lcard':/^try this today/i.test(t)?'try':/^the book in one sentence/i.test(t)?'onecard':/^who should read/i.test(t)?'who':/^the takeaway/i.test(t)?'take':'';
@@ -645,8 +658,8 @@ function enhance(p){
     if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
     h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
     if(m){shapeLesson(sec);foldLesson(sec)}
-    if(m&&m[1]==='3'&&p.book)sec.insertAdjacentHTML('afterend',`<aside class="midbuy"><div><b>Enjoying these lessons?</b><span>The full book has the stories and detail behind every idea.</span></div>${buy(p.book,'See it on Amazon')}</aside>`);
-    if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
+    if(m&&m[1]==='3'&&p.book)sec.insertAdjacentHTML('afterend',`<aside class="midbuy"><div><b>Enjoying these lessons?</b><span>The full book has the stories and detail behind every idea.</span></div>${buy(p.book)}</aside>`);
+    if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book));
     if(cls==='try')tryBox(sec,p);
   });
 }
