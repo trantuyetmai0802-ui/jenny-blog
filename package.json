@@ -2,8 +2,5 @@
   "name": "5-book-lessons",
   "version": "2.0.0",
   "private": true,
-  "type": "module",
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.22.0"
-  }
+  "type": "module"
 }
