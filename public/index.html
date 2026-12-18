@@ -356,6 +356,24 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
  .bh>div>small{font-size:11.5px!important;margin-top:10px!important}
  .glance button{font-size:15.5px!important}.glance ol{gap:10px!important}
 }
+/* discussion */
+.dlead{margin:0 0 12px;color:var(--soft);font-size:15.5px}
+.dchips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.dchip{all:unset;cursor:pointer;padding:7px 13px;border-radius:999px;border:1px solid rgba(28,34,64,.18);background:#fffaf0;font-size:13.5px;font-weight:600}.dchip:hover{border-color:#3d5a95;color:#3d5a95}
+.dform{margin:0 0 8px}.dform .dt1{margin:0;width:100%;box-sizing:border-box;min-height:84px;font:16px/1.55 "Be Vietnam Pro",sans-serif;resize:vertical}
+.drow{display:flex;gap:10px;margin-top:8px}.drow .dn{flex:1;min-width:0;margin:0}.drow .btn{flex:none}
+.dform .msg{font-size:13.5px;margin:6px 0 0;min-height:1.2em;color:var(--red)}
+.dcount{font:800 13px "Be Vietnam Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:18px 0 4px}
+.dsc{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid rgba(28,34,64,.09)}
+.dsc.rep{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:10px 0 4px;border-top:0}
+.dsc .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}.dsc.rep .av{width:32px;height:32px;font-size:13px}
+.dsh{display:flex;gap:8px;align-items:baseline}.dsh .nm{font-weight:700}.dsh .dt{font-size:12.5px;color:var(--soft)}
+.dsb>p{margin:3px 0 6px;font:15.5px/1.6 "Be Vietnam Pro",sans-serif;white-space:pre-line;text-align:left}
+.dsa{display:flex;gap:14px}.dsa button{all:unset;cursor:pointer;font-size:13px;font-weight:700;color:var(--soft)}.dsa button:hover{color:#3d5a95}
+.dsa .lk.on{color:#b8553f}.dsa .x{color:var(--red)}
+.kids{margin-left:2px;padding-left:12px;border-left:2px solid rgba(28,34,64,.1)}.kids:empty{display:none}
+.rbox .dform{margin-top:10px}.rbox .dt1{min-height:64px}
+.dempty{padding:14px 0}
+.dsh .nm{font-size:15px;color:var(--ink)}
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
@@ -678,12 +696,12 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div></div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">💬 Join the discussion</a></div></div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>💬 Discussion</h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
   document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
@@ -785,28 +803,36 @@ async function tryBox(sec,p){
 function onScroll(){const pg=$('#prog');if(!pg)return;const d=document.documentElement,max=d.scrollHeight-innerHeight;pg.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%';const sb=$('#sbuy');if(sb){const bh=$('.bh');sb.classList.toggle('show',!!bh&&bh.getBoundingClientRect().bottom<0&&scrollY<max-300)}}
 addEventListener('scroll',onScroll,{passive:true});
 const starStr=r=>'★★★★★'.slice(0,r)+'☆☆☆☆☆'.slice(0,5-r);
+// Reader discussion: comments with one level of replies and likes (no star ratings).
 async function reviews(p){
   const box=$('#rvl');if(!box)return;let list=[];
   if(st.api){try{list=await api('comments/'+encodeURIComponent(p.id))||[]}catch(e){list=[]}}
   if(!$('#rvl')||curPost()!==p.id)return;
-  const n=list.length,avg=n?list.reduce((a,c)=>a+c.rating,0)/n:0,dist=[5,4,3,2,1].map(s=>[s,list.filter(c=>c.rating===s).length]);
-  let h=`<div class="rvs"><div><div class="big">${n?avg.toFixed(1):'–'}</div><div class="stars" aria-label="${avg.toFixed(1)} out of 5">${starStr(Math.round(avg))}</div><div class="dt">${n} review${n===1?'':'s'} on this blog</div></div><div class="bars">${dist.map(([s,c])=>`<div><span>${s} star</span><i><b style="width:${n?c/n*100:0}%"></b></i><span>${c}</span></div>`).join('')}</div></div>`;
-  if(p.book)h+=`<p><a class="amzr" href="${esc(amazonRev(p.book))}" target="_blank" rel="sponsored noopener">See what thousands of readers say on Amazon →</a></p>`;
-  h+=n?list.map(c=>`<div class="rvc"><span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span><div><span class="nm">${esc(c.name)}</span>${st.edit?`<button class="x" data-c="${esc(c.id)}">Delete</button>`:''}<div><span class="stars">${starStr(c.rating)}</span> <span class="dt">· ${fmt(c.date)}</span></div><p>${esc(c.text)}</p></div></div>`).join(''):'<p class="dt">No reviews yet — be the first to share what you think.</p>';
+  let liked={};try{liked=JSON.parse(localStorage.getItem('blog-liked')||'{}')||{}}catch(e){}
   let nm='';try{nm=localStorage.getItem('blog-rv-name')||''}catch(e){}
-  h+=`<form class="rvf" id="rvf"><h4>Leave a review</h4><div class="pick" role="radiogroup" aria-label="Your rating">${[1,2,3,4,5].map(s=>`<button type="button" data-s="${s}" aria-label="${s} star${s>1?'s':''}">★</button>`).join('')}</div><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><input class="f" id="rvn" maxlength="40" placeholder="Your name" required><textarea class="f" id="rvt" maxlength="1500" placeholder="What did you think of this book or summary?" style="min-height:110px;font:16px/1.6 "Be Vietnam Pro",sans-serif" required></textarea><button class="btn pri">Post review</button><p class="msg" id="rvm"></p><p class="dt" style="font-size:12.5px;margin:0">Your name and review will be shown publicly on this page.</p></form>`;
-  box.innerHTML=h;$('#rvn').value=nm;let rating=0;
-  const paint=()=>document.querySelectorAll('.pick button').forEach(b=>b.classList.toggle('on',+b.dataset.s<=rating));
-  document.querySelectorAll('.pick button').forEach(b=>b.addEventListener('click',()=>{rating=+b.dataset.s;paint()}));
-  document.querySelectorAll('.rvc .x').forEach(b=>b.addEventListener('click',()=>confirmBox('Delete this review?','It will be removed from the page.',async()=>{try{await api('comments/'+encodeURIComponent(p.id)+'/'+encodeURIComponent(b.dataset.c),{method:'DELETE'});reviews(p)}catch(e){fail(e)}})));
-  $('#rvf').addEventListener('submit',async e=>{e.preventDefault();const m=$('#rvm');
-    if(!st.api){m.textContent='Reviews can be posted once the site is online.';return}
-    if(!rating){m.textContent='Please pick a star rating.';return}
-    const body={name:$('#rvn').value.trim(),text:$('#rvt').value.trim(),rating,website:e.target.website.value};
-    if(body.name.length<1||body.text.length<5){m.textContent='Please add your name and a few words.';return}
-    e.target.querySelector('.btn').disabled=true;
-    try{await api('comments/'+encodeURIComponent(p.id),{method:'POST',body:JSON.stringify(body)});try{localStorage.setItem('blog-rv-name',body.name)}catch(x){}await reviews(p);const mm=$('#rvm');if(mm)mm.textContent='Thank you — your review is live!'}
-    catch(x){m.textContent=x.status===429?'Please wait a minute before posting again.':'Couldn’t post your review, please try again.';e.target.querySelector('.btn').disabled=false}});
+  const top=list.filter(c=>!c.parent),kids=id=>list.filter(c=>c.parent===id).sort((a,b)=>a.date-b.date);
+  const ago=t=>{const m=(Date.now()-t)/6e4;return m<1?'just now':m<60?Math.floor(m)+'m ago':m<1440?Math.floor(m/60)+'h ago':m<43200?Math.floor(m/1440)+'d ago':fmt(t)};
+  const one=(c,reply)=>`<div class="dsc${reply?' rep':''}" data-id="${esc(c.id)}"><span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span><div class="dsb"><div class="dsh"><span class="nm">${esc(c.name)}</span><span class="dt">${ago(c.date)}</span></div><p>${esc(c.text)}</p><div class="dsa"><button type="button" class="lk${liked[c.id]?' on':''}" data-like="${esc(c.id)}" aria-label="Like">♥ <span>${c.likes||''}</span></button>${reply?'':`<button type="button" data-reply="${esc(c.id)}">Reply</button>`}${st.edit?`<button type="button" class="x" data-c="${esc(c.id)}">Delete</button>`:''}</div>${reply?'':`<div class="kids">${kids(c.id).map(k=>one(k,true)).join('')}</div><div class="rbox"></div>`}</div></div>`;
+  const prompts=['Which lesson hit home for you?','How did today’s practice go?','What would you add to this summary?'];
+  const form=(id,ph)=>`<form class="dform" data-parent="${esc(id||'')}"><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><textarea class="f dt1" maxlength="1500" placeholder="${esc(ph)}" required></textarea><div class="drow"><input class="f dn" maxlength="40" placeholder="Your name" value="${esc(nm)}" required><button class="btn pri">${id?'Reply':'Post'}</button></div><p class="msg"></p></form>`;
+  let h=`<p class="dlead">Talk with other readers about this book and how the lessons work in real life.</p><div class="dchips">${prompts.map(t=>`<button type="button" class="dchip">${t}</button>`).join('')}</div>${form('', 'Share a thought, a question or how your practice went…')}`;
+  h+=`<div class="dcount">${top.length?`${list.length} comment${list.length===1?'':'s'}`:''}</div>`;
+  h+=top.length?top.map(c=>one(c,false)).join(''):'<p class="dt dempty">No comments yet. Start the conversation!</p>';
+  box.innerHTML=h;
+  const send=async(f)=>{const m=f.querySelector('.msg'),t=f.querySelector('.dt1').value.trim(),n=f.querySelector('.dn').value.trim();
+    if(!st.api){m.textContent='Comments can be posted once the site is online.';return}
+    if(!n||t.length<2){m.textContent='Please add your name and a few words.';return}
+    const btn=f.querySelector('.btn');btn.disabled=true;
+    try{await api('comments/'+encodeURIComponent(p.id),{method:'POST',body:JSON.stringify({name:n,text:t,parent:f.dataset.parent||undefined,website:f.website.value})});try{localStorage.setItem('blog-rv-name',n)}catch(x){}track.click?.(f.dataset.parent?'discuss-reply':'discuss-post');await reviews(p)}
+    catch(x){m.textContent=x.status===429?'Please wait a few seconds before posting again.':'Couldn’t post, please try again.';btn.disabled=false}};
+  box.querySelectorAll('.dform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();send(f)}));
+  box.querySelectorAll('.dchip').forEach(c=>c.addEventListener('click',()=>{const ta=box.querySelector('.dform .dt1');ta.value=c.textContent+' ';ta.focus()}));
+  box.querySelectorAll('[data-reply]').forEach(b=>b.addEventListener('click',()=>{const rb=b.closest('.dsc').querySelector('.rbox');if(rb.innerHTML){rb.innerHTML='';return}
+    rb.innerHTML=form(b.dataset.reply,'Reply to '+b.closest('.dsc').querySelector('.nm').textContent+'…');const f=rb.querySelector('form');f.addEventListener('submit',e=>{e.preventDefault();send(f)});f.querySelector('.dt1').focus()}));
+  box.querySelectorAll('[data-like]').forEach(b=>b.addEventListener('click',async()=>{const id=b.dataset.like;if(liked[id])return;liked[id]=1;try{localStorage.setItem('blog-liked',JSON.stringify(liked))}catch(e){}
+    b.classList.add('on');const sp=b.querySelector('span');sp.textContent=(+sp.textContent||0)+1;
+    if(st.api)api('comments/'+encodeURIComponent(p.id)+'/'+encodeURIComponent(id),{method:'POST',body:'{}'}).catch(()=>{})}));
+  box.querySelectorAll('.dsc .x').forEach(b=>b.addEventListener('click',()=>confirmBox('Delete this comment?','It and its replies will be removed from the page.',async()=>{try{await api('comments/'+encodeURIComponent(p.id)+'/'+encodeURIComponent(b.dataset.c),{method:'DELETE'});reviews(p)}catch(e){fail(e)}})));
 }
 
 function editor(id){
@@ -956,7 +982,7 @@ function me(){
 
 /* ---------- Dashboard (admin) ---------- */
 let dDays=30,dSel='';
-const secName={glance:'At a glance',one:'Book in one sentence',l1:'Lesson 1',l2:'Lesson 2',l3:'Lesson 3',l4:'Lesson 4',l5:'Lesson 5',l6:'Lesson 6',try:'Try this today',who:'Who should read it',take:'Takeaway',rel:'Related books',reviews:'Reviews'};
+const secName={glance:'At a glance',one:'Book in one sentence',l1:'Lesson 1',l2:'Lesson 2',l3:'Lesson 3',l4:'Lesson 4',l5:'Lesson 5',l6:'Lesson 6',try:'Try this today',who:'Who should read it',take:'Takeaway',rel:'Related books',reviews:'Discussion'};
 const dur=s=>{s=Math.round(s||0);return s<60?s+'s':Math.floor(s/60)+'m '+String(s%60).padStart(2,'0')+'s'};
 const barList=(rows,key,lab)=>{const mx=Math.max(1,...rows.map(r=>r.n));return rows.length?rows.map(r=>`<div class="bl"><span>${esc(lab?lab(r[key]):r[key]||'—')}</span><i><u style="width:${r.n/mx*100}%"></u></i><b>${r.n}</b></div>`).join(''):'<p class="mut">No data yet.</p>'};
 async function dashboard(){

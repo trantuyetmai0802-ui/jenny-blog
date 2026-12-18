@@ -173,21 +173,34 @@ export async function onRequest({ request: req, env, params }) {
       if (!POST_ID.test(id)) return json({ error: "bad id" }, 400);
       const d = await db(env);
       if (m === "GET" && !sub) {
-        const { results } = await d.prepare("SELECT id, name, text, rating, date FROM comments WHERE post = ? ORDER BY date DESC LIMIT 500").bind(id).all();
+        const { results } = await d.prepare("SELECT id, name, text, rating, date, parent, COALESCE(likes, 0) AS likes FROM comments WHERE post = ? ORDER BY date DESC LIMIT 500").bind(id).all();
         return json(results);
+      }
+      // a like on one comment: /api/comments/<post>/<comment>  (one per visitor per comment, kept by the browser)
+      if (m === "POST" && sub) {
+        const ip = (await sha256((req.headers.get("cf-connecting-ip") || "") + (env.GOOGLE_CLIENT_ID || ""))).slice(0, 16);
+        const r = await d.prepare("INSERT OR IGNORE INTO likes (k, ts) VALUES (?, ?)").bind(ip + ":" + id + ":" + sub, Date.now()).run();
+        if (r.meta?.changes) await d.prepare("UPDATE comments SET likes = COALESCE(likes, 0) + 1 WHERE post = ? AND id = ?").bind(id, sub).run();
+        return json({ ok: true });
       }
       if (m === "POST" && !sub) {
         const b = await req.json().catch(() => ({}));
         if (b.website) return json({ ok: true }); // honeypot: quietly ignore bots
         const name = String(b.name || "").trim().slice(0, 40);
         const text = String(b.text || "").trim().slice(0, 1500);
-        const rating = Math.round(Number(b.rating));
-        if (!name || text.length < 5 || !(rating >= 1 && rating <= 5)) return json({ error: "invalid" }, 400);
+        const rating = Math.round(Number(b.rating)) || 0;
+        if (!name || text.length < 2 || !(rating >= 0 && rating <= 5)) return json({ error: "invalid" }, 400);
+        let parent = null;
+        if (b.parent) {
+          const p = await d.prepare("SELECT id, parent FROM comments WHERE post = ? AND id = ?").bind(id, String(b.parent)).first();
+          if (!p) return json({ error: "invalid" }, 400);
+          parent = p.parent || p.id; // replies stay one level deep
+        }
         const ip = (await sha256((req.headers.get("cf-connecting-ip") || "") + (env.GOOGLE_CLIENT_ID || ""))).slice(0, 16);
-        const recent = await d.prepare("SELECT COUNT(*) n FROM comments WHERE ip = ? AND date > ?").bind(ip, Date.now() - 60000).first();
+        const recent = await d.prepare("SELECT COUNT(*) n FROM comments WHERE ip = ? AND date > ?").bind(ip, Date.now() - 20000).first();
         if (recent.n) return json({ error: "slow down" }, 429);
-        const c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, text, rating, date: Date.now() };
-        await d.prepare("INSERT INTO comments (id, post, name, text, rating, date, ip) VALUES (?, ?, ?, ?, ?, ?, ?)").bind(c.id, id, name, text, rating, c.date, ip).run();
+        const c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, text, rating, date: Date.now(), parent, likes: 0 };
+        await d.prepare("INSERT INTO comments (id, post, name, text, rating, date, ip, parent) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").bind(c.id, id, name, text, rating, c.date, ip, parent).run();
         return json(c);
       }
     }
@@ -205,7 +218,7 @@ export async function onRequest({ request: req, env, params }) {
     }
     if (res === "drafts" && m === "GET" && !id) return json(await kvGet(env, "drafts", []));
     if (res === "comments" && id && sub && m === "DELETE") {
-      await (await db(env)).prepare("DELETE FROM comments WHERE post = ? AND id = ?").bind(id, sub).run();
+      await (await db(env)).prepare("DELETE FROM comments WHERE post = ? AND (id = ? OR parent = ?)").bind(id, sub, sub).run();
       return new Response(null, { status: 204 });
     }
     if ((res === "posts" || res === "drafts") && id) {
