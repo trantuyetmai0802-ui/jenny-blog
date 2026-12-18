@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1c2240">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="5 Lessons">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>5 Book Lessons</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233d5a95'/%3E%3Cpath d='M12 22c8-3 14-2 20 3 6-5 12-6 20-3v24c-8-3-14-2-20 3-6-5-12-6-20-3z' fill='%23f4ecd6' stroke='%23efc55a' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M32 25v24' stroke='%23efc55a' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,6 +82,15 @@ a{color:inherit}
 .trow{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:12px;padding:12px 16px;border-radius:10px;background:rgba(246,239,220,.12);font-size:14.5px;line-height:1.5}
 .prose .try li span{transition:opacity .2s}.prose .try li.done::before{animation:tick .3s}
 @keyframes tick{50%{transform:scale(1.25)}}@keyframes pop{from{transform:scale(.9);opacity:0}}
+.inst{position:fixed;left:12px;right:12px;bottom:12px;z-index:150;max-width:520px;margin:0 auto;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;background:#1c2240;color:#f6efdc;box-shadow:0 12px 34px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,1.2,.4,1)}
+.inst.on{transform:none}.inst img{width:46px;height:46px;border-radius:11px;flex:none}.inst div{flex:1;min-width:0;font-size:14px;line-height:1.4}.inst b{display:block;font-size:15.5px}
+.inst .btn{min-height:40px;background:#efc55a;border-color:#efc55a;color:#1c2240;font-weight:800;white-space:nowrap}.inst .ix{all:unset;cursor:pointer;padding:4px 6px;font-size:20px;opacity:.7}
+.ios{position:fixed;inset:0;z-index:210;display:grid;align-items:end;background:rgba(20,26,48,.55)}
+.ios>div{background:#f6efdc;color:#1c2240;border-radius:20px 20px 0 0;padding:24px 22px 30px;max-width:560px;width:100%;margin:0 auto}
+.ios h3{font:800 22px "Be Vietnam Pro",sans-serif;margin:0 0 14px;display:flex;gap:12px;align-items:center}.ios h3 img{width:44px;height:44px;border-radius:10px}
+.ios ol{margin:0 0 18px;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}.ios li{counter-increment:s;display:flex;gap:12px;align-items:center;font-size:16px;line-height:1.45}
+.ios li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:#efc55a;font:800 14px/28px "Be Vietnam Pro",sans-serif;text-align:center}
+.ios svg{width:20px;height:20px;vertical-align:-4px;color:#3d7bf6}
 .cel{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px;background:rgba(20,26,48,.55);opacity:0;transition:opacity .25s}.cel.on{opacity:1}
 .celc{position:relative;max-width:440px;width:100%;padding:30px 28px 24px;border-radius:18px;background:#f6efdc;color:#1c2240;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35);transform:scale(.85);transition:transform .35s cubic-bezier(.2,1.4,.4,1)}.cel.on .celc{transform:none}
 .celm{font-size:58px;line-height:1;margin-bottom:6px}.celc h3{font:800 30px/1.2 "Be Vietnam Pro",sans-serif;margin:0 0 8px}.celc p{margin:0 0 18px;font-size:16px;line-height:1.55}
@@ -303,7 +319,7 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
-<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> <span id="host">5 Book Lessons</span> · Big ideas from great books · <span id="count"></span><span style="margin-left:auto;opacity:.8"><a href="/privacy">Privacy</a> · <a href="#" id="authB">Sign in</a></span></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
+<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> <span id="host">5 Book Lessons</span> · Big ideas from great books · <span id="count"></span><span style="margin-left:auto;opacity:.8"><a href="#" id="instB">📲 Install app</a> · <a href="/privacy">Privacy</a> · <a href="#" id="authB">Sign in</a></span></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
 
 <script>
 {
@@ -765,6 +781,35 @@ async function reload(){
 }
 function setUser(r){st.user=r&&r.user||null;st.prog=r&&r.progress||{};st.edit=!!st.user?.admin;track.admin=st.edit}
 function loadGIS(){return new Promise((ok,no)=>{if(window.google?.accounts?.id)return ok();const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+/* ---------- Install as an app (PWA) ---------- */
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+let deferredInstall=null;
+const isApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const SHARE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+function iosHelp(){document.querySelector('.ios')?.remove();const w=document.createElement('div');w.className='ios';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');
+  w.innerHTML=`<div><h3><img src="/icons/icon-192.png" alt="">Add 5 Book Lessons to your Home Screen</h3><ol><li><span>Tap the <b>Share</b> button ${SHARE} in the browser bar.</span></li><li><span>Scroll down and tap <b>Add to Home Screen</b>.</span></li><li><span>Tap <b>Add</b>. Open it from your Home Screen, just like an app.</span></li></ol><button class="btn pri" type="button" style="width:100%">Got it</button></div>`;
+  document.body.appendChild(w);w.addEventListener('click',e=>{if(e.target===w||e.target.closest('button'))w.remove()})}
+async function installApp(){
+  if(deferredInstall){deferredInstall.prompt();const r=await deferredInstall.userChoice.catch(()=>null);deferredInstall=null;hideInst();track.click?.('install-'+(r&&r.outcome||'x'));return}
+  if(isIOS())return iosHelp();
+  alert0()}
+function alert0(){const m=document.createElement('div');m.className='ios';m.innerHTML=`<div><h3><img src="/icons/icon-192.png" alt="">Install 5 Book Lessons</h3><p style="margin:0 0 18px;font-size:16px;line-height:1.5">Open your browser menu (⋮ or ⋯) and choose <b>Install app</b> or <b>Add to Home screen</b>.</p><button class="btn pri" type="button" style="width:100%">Got it</button></div>`;document.body.appendChild(m);m.addEventListener('click',e=>{if(e.target===m||e.target.closest('button'))m.remove()})}
+const IK='blog-install-hide';
+function hideInst(){const b=document.querySelector('.inst');if(b){b.classList.remove('on');setTimeout(()=>b.remove(),400)}}
+function showInst(){
+  if(isApp()||document.querySelector('.inst'))return;
+  try{if(Date.now()<+localStorage.getItem(IK))return}catch(e){}
+  if(!deferredInstall&&!isIOS())return;
+  const b=document.createElement('div');b.className='inst';
+  b.innerHTML=`<img src="/icons/icon-192.png" alt=""><div><b>Get the app</b>One tap from your home screen.</div><button class="btn" type="button">Install</button><button class="ix" type="button" aria-label="Not now">×</button>`;
+  document.body.appendChild(b);requestAnimationFrame(()=>b.classList.add('on'));
+  b.querySelector('.btn').addEventListener('click',installApp);
+  b.querySelector('.ix').addEventListener('click',()=>{try{localStorage.setItem(IK,Date.now()+7*864e5)}catch(e){}hideInst()})}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;setTimeout(showInst,8000)});
+addEventListener('appinstalled',()=>{deferredInstall=null;hideInst()});
+if(isIOS()&&!isApp())setTimeout(showInst,8000);
+document.addEventListener('click',e=>{if(e.target.closest('#instB')){e.preventDefault();isApp()?null:installApp()}});
 async function signIn(){
   $('#modal').innerHTML=`<div class="ov"><div class="dl paper"><h3>Sign in</h3><p>Sign in with your Google account to save every “Try this today” action you tick, see your progress on any device and collect reading badges. We only use your name and email address — see our <a href="/privacy">privacy note</a>.</p><div id="gbtn" style="min-height:44px;margin:12px 0"></div><p id="le" style="color:var(--red);margin:0 0 8px;min-height:1.4em"></p><div class="row"><button type="button" class="btn" id="cn">Cancel</button></div></div></div>`;
   $('#cn').addEventListener('click',()=>$('#modal').innerHTML='');
