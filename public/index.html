@@ -83,8 +83,8 @@ a{color:inherit}
 .prose .try li span{transition:opacity .2s}.prose .try li.done::before{animation:tick .3s}
 @keyframes tick{50%{transform:scale(1.25)}}@keyframes pop{from{transform:scale(.9);opacity:0}}
 .nav .getapp{display:inline-flex;align-items:center;gap:7px;background:#f6efdc;border-color:#f6efdc;color:#1c2240;font-weight:800;animation:glow 2.4s ease-in-out infinite}
-.nav .getapp svg{width:18px;height:18px;flex:none}.nav .ws{display:none}
-@media (max-width:520px){.nav{gap:6px!important;flex-wrap:nowrap}.nav .btn,.nav .avb{min-height:36px;padding:0 11px;font-size:13.5px;white-space:nowrap}.nav .getapp{gap:5px}.nav .getapp svg{width:15px;height:15px}.nav .wl{display:none}.nav .ws{display:inline!important}}
+.nav .getapp svg{width:18px;height:18px;flex:none}.nav .nws{display:none}
+@media (max-width:520px){.nav{gap:6px!important;flex-wrap:nowrap}.nav .btn,.nav .avb{min-height:36px;padding:0 11px;font-size:13.5px;white-space:nowrap}.nav .getapp{gap:5px}.nav .getapp svg{width:15px;height:15px}.nav .nwl{display:none}.nav .nws{display:inline!important}}
 @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(239,197,90,.0)}50%{box-shadow:0 0 0 6px rgba(239,197,90,.45)}}
 @media (prefers-reduced-motion:reduce){.nav .getapp{animation:none}}
 .inst{position:fixed;left:12px;right:12px;bottom:12px;z-index:150;max-width:520px;margin:0 auto;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;background:#1c2240;color:#f6efdc;box-shadow:0 12px 34px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,1.2,.4,1)}
@@ -314,6 +314,33 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 @media (max-width:520px){.prose .lcard blockquote{font-size:16.5px}}
 .prose .take .btn.amzb i,.midbuy .btn.amzb i{margin-left:0}
 @media (max-width:600px){.bh .cw{width:104px!important}.bh{gap:14px!important}}
+/* round 4 */
+.bh h1{font-size:clamp(28px,3.6vw,42px);line-height:1.12}
+.nav{align-items:center;align-content:flex-start}.nav .btn{white-space:nowrap;flex:none}
+.bh .by{color:#1c2240!important}
+.bh #toRv{border:0;background:none;padding:0 4px;min-height:0;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:var(--soft)}
+.bh .row{align-items:center}
+.glance{background:#fffaf0;color:#1c2240;border:1px solid rgba(28,34,64,.1);box-shadow:0 1px 2px rgba(28,34,64,.06)}
+.glance h3{color:#1c2240!important;font-size:19px!important}
+.glance button{border-bottom-color:rgba(28,34,64,.2)!important}.glance button:hover{color:#3d5a95!important}
+.glance li::before{background:#1c2240!important;color:#f6efdc!important}
+@media (max-width:600px){
+ .bh{grid-template-columns:92px minmax(0,1fr)!important;column-gap:16px!important;row-gap:0!important;align-items:start!important}
+ .bh>div{display:contents}
+ .bh .cw{width:92px!important;grid-row:1/span 4;grid-column:1}
+ .bh .gpill,.bh h1,.bh .by,.bh .facts{grid-column:2}
+ .bh .gpill{justify-self:start;margin-top:2px}
+ .bh h1{font-size:23px!important;line-height:1.2;margin:4px 0 4px!important}
+ .bh .by{font-size:16px!important;margin:0 0 6px!important}
+ .bh .facts{font-size:12.5px}
+ .bh .row,.bh>div>small{grid-column:1/-1}
+ .bh .row{margin-top:18px}
+ .bh .row .btn.amzb{flex:1 1 100%}
+ .glance{padding:18px 18px!important}
+ .bh .facts span:nth-child(3){display:none}
+ .bh>div>small{font-size:11.5px!important;margin-top:10px!important}
+ .glance button{border-bottom:0!important;font-size:15.5px!important}.glance ol{gap:10px!important}
+}
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
@@ -587,7 +614,7 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ <span class="wl">Book of the week</span><span class="ws">Weekly</span></a>':'');
+  let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ <span class="nwl">Book of the week</span><span class="nws">Weekly</span></a>':'');
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
   if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
