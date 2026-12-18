@@ -212,6 +212,17 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .lcard{margin:26px 0;padding:22px 24px 8px 24px;border-radius:12px;background:rgba(255,255,255,.45);border:1.5px solid rgba(28,34,64,.12);position:relative}
 .prose .lcard h2{display:flex;gap:14px;align-items:center;margin:0 0 10px;font-size:24px}
 .prose .lcard h2 .n{flex:none;width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;font:800 22px "Be Vietnam Pro",sans-serif;color:#f6efdc;background:var(--lc,#3d5a95);box-shadow:2px 3px 0 rgba(26,36,64,.25)}
+.prose .lcard{padding:24px 26px 14px;background:rgba(255,255,255,.55)}
+.prose .lcard::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:5px;border-radius:0 4px 4px 0;background:var(--lc,#3d5a95)}
+.prose .lcard blockquote{margin:6px 0 16px;padding:14px 18px 14px 18px;border:0;border-radius:10px;background:color-mix(in srgb,var(--lc,#3d5a95) 13%,#fff8e8);color:color-mix(in srgb,var(--lc,#3d5a95) 80%,#1c2240);font:700 19px/1.45 "Be Vietnam Pro",sans-serif}
+.prose .lcard blockquote::before{content:"Key idea";display:block;margin-bottom:4px;font:800 11px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.prose .lcard blockquote p{margin:0;font:inherit}
+.prose p{text-align:justify;hyphens:auto}.prose blockquote p,.prose .onecard p,.prose li{text-align:left;hyphens:manual}
+.prose .lcard>p{font-size:17px;line-height:1.7;margin:0 0 14px}
+.prose .lcard ul{list-style:none;margin:0 0 12px;padding:12px 0 0;border-top:1px dashed rgba(28,34,64,.18);display:grid;gap:10px}
+.prose .lcard li{position:relative;padding-left:28px;font-size:16px;line-height:1.55;margin:0}
+.prose .lcard li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:12px;border-radius:50%;border:3px solid var(--lc,#3d5a95);box-sizing:border-box}
+.prose .lcard li strong{color:var(--lc,#3d5a95)}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
