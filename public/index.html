@@ -244,6 +244,7 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .glance ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:g}
 .glance li{counter-increment:g;display:flex;gap:12px;align-items:baseline}
 .glance li::before{content:counter(g);flex:none;width:26px;height:26px;border-radius:50%;background:#efc55a;color:#1c2240;font:800 14px/26px "Be Vietnam Pro",sans-serif;text-align:center}
+.glance .gtry{all:unset;cursor:pointer;display:inline-block;margin-top:14px;padding:8px 16px;border-radius:999px;background:#efc55a;color:#1c2240;font:800 14px "Be Vietnam Pro",sans-serif}
 .glance button{all:unset;cursor:pointer;font:16px/1.45 "Be Vietnam Pro",sans-serif;border-bottom:1px dashed rgba(246,239,220,.45)}.glance button:hover{color:#efc55a}
 .prose .onecard{margin:28px 0;padding:26px 28px;border-radius:12px;background:#efc55a;color:#1c2240;transform:rotate(-.6deg)}
 .prose .onecard h2{margin:0 0 6px;font-size:16px;font-style:normal;font-family:"Be Vietnam Pro";text-transform:none;opacity:.75}
@@ -262,6 +263,12 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .lcard li{position:relative;padding-left:28px;font-size:16px;line-height:1.55;margin:0}
 .prose .lcard li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:12px;border-radius:50%;border:3px solid var(--lc,#3d5a95);box-sizing:border-box}
 .prose .lcard li strong{color:var(--lc,#3d5a95)}
+.prose .lcard .ldet{position:relative;max-height:5.1em;overflow:hidden;transition:max-height .35s ease}
+.prose .lcard .ldet::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.6em;background:linear-gradient(rgba(246,240,228,0),#f5efe3);transition:opacity .2s}
+.prose .lcard .ldet.open{max-height:80em}.prose .lcard .ldet.open::after{opacity:0}
+.prose .lcard .ldet p:first-child{margin-top:0}.prose .lcard .ldet p:last-child{margin-bottom:6px}
+.prose .lcard .lmore{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center;margin:4px 0 12px;padding:6px 14px;border-radius:999px;font:700 14px "Be Vietnam Pro",sans-serif;color:var(--lc,#3d5a95);background:color-mix(in srgb,var(--lc,#3d5a95) 10%,#fff)}
+.prose .lcard .lmore:hover{background:color-mix(in srgb,var(--lc,#3d5a95) 18%,#fff)}.prose .lcard .lmore:focus-visible{outline:2px solid var(--lc)}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
@@ -585,18 +592,27 @@ function post(id){
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
   const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">${esc(b.title)} — by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
-  const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol></div>`:'';
+  const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">✓ Skip to Try this today ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
   $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Buy')}</div>`:''}`;
   mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
-  document.querySelectorAll('.glance button').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
+  document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
   reviews(p);scrollTo(0,0);onScroll();
 }
 // A lesson written as one long paragraph is laid out as: key idea (first sentence), short paragraphs, takeaway (last sentence).
+// Detail paragraphs start folded to a short preview; "Read more" opens them, "Show less" folds them again.
+function foldLesson(sec){
+  const ps=[...sec.children].filter(x=>x.tagName==='P');if(!ps.length)return;
+  const d=document.createElement('div');d.className='ldet';ps[0].before(d);ps.forEach(p=>d.appendChild(p));
+  const b=document.createElement('button');b.type='button';b.className='lmore';b.setAttribute('aria-expanded','false');
+  const set=o=>{d.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.innerHTML=o?'Show less <span>▴</span>':'Read more <span>▾</span>'};
+  set(false);d.after(b);
+  b.addEventListener('click',()=>{const o=!d.classList.contains('open');set(o);if(!o&&sec.getBoundingClientRect().top<0)sec.scrollIntoView({behavior:'smooth',block:'start'});track.click?.(o?'lesson-more':'lesson-less')});
+}
 function shapeLesson(sec){
   const ps=[...sec.children].filter(x=>x.tagName==='P');
   if(ps.length!==1||sec.querySelector('blockquote,ul,ol'))return;
@@ -613,7 +629,7 @@ function enhance(p){
     if(!cls)return;const sec=document.createElement('section');sec.className=cls;sec.dataset.sec=m?'l'+m[1]:{onecard:'one'}[cls]||cls;
     if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
     h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
-    if(m)shapeLesson(sec);
+    if(m){shapeLesson(sec);foldLesson(sec)}
     if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
     if(cls==='try')tryBox(sec,p);
   });
