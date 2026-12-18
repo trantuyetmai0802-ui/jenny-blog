@@ -299,6 +299,21 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
 .prose blockquote{font:600 21px/1.5 "Be Vietnam Pro",sans-serif;color:#3d5a95;border-left:6px solid #efc55a;padding:8px 0 8px 22px}
+/* round 3: orange buy button, italic key idea, smaller closing sections */
+.btn.amzb,.midbuy .btn.amzb,.sbuy .btn.amzb{background:linear-gradient(#ffb547,#ff9900);color:#131921;box-shadow:0 3px 0 #c76e00,0 8px 18px rgba(255,153,0,.28)}
+.btn.amzb:hover{box-shadow:0 4px 0 #c76e00,0 10px 22px rgba(255,153,0,.35)}.btn.amzb:active{box-shadow:0 1px 0 #c76e00}.sbuy .btn.amzb{box-shadow:0 2px 0 #c76e00}
+.bh .tsub{display:none}
+.bh .by{font-style:italic!important;color:#b8553f!important;font-weight:500!important}.bh .by b{font-weight:700}
+.prose .lcard blockquote{background:none;border:0;border-left:4px solid #efc55a;border-radius:0;padding:2px 0 2px 16px;margin:4px 0 14px;font:italic 600 18px/1.5 "Be Vietnam Pro",sans-serif;color:#2b3350}
+.prose .lcard blockquote::before{display:none}
+.prose .who,.prose .take{margin:18px 0;padding:14px 18px 6px;border:1px solid rgba(28,34,64,.14);background:rgba(255,255,255,.35)}
+.prose .who h2,.prose .take h2{font-size:17px!important;margin:0 0 6px!important}
+.prose .who p,.prose .take p{font-size:15px;line-height:1.6;margin:0 0 10px}
+.prose .take blockquote{font:italic 600 15.5px/1.5 "Be Vietnam Pro",sans-serif;padding:2px 0 2px 12px;margin:6px 0 12px;border-left:3px solid #efc55a;color:#2b3350}
+.prose .take .btn.amzb{min-height:44px;font-size:15px;min-width:0}
+@media (max-width:520px){.prose .lcard blockquote{font-size:16.5px}}
+.prose .take .btn.amzb i,.midbuy .btn.amzb i{margin-left:0}
+@media (max-width:600px){.bh .cw{width:104px!important}.bh{gap:14px!important}}
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
