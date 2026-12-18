@@ -443,15 +443,16 @@ img.av{object-fit:cover;background:#ddd}
 .logo small{color:rgba(243,234,210,.8)!important;text-shadow:none!important}
 .hero::after{background:linear-gradient(90deg,rgba(20,28,48,.55),transparent 55%),linear-gradient(180deg,transparent 75%,var(--night))!important}
 footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px;align-items:center}
-footer .bkf{flex-wrap:wrap;gap:6px 8px;padding-block:0 18px;font-size:13.5px}footer .bkf a{color:inherit}
 .bkl{list-style:none;padding:0;margin:0 0 72px;display:grid;gap:22px}.bkl li{display:grid;grid-template-columns:48px minmax(0,1fr) 110px;gap:18px;align-items:start;padding:22px 24px;border-radius:5px}
 .bkl .bkn{font:800 34px/1 "Be Vietnam Pro",sans-serif;color:var(--gold)}.bkl h2{font:800 23px/1.2 "Be Vietnam Pro",sans-serif;margin:0 0 4px}.bkl h2 a{text-decoration:none}.bkl .by{margin:0 0 8px;color:var(--soft);font-size:14.5px}.bkl p{margin:0 0 12px;line-height:1.55}.bkl .cw{width:110px}
+.bkg{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px}.bkg li{border-radius:5px}.bkc{display:block;padding:22px 24px;text-decoration:none;color:inherit}.bkc h2{font:800 23px/1.2 "Be Vietnam Pro",sans-serif;margin:16px 0 6px}.bkc p{margin:0 0 14px;color:var(--soft);font-size:14.5px;line-height:1.5}.bkv{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.bkv .cw{width:100%}
+.rls{display:none}@media(max-width:500px){.rlw{display:none}.rls{display:inline}}.bkl .btn{white-space:nowrap}
 .bkh{color:var(--cream);max-width:760px;position:relative;z-index:2;padding-top:120px}.bkh h1{font:800 clamp(32px,5vw,52px)/1.1 "Be Vietnam Pro",sans-serif;margin:0 0 12px}.bkh p{font-size:17px;line-height:1.6;opacity:.9;margin:0 0 28px}.bkh nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.bkh nav a{color:var(--cream);font-size:14px;border:1px solid rgba(243,234,210,.35);border-radius:999px;padding:5px 12px;text-decoration:none}.bkh nav a.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
-@media(max-width:600px){.bkh{padding-top:190px}.bkl li{grid-template-columns:34px minmax(0,1fr);padding:18px}.bkl .cw{display:none}.bkl .bkn{font-size:26px}}
+@media(max-width:600px){.bkh{padding-top:190px}.bkl li{grid-template-columns:24px minmax(0,1fr) 68px;gap:12px;padding:18px 16px}.bkl .cw{width:68px}.bkl .btn{padding:0 14px;font-size:14px}.bkl .bkn{font-size:26px}.bkl h2{font-size:20px}}
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
-<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> <span id="host">5 Book Lessons</span> · Big ideas from great books · <span id="count"></span><span style="margin-left:auto;opacity:.8"><a href="#" id="instB">📲 Install app</a> · <a href="/privacy">Privacy</a> · <a href="#" id="authB">Sign in</a></span></div><div class="wrap bkf"><b>Best books:</b> <a href="/best/self-improvement-books">Self-Improvement</a> · <a href="/best/productivity-books">Productivity</a> · <a href="/best/psychology-books">Psychology</a> · <a href="/best/business-books">Business</a> · <a href="/best/money-books">Money &amp; Investing</a> · <a href="/best/communication-books">Communication</a> · <a href="/best/science-books">Science</a> · <a href="/best/history-biography-books">History &amp; Biography</a> · <a href="/best/health-books">Health</a></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
+<footer><div class="wrap"><span style="color:var(--gold);font-size:20px">✺</span> <span id="host">5 Book Lessons</span> · Big ideas from great books · <span id="count"></span><span style="margin-left:auto;opacity:.8"><a href="#" id="instB">📲 Install app</a> · <a href="/privacy">Privacy</a> · <a href="#" id="authB">Sign in</a></span></div><div class="wrap disc"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> <span id="disc"></span></div></footer>
 
 <script>
 {
@@ -669,7 +670,7 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a>';
+  let h='<a class="btn" href="#home">Home</a><a class="btn" href="/best">📚 <span class="rlw">Reading lists</span><span class="rls">Lists</span></a>';
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
   if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
@@ -723,10 +724,16 @@ function shareWire(p){$('#shrN')?.addEventListener('click',()=>navigator.share({
 const seoTitle=p=>p.book&&p.title.startsWith(p.book.title+':')?p.book.title+' Summary:'+p.title.slice(p.book.title.length+1):p.title;
 const oneLine=p=>{const m=String(p.body||'').match(/## The book in one sentence\s+([^\n]+)/i);return m?m[1].replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*_`=#>]/g,'').trim():excerpt(p.body,160)};
 const BEST_G=[['self-improvement','Self-Improvement'],['productivity','Productivity'],['psychology','Psychology'],['business','Business'],['money','Money & Investing'],['communication','Communication'],['science','Science'],['history-biography','History & Biography'],['health','Health']];
+function bestHome(){
+  const lists=BEST_G.map(([g,n])=>[g,n,st.posts.filter(p=>!p.scheduled&&p.book&&gOf(p)===g).sort(byFame)]).filter(x=>x[2].length);
+  const head=`<div class="wrap bkh"><h1>Reading lists picked for you</h1><p>Not sure what to read next? Start with one of these lists. Each one puts the most loved books first, and every book has a short summary with its key lessons.</p></div>`;
+  $('#view').innerHTML=hero('small',head)+`<div class="wrap"><ul class="bkg">${lists.map(([g,n,l])=>`<li class="paper"><a class="bkc" href="/best/${g}-books"><div class="bkv">${l.slice(0,4).map(p=>cw(p.book,'',g)).join('')}</div><h2>The Best ${esc(n)} Books</h2><p>${l.length} books · ${esc(l.slice(0,3).map(p=>p.book.title).join(', '))}…</p><span class="btn">See the list →</span></a></li>`).join('')}</ul>${nlBox('')}<div style="height:60px"></div></div>`;
+  mountCanvas();nlWire('');document.title='Reading lists: the best books by topic | '+(st.site.name||'5 Book Lessons');
+}
 function best(g){
   const name=(BEST_G.find(x=>x[0]===g)||[,gName(g)])[1],list=st.posts.filter(p=>!p.scheduled&&p.book&&gOf(p)===g).sort(byFame).slice(0,20);
-  const head=`<div class="wrap bkh"><h1>The Best ${esc(name)} Books</h1><p>${list.length?`Our ${list.length} top picks, most famous first. Each one comes with a short summary: the key lessons, who should read it and something to try today.`:'Loading the list…'}</p><nav>${BEST_G.map(x=>`<a class="${x[0]===g?'on':''}" href="/best/${x[0]}-books">${esc(x[1])}</a>`).join('')}</nav></div>`;
-  $('#view').innerHTML=hero('small',head)+`<div class="wrap"><ol class="bkl">${list.map((p,i)=>`<li class="paper"><span class="bkn">${i+1}</span><div><h2><a href="/book/${esc(p.id)}">${esc(p.book.title)}</a></h2><p class="by">by <b>${esc(p.book.author)}</b></p><p>${esc(oneLine(p))}</p><a class="btn" href="/book/${esc(p.id)}">Read the 5 lessons →</a></div>${cw(p.book,'',g)}</li>`).join('')}</ol>${nlBox('')}<div style="height:60px"></div></div>`;
+  const head=`<div class="wrap bkh"><h1>The Best ${esc(name)} Books</h1><p>${list.length?`Our ${list.length} top picks, most famous first. Each one comes with a short summary: the key lessons, who should read it and something to try today.`:'Loading the list…'}</p><nav><a href="/best">← All reading lists</a>${BEST_G.map(x=>`<a class="${x[0]===g?'on':''}" href="/best/${x[0]}-books">${esc(x[1])}</a>`).join('')}</nav></div>`;
+  $('#view').innerHTML=hero('small',head)+`<div class="wrap"><ol class="bkl">${list.map((p,i)=>`<li class="paper"><span class="bkn">${i+1}</span><div><h2><a href="/book/${esc(p.id)}">${esc(p.book.title)}</a></h2><p class="by">by <b>${esc(p.book.author)}</b></p><p>${esc(oneLine(p))}</p><a class="btn" href="/book/${esc(p.id)}">Read the summary →</a></div>${cw(p.book,'',g)}</li>`).join('')}</ol>${nlBox('')}<div style="height:60px"></div></div>`;
   mountCanvas();nlWire('');document.title=`The Best ${name} Books (${list.length} Summaries) | `+(st.site.name||'5 Book Lessons');
 }
 function post(id){
@@ -913,16 +920,18 @@ function settings(){
   $('#sf').addEventListener('submit',async e=>{e.preventDefault();const s={name:$('#sn').value.trim()||'5 Book Lessons',tag:$('#sg').value.trim(),author:$('#sa').value.trim()};if(await store.site(s)){st.site=s;$('#modal').innerHTML='';lastView='';refresh()}});
 }
 
+const bestHomePath=()=>/^\/best\/?$/.test(location.pathname);
 const bestPath=()=>{const m=location.pathname.match(/^\/best\/([a-z-]{2,40})-books\/?$/);return m&&GENRES.some(g=>g[0]===m[1])?m[1]:''};
 const bookPath=()=>{const m=location.pathname.match(/^\/book\/([a-z0-9-]{1,60})\/?$/);return m?m[1]:''};
 const curPost=()=>location.hash.startsWith('#p-')?location.hash.slice(3):(!location.hash?bookPath():'');
 var route=function(){nav();const h=location.hash.slice(1);
   if(!h&&bookPath()){post(bookPath());return}
   if(!h&&bestPath()){best(bestPath());return}
+  if(!h&&bestHomePath()){bestHome();return}
   if(!h.startsWith('p-')&&!h.startsWith('write'))st.genre=h.startsWith('genre-')?h.slice(6):'';
   if(h==='weekly')weekly();else if(h==='me')me();else if(h==='dashboard'&&st.edit)dashboard();else if(h.startsWith('p-'))post(h.slice(2));else if(st.edit&&h==='write')editor(null);else if(st.edit&&h.startsWith('write-'))editor(h.slice(6));else home()}
 let lastView='';
-function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY;route();if(!/^#(p-|write|me|dashboard)/.test(h)&&!bookPath()&&!bestPath())scrollTo(0,y)}
+function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY;route();if(!/^#(p-|write|me|dashboard)/.test(h)&&!bookPath()&&!bestPath()&&!bestHomePath())scrollTo(0,y)}
 let qT=0;
 $('#hq').addEventListener('input',e=>{st.q=e.target.value;
   if(bookPath()||!/^#?(home|all|genre-.*)?$/.test(location.hash))history.pushState(null,'','/#all');
