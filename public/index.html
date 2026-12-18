@@ -314,6 +314,14 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 @media (max-width:520px){.prose .lcard blockquote{font-size:16.5px}}
 .prose .take .btn.amzb i,.midbuy .btn.amzb i{margin-left:0}
 @media (max-width:600px){.bh .cw{width:104px!important}.bh{gap:14px!important}}
+.chal{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;width:100%;max-width:520px;margin:16px 0 4px;padding:14px 16px;border-radius:14px;background:#5b7458;color:#f6efdc;box-shadow:0 4px 14px rgba(41,60,40,.25)}
+.chal:hover{background:#536b50}.chal:focus-visible{outline:3px solid #efc55a}
+.chal .ci{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:#efc55a;color:#1c2240;font:900 20px "Be Vietnam Pro",sans-serif}
+.chal .ct{flex:1;min-width:0}.chal small{display:block;font:800 11px "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#efc55a}
+.chal b{display:block;font:700 16px/1.3 "Be Vietnam Pro",sans-serif;margin:2px 0 7px}
+.chal i{display:block;height:6px;border-radius:6px;background:rgba(246,239,220,.25);overflow:hidden}.chal em{display:block;height:100%;background:#efc55a;border-radius:6px}
+.chal .cgo{flex:none;font:800 14px "Be Vietnam Pro",sans-serif;color:#efc55a;white-space:nowrap}
+@media (max-width:600px){.bh .chal{grid-column:1/-1;margin-top:16px}.bh .row{margin-top:12px!important}}
 /* round 4 */
 .bh h1{font-size:clamp(28px,3.6vw,42px);line-height:1.12}
 .nav{align-items:center;align-content:flex-start}.nav .btn{white-space:nowrap;flex:none}
@@ -339,7 +347,7 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
  .glance{padding:18px 18px!important}
  .bh .facts span:nth-child(3){display:none}
  .bh>div>small{font-size:11.5px!important;margin-top:10px!important}
- .glance button{border-bottom:0!important;font-size:15.5px!important}.glance ol{gap:10px!important}
+ .glance button{font-size:15.5px!important}.glance ol{gap:10px!important}
 }
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -426,6 +434,9 @@ const cvr=(b,g)=>cw(b,'',g);
 const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
 const CART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.6 1.6 0 0 0 1.6 1.3h8.3a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></svg>';
 const BOOK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>';
+// "Today's challenge" card at the top of a post, so readers see the actions straight away.
+const chal=p=>{const it=tryItems(p.body);if(!it.length)return'';const o=getProg(p.id),n=Math.min(o.done.length,it.length),all=n>=it.length;
+  return`<button type="button" class="chal" id="chalB"><span class="ci">✓</span><span class="ct"><small>Today's challenge</small><b>${all?'Done for today. New set tomorrow':`${it.length} small actions to try today`}</b><i><em style="width:${n/it.length*100}%"></em></i></span><span class="cgo">${n?`${n}/${it.length}`:'Start'} →</span></button>`};
 const buy=(b,label)=>`<a class="btn amzb" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${BOOK}<span>${label||'Get the full book'}</span><i>→</i></a>`;
 const bookBox=p=>'';
 const splitT=t=>{const m=String(t||'').match(/^(.+?):\s*((?:\d+|five|three|four|six|seven)\s+(?:key\s+)?lessons?\b.*)$/i);return m?[m[1],m[2]]:[t,'']};
@@ -628,7 +639,7 @@ async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
 function weekBand(){const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
-  return`<section class="wk" id="botw"><div class="in">${cw(b,'',g)}<div><span class="lbl">★ Book of the week · ${esc(wkRange(w.week))}</span><h2>${esc(w.headline||w.title)}</h2><p class="by">${esc(w.title)} — by ${esc(w.author)}</p><div class="pitch">${md(w.pitch||'')}</div><div class="row">${buy(b)}${post?`<a class="btn" href="/book/${esc(post.id)}">Read the summary</a>`:''}${st.weekly.length>1?'<a class="past" href="#weekly">Past picks →</a>':''}</div>${disc()}</div></div></section>`}
+  return`<section class="wk" id="botw"><div class="in">${cw(b,'',g)}<div><span class="lbl">★ Book of the week · ${esc(wkRange(w.week))}</span><h2>${esc(w.headline||w.title)}</h2><p class="by">${esc(w.title)} — by ${esc(w.author)}</p><div class="pitch">${md(w.pitch||'')}</div><div class="row">${buy(b)}${post?`<a class="btn" href="/book/${esc(post.id)}">Read the summary</a>`:''}${st.weekly.length>1?'<a class="past" href="#weekly">Past picks →</a>':''}</div></div></div></section>`}
 function weekly(){
   const items=st.weekly.map(w=>{const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
     return`<li class="paper">${cw(b,'',g)}<div><div class="wkd">Week of ${esc(wkRange(w.week))}</div><h3>${esc(w.headline||w.title)}</h3><p class="by" style="margin:0 0 8px;color:var(--soft)">${esc(w.title)} — by ${esc(w.author)}</p><div class="prose" style="font-size:16px">${md(w.pitch||'')}</div><div class="row" style="display:flex;gap:10px;flex-wrap:wrap">${buy(b)}${post?`<a class="btn" href="/book/${esc(post.id)}">Read the summary</a>`:''}</div></div></li>`}).join('');
@@ -660,14 +671,14 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div></div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">✓ Skip to Try this today ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
   $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
-  document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
+  document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
