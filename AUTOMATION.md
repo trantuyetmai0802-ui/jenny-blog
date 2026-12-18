@@ -68,6 +68,9 @@ so they understand why it matters and want to read the whole thing (the site sho
    ```
    `id` uses lowercase letters, digits and hyphens only, max 60 characters, and must be unique.
    Tags are 2–4 lowercase words; always include `books`.
+   Optional `"fame": <n>`: only for a world-famous bestseller, put it at the right place in the
+   home page's "most famous first" order (1 = most famous); shift the `fame` of the books after it by +1.
+   Leave it out for other books (they are listed after the ranked ones, newest first).
 7. Validate:
    ```
    python3 -c "import json;d=json.load(open('public/books/posts.json'));assert len({p['id'] for p in d})==len(d);bad=[p['id'] for p in d if len(p.get('tryMore',[]))!=2 or any(len(s)!=5 for s in p['tryMore']) or len(p['body'].split())<700];assert not bad,bad"

@@ -1,4 +1,4 @@
-import { seoTitle, visiblePosts, headTags, fill, html, esc, md, description, template, redirectToMain, siteUrl, SITE, HOME_DESC } from "../../lib/pages.js";
+import { byFame, seoTitle, visiblePosts, headTags, fill, html, esc, md, description, template, redirectToMain, siteUrl, SITE, HOME_DESC } from "../../lib/pages.js";
 
 export async function onRequestGet({ request: req, env, params }) {
   const go = redirectToMain(env, req);
@@ -29,7 +29,7 @@ export async function onRequestGet({ request: req, env, params }) {
     ...(b && b.cover ? { image: b.cover } : {}),
     ...(b ? { about: { "@type": "Book", name: b.title, author: { "@type": "Person", name: b.author }, ...(b.isbn13 || b.isbn10 ? { isbn: b.isbn13 || b.isbn10 } : {}) } } : {}),
   };
-  const rel = posts.filter((x) => x !== p && x.book && x.genre === p.genre).slice(0, 6);
+  const rel = posts.filter((x) => x !== p && x.book && x.genre === p.genre).sort(byFame).slice(0, 6);
   const related = rel.length
     ? `<h2>More book summaries like this</h2><ul>${rel.map((x) => `<li><a href="/book/${esc(x.id)}">${esc(seoTitle(x))}</a></li>`).join("")}</ul>`
     : "";

@@ -689,7 +689,7 @@ function home(){
   const hit=p=>!q||(p.title+' '+p.body+' '+(p.book?p.book.title+' '+p.book.author:'')).toLowerCase().includes(q);
   const strong=p=>q&&((p.book?p.book.title+' '+p.book.author:'')+' '+p.title).toLowerCase().includes(q)?0:1;
   const counts={};st.posts.filter(hit).forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
-  const list=st.posts.filter(p=>(!g||gOf(p)===g)&&hit(p)).map((p,i)=>[p,i]).sort((a,b)=>strong(a[0])-strong(b[0])||a[1]-b[1]).map(x=>x[0]);
+  const list=st.posts.filter(p=>(!g||gOf(p)===g)&&hit(p)).map((p,i)=>[p,i]).sort((a,b)=>strong(a[0])-strong(b[0])||(q?0:byFame(a[0],b[0]))||a[1]-b[1]).map(x=>x[0]);
   const top=st.posts.find(p=>!p.scheduled);
   const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
@@ -718,7 +718,7 @@ function post(id){
   const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">💬 Join the discussion</a></div></div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
-  const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
+  const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).sort(byFame).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
   $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);shareWire(p);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
@@ -911,6 +911,7 @@ addEventListener('hashchange',()=>{if(location.pathname!=='/'){location.href='/'
 const LK='blog-local-v1';
 let CLIENT=null,GCRED='';
 const local=()=>{try{return JSON.parse(localStorage.getItem(LK))||{posts:{},drafts:{},site:null}}catch(e){return{posts:{},drafts:{},site:null}}};
+const byFame=(a,b)=>(a.fame||1e4)-(b.fame||1e4)||(b.date||0)-(a.date||0);
 const sortP=a=>a.sort((x,y)=>(y.date||y.updated||0)-(x.date||x.updated||0));
 const saveL=L=>{try{localStorage.setItem(LK,JSON.stringify(L))}catch(e){}};
 async function api(path,opt={}){
