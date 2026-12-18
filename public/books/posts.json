@@ -301,7 +301,8 @@
     "**Let one rude comment go** without replying or replaying it.",
     "**Ask someone what they meant** by a message you found confusing."
    ]
-  ]
+  ],
+  "fame": 29
  },
  {
   "id": "book-20270106-drive",
@@ -339,7 +340,8 @@
     "**Remove one unnecessary rule** you've set for yourself or others.",
     "**Spend one hour on a project you chose purely out of curiosity.**"
    ]
-  ]
+  ],
+  "fame": 49
  },
  {
   "id": "book-20270105-high-output-management",
@@ -415,7 +417,8 @@
     "**Read about a discovery** that took many years and note how long it really took.",
     "**Ask \"what if the opposite were true?\"** about one assumption today."
    ]
-  ]
+  ],
+  "fame": 48
  },
  {
   "id": "book-20270103-the-gene",
@@ -567,7 +570,8 @@
     "**Write down one small contribution** you made to someone today.",
     "**Say no politely** to one request that doesn't fit your values."
    ]
-  ]
+  ],
+  "fame": 34
  },
  {
   "id": "book-20261230-total-money-makeover",
@@ -605,7 +609,8 @@
     "**Sell one item you no longer use** and put the money toward your current goal.",
     "**Celebrate a small money win** without spending money to do it."
    ]
-  ]
+  ],
+  "fame": 51
  },
  {
   "id": "book-20261229-blue-ocean-strategy",
@@ -643,7 +648,8 @@
     "**Find one feature people pay for but rarely use** in a product you know.",
     "**State clear expectations** for one task you are handing to someone else."
    ]
-  ]
+  ],
+  "fame": 57
  },
  {
   "id": "book-20261228-four-thousand-weeks",
@@ -795,7 +801,8 @@
     "**Ask someone for help** with something you'd normally struggle through alone.",
     "**Respond with empathy** when someone tells you about a struggle, instead of advice."
    ]
-  ]
+  ],
+  "fame": 40
  },
  {
   "id": "book-20261224-leonardo-da-vinci",
@@ -833,7 +840,8 @@
     "**Start an idea notebook** and add three entries before bedtime.",
     "**Pick one project worth polishing** and one to finish quickly, and say which is which."
    ]
-  ]
+  ],
+  "fame": 47
  },
  {
   "id": "book-20261223-your-money-or-your-life",
@@ -909,7 +917,8 @@
     "**Watch a short video** about Venus or Mars and note one surprising fact.",
     "**Make one small choice** today that protects the environment."
    ]
-  ]
+  ],
+  "fame": 42
  },
  {
   "id": "book-20261221-difficult-conversations",
@@ -1099,7 +1108,8 @@
     "**Name your \"bell\"**: the easy way out you are most tempted by.",
     "**Keep going ten minutes longer** on something you want to quit."
    ]
-  ]
+  ],
+  "fame": 46
  },
  {
   "id": "book-20261216-wright-brothers",
@@ -1175,7 +1185,8 @@
     "**Listen without interrupting** for a whole conversation.",
     "**Repair one small tension** with a kind message or apology."
    ]
-  ]
+  ],
+  "fame": 32
  },
  {
   "id": "book-20261214-millionaire-next-door",
@@ -1213,7 +1224,8 @@
     "**Notice one \"big hat\" urge** today, like wanting to impress, and skip it.",
     "**Teach a child or teen** one money lesson, such as comparing prices."
    ]
-  ]
+  ],
+  "fame": 45
  },
  {
   "id": "book-20261213-made-to-stick",
@@ -1289,7 +1301,8 @@
     "**Read a short article** about a recent discovery.",
     "**Say \"I don't know yet\"** once today instead of guessing."
    ]
-  ]
+  ],
+  "fame": 55
  },
  {
   "id": "book-20261211-spark",
@@ -1402,7 +1415,8 @@
     "**Set out tomorrow's tools** tonight, such as gym clothes or a notebook.",
     "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice."
    ]
-  ]
+  ],
+  "fame": 1
  },
  {
   "id": "book-20261209-7habits",
@@ -1438,7 +1452,8 @@
     "**Invite someone with a different view** to help solve a problem.",
     "**Spend 15 minutes reflecting** on your values today."
    ]
-  ]
+  ],
+  "fame": 4
  },
  {
   "id": "book-20261209-grit",
@@ -1474,7 +1489,8 @@
     "**Reframe one task** the way the third bricklayer would.",
     "**Encourage someone** to keep going on something difficult."
    ]
-  ]
+  ],
+  "fame": 31
  },
  {
   "id": "book-20261209-deep-work",
@@ -1510,7 +1526,8 @@
     "**Schedule your internet time** for the next three hours.",
     "**Label each task** on your list as deep or shallow."
    ]
-  ]
+  ],
+  "fame": 15
  },
  {
   "id": "book-20261209-zero-to-one",
@@ -1547,7 +1564,8 @@
     "**Talk to one potential customer** about what they need most.",
     "**Write down your team's shared mission** in one line."
    ]
-  ]
+  ],
+  "fame": 23
  },
  {
   "id": "book-20261209-rich-dad",
@@ -1584,7 +1602,8 @@
     "**Practice one sales skill**, like making a clear request.",
     "**Ask someone you trust** how they learned about money."
    ]
-  ]
+  ],
+  "fame": 3
  },
  {
   "id": "book-20261209-win-friends",
@@ -1621,7 +1640,8 @@
     "**Mention your own past mistake** before correcting someone.",
     "**Turn one order into a question**, like \"What do you think about…?\""
    ]
-  ]
+  ],
+  "fame": 2
  },
  {
   "id": "book-20261209-sapiens",
@@ -1658,7 +1678,8 @@
     "**Admit one thing you don't know** and look it up.",
     "**Ask \"what do I really want to want?\"** and write a short answer."
    ]
-  ]
+  ],
+  "fame": 5
  },
  {
   "id": "book-20261209-steve-jobs",
@@ -1695,7 +1716,8 @@
     "**Ask for honest feedback** on something you're proud of.",
     "**Write down one past setback** that later opened a new door."
    ]
-  ]
+  ],
+  "fame": 13
  },
  {
   "id": "book-20261209-why-we-sleep",
@@ -1732,7 +1754,8 @@
     "**Get up and read** if you can't sleep after 20 minutes.",
     "**Sleep on a problem** and note any new ideas in the morning."
    ]
-  ]
+  ],
+  "fame": 28
  },
  {
   "id": "book-20261209-mans-search",
@@ -1768,7 +1791,8 @@
     "**Replace \"I want to be happy\"** with one meaningful goal.",
     "**Help someone in a hard moment**, even with a small kindness."
    ]
-  ]
+  ],
+  "fame": 8
  },
  {
   "id": "book-20261209-mindset",
@@ -1804,7 +1828,8 @@
     "**Share a mistake** you learned from with a friend or colleague.",
     "**Celebrate one improvement**, however small, this week."
    ]
-  ]
+  ],
+  "fame": 14
  },
  {
   "id": "book-20261209-gtd",
@@ -1840,7 +1865,8 @@
     "**Set up one inbox** where everything gets captured.",
     "**Use your errands list** the next time you're out."
    ]
-  ]
+  ],
+  "fame": 36
  },
  {
   "id": "book-20261209-lean-startup",
@@ -1877,7 +1903,8 @@
     "**List three possible pivots** for your current project.",
     "**Write what you learned** from your last experiment in three bullets."
    ]
-  ]
+  ],
+  "fame": 24
  },
  {
   "id": "book-20261209-psychology-of-money",
@@ -1914,7 +1941,8 @@
     "**Skip one visible purchase** and save the difference.",
     "**List what you'd do** with one extra free day a week."
    ]
-  ]
+  ],
+  "fame": 7
  },
  {
   "id": "book-20261209-never-split",
@@ -1951,7 +1979,8 @@
     "**Write down the other side's likely fears** before a meeting.",
     "**Avoid \"why\" questions** for one day and use \"what\" instead."
    ]
-  ]
+  ],
+  "fame": 18
  },
  {
   "id": "book-20261209-brief-history-time",
@@ -1988,7 +2017,8 @@
     "**Notice one thing you can't predict exactly** and think about probability.",
     "**Write down one big question** about the universe that fascinates you."
    ]
-  ]
+  ],
+  "fame": 12
  },
  {
   "id": "book-20261209-shoe-dog",
@@ -2025,7 +2055,8 @@
     "**Write down one reason to keep going** on a project you want to quit.",
     "**Spend an hour** on an activity that makes you lose track of time."
    ]
-  ]
+  ],
+  "fame": 19
  },
  {
   "id": "book-20261209-outlive",
@@ -2062,7 +2093,8 @@
     "**Carry your groceries** the long way and notice how it feels.",
     "**Write one sentence** about why you want a healthy later life."
    ]
-  ]
+  ],
+  "fame": 38
  },
  {
   "id": "book-20261209-obstacle",
@@ -2098,7 +2130,8 @@
     "**Accept one thing you can't change** and let it go today.",
     "**Write \"this is my material\"** about a recent setback and what you'll make of it."
    ]
-  ]
+  ],
+  "fame": 56
  },
  {
   "id": "book-20261209-thinking-fast-slow",
@@ -2134,7 +2167,8 @@
     "**End a meeting or day on a high note** to improve the memory of it.",
     "**Ask a friend to challenge** one of your confident beliefs."
    ]
-  ]
+  ],
+  "fame": 6
  },
  {
   "id": "book-20261209-essentialism",
@@ -2170,7 +2204,8 @@
     "**Create one routine** that makes an essential task automatic.",
     "**Celebrate one small win** on your most important project."
    ]
-  ]
+  ],
+  "fame": 35
  },
  {
   "id": "book-20261209-good-to-great",
@@ -2207,7 +2242,8 @@
     "**Write one realistic hope** that holds both the facts and your faith.",
     "**Notice one fad** you're tempted to chase and decide to stay focused."
    ]
-  ]
+  ],
+  "fame": 22
  },
  {
   "id": "book-20261209-intelligent-investor",
@@ -2244,7 +2280,8 @@
     "**Ignore market news** for one full day.",
     "**Notice one emotional money urge** this week and wait before acting."
    ]
-  ]
+  ],
+  "fame": 11
  },
  {
   "id": "book-20261209-crucial-conversations",
@@ -2281,7 +2318,8 @@
     "**Apologize sincerely** for one thing you got wrong.",
     "**Agree how a decision will be made** before discussing it."
    ]
-  ]
+  ],
+  "fame": 53
  },
  {
   "id": "book-20261209-selfish-gene",
@@ -2318,7 +2356,8 @@
     "**Explain \"survival machine\"** in your own words.",
     "**Do one generous act** that has no benefit to you."
    ]
-  ]
+  ],
+  "fame": 41
  },
  {
   "id": "book-20261209-educated",
@@ -2355,7 +2394,8 @@
     "**Set one small, kind boundary** you've been putting off.",
     "**Describe who you are becoming** in three sentences."
    ]
-  ]
+  ],
+  "fame": 21
  },
  {
   "id": "book-20261209-breath",
@@ -2428,7 +2468,8 @@
     "**Take a two-minute mental retreat** with your eyes closed.",
     "**Let go of one grudge** that won't matter in a year."
    ]
-  ]
+  ],
+  "fame": 10
  },
  {
   "id": "book-20261209-influence",
@@ -2464,7 +2505,8 @@
     "**Ask whether you like the person** more than the offer.",
     "**Name the principle** being used in one ad you see today."
    ]
-  ]
+  ],
+  "fame": 27
  },
  {
   "id": "book-20261209-4hww",
@@ -2500,7 +2542,8 @@
     "**Turn one meeting** into a short email or call with an agenda.",
     "**Write down what a mini-retirement** would look like for you."
    ]
-  ]
+  ],
+  "fame": 20
  },
  {
   "id": "book-20261209-start-with-why",
@@ -2537,7 +2580,8 @@
     "**Rewrite one message** to start with your belief.",
     "**Notice one decision** that drifted from your purpose and correct it."
    ]
-  ]
+  ],
+  "fame": 16
  },
  {
   "id": "book-20261209-richest-man-babylon",
@@ -2574,7 +2618,8 @@
     "**Make a small plan** to pay down one debt faster.",
     "**Learn one new skill** related to your work this week."
    ]
-  ]
+  ],
+  "fame": 17
  },
  {
   "id": "book-20261209-nvc",
@@ -2648,7 +2693,8 @@
     "**Think of one invention** that spread quickly and why.",
     "**Write one question** about history the book made you curious about."
    ]
-  ]
+  ],
+  "fame": 30
  },
  {
   "id": "book-20261209-long-walk",
@@ -2685,7 +2731,8 @@
     "**Replace one urge for revenge** with a step toward repair.",
     "**Let someone else lead** on a small task this week."
    ]
-  ]
+  ],
+  "fame": 37
  },
  {
   "id": "book-20261209-ikigai",
@@ -2722,7 +2769,8 @@
     "**Remove one distraction** while you work on something you enjoy.",
     "**Write one sentence** about what makes you want to get up in the morning."
    ]
-  ]
+  ],
+  "fame": 25
  },
  {
   "id": "book-20261209-power-of-habit",
@@ -2758,7 +2806,8 @@
     "**Write down why you believe** you can change.",
     "**Eat dinner with family or friends** at least once this week."
    ]
-  ]
+  ],
+  "fame": 9
  },
  {
   "id": "book-20261209-predictably-irrational",
@@ -2794,7 +2843,8 @@
     "**Set up an automatic transfer** to save without relying on willpower.",
     "**Split a big task** into evenly spaced deadlines this week."
    ]
-  ]
+  ],
+  "fame": 50
  },
  {
   "id": "book-20261209-one-thing",
@@ -2830,7 +2880,8 @@
     "**Work backward** from a someday goal to today's action.",
     "**Schedule rest** as carefully as you schedule work."
    ]
-  ]
+  ],
+  "fame": 39
  },
  {
   "id": "book-20261209-innovators-dilemma",
@@ -2867,7 +2918,8 @@
     "**Look for customers** who can't afford or use current solutions.",
     "**Set a learning goal**, not a revenue goal, for a new project."
    ]
-  ]
+  ],
+  "fame": 60
  },
  {
   "id": "book-20261209-iwttybr",
@@ -2904,7 +2956,8 @@
     "**Stop feeling guilty** about one small treat you truly enjoy.",
     "**Look up the fees** on any investment fund you own."
    ]
-  ]
+  ],
+  "fame": 52
  },
  {
   "id": "book-20261209-love-languages",
@@ -2941,7 +2994,8 @@
     "**Do one chore** someone dislikes, without being asked.",
     "**Give a warm hug** or hold hands when it's welcome."
    ]
-  ]
+  ],
+  "fame": 26
  },
  {
   "id": "book-20261209-factfulness",
@@ -2978,7 +3032,8 @@
     "**Replace one villain explanation** with a look at the system behind it.",
     "**Share one piece of good news** about the world with a friend."
    ]
-  ]
+  ],
+  "fame": 43
  },
  {
   "id": "book-20261209-flow",
@@ -3014,7 +3069,8 @@
     "**Choose an active hobby** over passive entertainment this evening.",
     "**Try to improve the quality** of one everyday task, like cooking."
    ]
-  ]
+  ],
+  "fame": 58
  },
  {
   "id": "book-20261209-range",
@@ -3050,7 +3106,8 @@
     "**Try a different approach** to a problem you've been stuck on.",
     "**Ask yourself what you've learned** about your interests in the last year."
    ]
-  ]
+  ],
+  "fame": 54
  },
  {
   "id": "book-20261209-rework",
@@ -3087,7 +3144,8 @@
     "**Leave work on time** for a week and see what changes.",
     "**Own one mistake publicly** with a sincere apology."
    ]
-  ]
+  ],
+  "fame": 59
  },
  {
   "id": "book-20261209-little-book-investing",
@@ -3160,7 +3218,8 @@
     "**Listen more than you speak** in your next team discussion.",
     "**Stretch for one thing you care about**, like speaking up, then rest."
    ]
-  ]
+  ],
+  "fame": 33
  },
  {
   "id": "book-20261209-eat-that-frog",
@@ -3196,6 +3255,7 @@
     "**Delete one E task** from your list entirely.",
     "**Close all other tabs** while you work on your frog."
    ]
-  ]
+  ],
+  "fame": 44
  }
 ]

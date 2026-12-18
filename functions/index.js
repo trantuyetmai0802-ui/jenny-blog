@@ -1,4 +1,4 @@
-import { visiblePosts, headTags, fill, html, esc, template, redirectToMain, siteUrl, SITE, HOME_TITLE, HOME_DESC } from "../lib/pages.js";
+import { byFame, visiblePosts, headTags, fill, html, esc, template, redirectToMain, siteUrl, SITE, HOME_TITLE, HOME_DESC } from "../lib/pages.js";
 
 export async function onRequestGet({ request: req, env }) {
   const go = redirectToMain(env, req);
@@ -7,6 +7,7 @@ export async function onRequestGet({ request: req, env }) {
   const [posts, tpl] = await Promise.all([visiblePosts(env, req), template(env, req)]);
   const list = posts
     .filter((p) => p.book)
+    .sort(byFame)
     .slice(0, 60)
     .map((p) => `<li><a href="/book/${esc(p.id)}">${esc(p.title)}</a> — ${esc(p.book.title)} by ${esc(p.book.author)}</li>`)
     .join("");
