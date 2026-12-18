@@ -571,17 +571,24 @@ function progStats(){const all=st.user?st.prog:localProg();let actions=0,started
   for(const[id,o0]of Object.entries(all)){const o=getProg(id);const n=(o.past|0)+o.done.length;if(!n)continue;const p=st.posts.find(x=>x.id===id);
     actions+=n;started++;if(o.past>0||o.at)finished++;if(p)shelves.add(gOf(p));if(p)books.push([p,o])}
   return{actions,started,finished,shelves:shelves.size,books}}
-function tryBox(sec,p){
+const setCache={};
+async function setItems(p,r,R){if(r<R.length)return R[r];const k=p.id+'/'+r;if(setCache[k])return setCache[k];
+  try{const x=await api('tryset/'+encodeURIComponent(p.id)+'/'+r);if(x&&Array.isArray(x.items)&&x.items.length)return setCache[k]=x.items}catch(e){}
+  return null}
+async function tryBox(sec,p){
   const R=rounds(p);let o=getProg(p.id);
-  if(R.length>1&&o.at&&o.at<today()&&o.done.length>=(R[o.r%R.length]||[]).length){o={r:(o.r+1)%R.length,done:[],at:'',past:o.past+(R[o.r%R.length]||[]).length};setProg(p.id,o)}
-  const r=o.r%R.length,items=R[r]||[];
   const ul=sec.querySelector('ul');if(!ul)return;
-  if(r>0)ul.innerHTML=items.map(t=>'<li>'+inline(esc(t))+'</li>').join('');
-  const h2=sec.querySelector('h2');if(h2&&R.length>1)h2.insertAdjacentHTML('beforeend',` <small class="rnd">Set ${r+1} of ${R.length}</small>`);
+  // All ticked on an earlier day: move on to the next set (sets past the post's own come from the server).
+  if(o.at&&o.at<today()){o={r:o.r+1,done:[],at:'',past:o.past+o.done.length};setProg(p.id,o)}
+  let items=await setItems(p,o.r,R),shown=o.r;
+  if(!items){shown=o.r%R.length;items=R[shown]}
+  if(!sec.isConnected)return;
+  if(o.r>0)ul.innerHTML=items.map(t=>'<li>'+inline(esc(t))+'</li>').join('');
+  const h2=sec.querySelector('h2');if(h2&&o.r>0)h2.insertAdjacentHTML('beforeend',` <small class="rnd">Set ${o.r+1}</small>`);
   const foot=document.createElement('div');foot.className='tfoot';sec.appendChild(foot);
   const draw=()=>{const all=o.done.length>=items.length&&items.length;
-    if(st.user){const ps=progStats();foot.innerHTML=(all?`<span>🏅 <b>All done!</b> ${R.length>1?'A fresh set of actions for this book arrives tomorrow.':'You finished every action for this book.'}</span>`:`<span>✓ Saved to your account · ${ps.actions} action${ps.actions===1?'':'s'} across ${ps.started} book${ps.started===1?'':'s'}</span>`)+'<a href="#me">My progress →</a>'}
-    else foot.innerHTML=(all?`<span>🏅 <b>All done!</b> ${R.length>1?'Come back tomorrow for a fresh set. ':''}Sign in so your badges are saved.</span>`:'<span>🔒 <b>Save your progress.</b> Sign in to keep every action you tick and collect reading badges.</span>')+(st.api?'<button class="btn" type="button">Sign in with Google</button>':'');
+    if(st.user){const ps=progStats();foot.innerHTML=(all?`<span>🏅 <b>All done!</b> A fresh set of actions for this book arrives tomorrow.</span>`:`<span>✓ Saved to your account · ${ps.actions} action${ps.actions===1?'':'s'} across ${ps.started} book${ps.started===1?'':'s'}</span>`)+'<a href="#me">My progress →</a>'}
+    else foot.innerHTML=(all?`<span>🏅 <b>All done!</b> Come back tomorrow for a fresh set. Sign in so your badges are saved.</span>`:'<span>🔒 <b>Save your progress.</b> Sign in to keep every action you tick and collect reading badges.</span>')+(st.api?'<button class="btn" type="button">Sign in with Google</button>':'');
     foot.querySelector('button')?.addEventListener('click',()=>signIn())};
   sec.querySelectorAll('li').forEach((li,k)=>{li.innerHTML='<span>'+li.innerHTML+'</span>';li.setAttribute('role','checkbox');li.tabIndex=0;const set=v=>{li.classList.toggle('done',v);li.setAttribute('aria-checked',v)};set(o.done.includes(k));
     const tg=()=>{const v=!li.classList.contains('done');set(v);o.done=v?[...new Set([...o.done,k])]:o.done.filter(x=>x!==k);o.at=o.done.length>=items.length?today():'';setProg(p.id,o);draw();track.click(v?'try-tick':'try-untick')};
@@ -722,8 +729,8 @@ const BADGES=[['🥇','First step','Tick your first action',s=>s.actions>=1],['�
 function me(){
   if(!st.user){$('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">My progress</h1><div class="dc paper"><p>Sign in to save the actions you tick and collect reading badges.</p><button class="btn pri" id="mi">Sign in with Google</button></div></div>`;mountCanvas();$('#mi')?.addEventListener('click',()=>signIn());return}
   const s=progStats(),got=BADGES.filter(b=>b[3](s)).length;
-  const books=s.books.sort((a,b)=>(b[1].past+b[1].done.length)-(a[1].past+a[1].done.length)).map(([p,o])=>{const R=rounds(p),n=(R[o.r%R.length]||[]).length||1;
-    return`<a class="mb" href="/book/${esc(p.id)}">${cw(p.book,'',gOf(p))}<div><b>${esc(p.book?p.book.title:p.title)}</b><small>${R.length>1?`Set ${o.r%R.length+1} of ${R.length} · `:''}${o.past+o.done.length} action${o.past+o.done.length===1?'':'s'} done</small><i><u style="width:${Math.min(100,o.done.length/n*100)}%"></u></i></div><span>${o.done.length}/${n}</span></a>`}).join('');
+  const books=s.books.sort((a,b)=>(b[1].past+b[1].done.length)-(a[1].past+a[1].done.length)).map(([p,o])=>{const R=rounds(p),n=o.r<R.length?(R[o.r]||[]).length||5:5;
+    return`<a class="mb" href="/book/${esc(p.id)}">${cw(p.book,'',gOf(p))}<div><b>${esc(p.book?p.book.title:p.title)}</b><small>Set ${o.r+1} · ${o.past+o.done.length} action${o.past+o.done.length===1?'':'s'} done in total${o.at?' · fresh set tomorrow':''}</small><i><u style="width:${Math.min(100,o.done.length/n*100)}%"></u></i></div><span>${Math.min(o.done.length,n)}/${n}</span></a>`}).join('');
   $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">My progress</h1><p class="who2">${esc(st.user.name||'')} · ${esc(st.user.email)} · <a href="#" id="so">Sign out</a></p>
   <div class="tiles">${[[s.actions,'actions completed'],[s.started,'books started'],[s.finished,'books finished'],[got+'/'+BADGES.length,'badges']].map(([v,l])=>`<div class="tile paper"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
   <div class="dc paper"><h2>Badges</h2><div class="bdg">${BADGES.map(b=>`<div class="${b[3](s)?'on':''}"><b>${b[3](s)?b[0]:'🔒'} ${esc(b[1])}</b><small>${esc(b[2])}</small></div>`).join('')}</div></div>

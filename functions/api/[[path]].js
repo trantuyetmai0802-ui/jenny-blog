@@ -2,6 +2,7 @@
 // Public: read posts, site settings, reviews; post a review; page analytics beacons.
 // Readers (any Google account): sign in, save "Try this today" progress.
 // Admin (email listed in ADMIN_EMAIL): write/edit posts, drafts, settings, delete reviews, see the dashboard.
+import { writeTrySet } from "../../lib/tryai.js";
 import {
   json, configured, db, kvGet, kvSet, verifyGoogle, newSession, clearCookie, currentUser, endSession,
   sha256, clean, allPosts, admins, WELCOME,
@@ -20,13 +21,17 @@ function cleanProgress(o) {
   o = o && typeof o === "object" ? o : {};
   const done = [...new Set((Array.isArray(o.done) ? o.done : []).map(Number).filter((n) => Number.isInteger(n) && n >= 0 && n < 20))].slice(0, 20);
   return {
-    r: Number.isInteger(o.r) && o.r >= 0 && o.r < 20 ? o.r : 0,
+    r: Number.isInteger(o.r) && o.r >= 0 && o.r < 1000 ? o.r : 0,
     done,
     at: /^\d{4}-\d{2}-\d{2}$/.test(o.at || "") ? o.at : "",
     past: Number.isInteger(o.past) && o.past >= 0 && o.past < 10000 ? o.past : 0,
   };
 }
 const score = (p) => p.past + p.done.length;
+const rounds0 = (body) => {
+  const m = String(body || "").match(/(?:^|\n)## Try this today[^\n]*\n([\s\S]*?)(?=\n## |(?![\s\S]))/);
+  return m ? m[1].split("\n").filter((l) => /^[-*]\s/.test(l)).map((l) => l.slice(2)) : [];
+};
 
 async function progressOf(env, email) {
   const { results } = await (await db(env)).prepare("SELECT post, items FROM progress WHERE email = ?").bind(email).all();
@@ -107,6 +112,34 @@ export async function onRequest({ request: req, env, params }) {
       const p = cleanProgress(await req.json().catch(() => ({})));
       await saveProgress(env, user.email, id, p);
       return json(p);
+    }
+
+    /* ---------- extra "Try this today" sets ---------- */
+    // Set n of a post: 0 = the list in the post, 1..k = the post's tryMore, after that = sets written by Claude.
+    if (res === "tryset" && id && sub && m === "GET") {
+      const n = Number(sub);
+      if (!POST_ID.test(id) || !Number.isInteger(n) || n < 1) return json({ error: "bad request" }, 400);
+      const p = (await allPosts(env, req, { admin: !!user?.admin })).find((x) => x.id === id);
+      if (!p) return json({ error: "not found" }, 404);
+      const fixed = Array.isArray(p.tryMore) ? p.tryMore.length : 0;
+      if (n <= fixed) return json({ n, items: p.tryMore[n - 1] });
+      const d = await db(env);
+      const have = await d.prepare("SELECT items FROM trysets WHERE post = ? AND n = ?").bind(id, n).first();
+      if (have) return json({ n, items: JSON.parse(have.items) });
+      // Writing a new set costs a little money, so only signed-in readers can trigger it,
+      // only for the next set in line, and at most 3 times per reader per day.
+      if (!env.ANTHROPIC_API_KEY || !user || n > fixed + 200) return json({ error: "none" }, 404);
+      const last = await d.prepare("SELECT COALESCE(MAX(n), 0) AS m FROM trysets WHERE post = ?").bind(id).first();
+      if (n !== Math.max(last.m, fixed) + 1) return json({ error: "none" }, 404);
+      const mine = await d.prepare("SELECT COUNT(*) AS c FROM trysets WHERE by = ? AND made > ?").bind(user.email, Date.now() - DAY_MS).first();
+      if (mine.c >= 3) return json({ error: "none" }, 404);
+      const { results } = await d.prepare("SELECT items FROM trysets WHERE post = ? ORDER BY n").bind(id).all();
+      const earlier = [rounds0(p.body), ...(p.tryMore || []), ...results.map((r) => JSON.parse(r.items))].flat();
+      const items = await writeTrySet(env, p, earlier).catch(() => null);
+      if (!items) return json({ error: "none" }, 404);
+      await d.prepare("INSERT OR IGNORE INTO trysets (post, n, items, made, by) VALUES (?, ?, ?, ?, ?)").bind(id, n, JSON.stringify(items), Date.now(), user.email).run();
+      const saved = await d.prepare("SELECT items FROM trysets WHERE post = ? AND n = ?").bind(id, n).first();
+      return json({ n, items: JSON.parse(saved.items) });
     }
 
     /* ---------- analytics beacons ---------- */
