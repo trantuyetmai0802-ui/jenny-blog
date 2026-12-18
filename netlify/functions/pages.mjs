@@ -4,8 +4,8 @@
 // Also serves /sitemap.xml and /robots.txt.
 // Optional env var GOOGLE_SITE_VERIFICATION adds the Search Console verification tag.
 
-const SITE = "5lessonbybook";
-const HOME_TITLE = "5lessonbybook — The 5 key lessons from the world's best books";
+const SITE = "5 Book Lessons";
+const HOME_TITLE = "5 Book Lessons — One book a day, five lessons that stick";
 const HOME_DESC =
   "Short, practical summaries of the best non-fiction books: the key lessons, who should read it and what to try today. A new book every day.";
 
