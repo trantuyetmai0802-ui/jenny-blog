@@ -959,6 +959,8 @@ function showInst(){
   b.querySelector('.btn').addEventListener('click',installApp);
   b.querySelector('.ix').addEventListener('click',()=>{try{localStorage.setItem(IK,Date.now()+7*864e5)}catch(e){}hideInst()})}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;setTimeout(showInst,8000)});
+// Installed app left in the background: reload when it comes back after an hour, so readers see new posts.
+let hiddenAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hiddenAt=Date.now();else if(hiddenAt&&isApp()&&Date.now()-hiddenAt>36e5&&navigator.onLine)location.reload()});
 addEventListener('appinstalled',()=>{deferredInstall=null;hideInst()});
 if(isIOS()&&!isApp())setTimeout(showInst,8000);
 document.addEventListener('click',e=>{if(e.target.closest('#instB')){e.preventDefault();isApp()?null:installApp()}});
