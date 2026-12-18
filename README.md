@@ -97,7 +97,7 @@ Không có khoá này thì mỗi bài vẫn có 3 bộ viết sẵn (1 trong bà
 
 ## Bước 10 — Đưa lên chính thức
 Khi bản xem trước đã ổn, gộp nhánh `cloudflare` vào `main`, rồi trong **Settings → Branch control** đặt lại
-**Production branch** là `main` (trong lúc thử nghiệm, Production branch đang tạm là `cloudflare`). Cloudflare tự deploy trang chính thức.
+**Production branch** là `main` (đã đặt lại `main` ngày 18/12/2026). Cloudflare tự deploy trang chính thức.
 Từ đó mỗi lần tác vụ hằng tháng đẩy bài lên `main`, trang tự cập nhật (gói miễn phí cho 500 lần build/tháng).
 Sau khi trang mới chạy tốt, có thể tắt trang Netlify cũ.
 
