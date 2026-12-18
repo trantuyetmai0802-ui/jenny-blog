@@ -214,7 +214,7 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .lcard h2 .n{flex:none;width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;font:800 22px "Be Vietnam Pro",sans-serif;color:#f6efdc;background:var(--lc,#3d5a95);box-shadow:2px 3px 0 rgba(26,36,64,.25)}
 .prose .lcard{padding:24px 26px 14px;background:rgba(255,255,255,.55)}
 .prose .lcard::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:5px;border-radius:0 4px 4px 0;background:var(--lc,#3d5a95)}
-.prose .lcard blockquote{margin:6px 0 16px;padding:14px 18px 14px 18px;border:0;border-radius:10px;background:color-mix(in srgb,var(--lc,#3d5a95) 13%,#fff8e8);color:color-mix(in srgb,var(--lc,#3d5a95) 80%,#1c2240);font:700 19px/1.45 "Be Vietnam Pro",sans-serif}
+.prose .lcard blockquote{margin:6px 0 16px;padding:14px 18px 14px 18px;border:0;border-radius:10px;background:color-mix(in srgb,var(--lc,#3d5a95) 12%,#ffffff);color:color-mix(in srgb,var(--lc,#3d5a95) 80%,#1c2240);font:700 19px/1.45 "Be Vietnam Pro",sans-serif}
 .prose .lcard blockquote::before{content:"Key idea";display:block;margin-bottom:4px;font:800 11px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
 .prose .lcard blockquote p{margin:0;font:inherit}
 .prose p{text-align:justify;hyphens:auto}.prose blockquote p,.prose .onecard p,.prose li{text-align:left;hyphens:manual}
@@ -556,6 +556,15 @@ function post(id){
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
   reviews(p);scrollTo(0,0);onScroll();
 }
+// A lesson written as one long paragraph is laid out as: key idea (first sentence), short paragraphs, takeaway (last sentence).
+function shapeLesson(sec){
+  const ps=[...sec.children].filter(x=>x.tagName==='P');
+  if(ps.length!==1||sec.querySelector('blockquote,ul,ol'))return;
+  const s=ps[0].innerHTML.split(/(?<=[.!?][”"’)]?)\s+(?=[A-Z“"‘(])/).filter(Boolean);
+  if(s.length<4)return;
+  const key=s.shift(),last=s.pop(),half=Math.ceil(s.length/2),parts=s.length>3?[s.slice(0,half),s.slice(half)]:[s];
+  ps[0].outerHTML=`<blockquote><p>${key}</p></blockquote>`+parts.map(x=>`<p>${x.join(' ')}</p>`).join('')+`<ul class="ltake"><li><strong>Takeaway:</strong> ${last}</li></ul>`;
+}
 function enhance(p){
   const pr=$('#prose');if(!pr)return;const cols=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'];
   [...pr.querySelectorAll('h2')].forEach(h=>{
@@ -564,6 +573,7 @@ function enhance(p){
     if(!cls)return;const sec=document.createElement('section');sec.className=cls;sec.dataset.sec=m?'l'+m[1]:{onecard:'one'}[cls]||cls;
     if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
     h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
+    if(m)shapeLesson(sec);
     if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
     if(cls==='try')tryBox(sec,p);
   });
