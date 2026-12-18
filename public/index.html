@@ -323,6 +323,13 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .chal .cgo{flex:none;font:800 14px "Be Vietnam Pro",sans-serif;color:#efc55a;white-space:nowrap}
 @media (max-width:600px){.bh .chal{grid-column:1/-1;margin-top:16px}.bh .row{margin-top:12px!important}}
 /* round 4 */
+/* round 5 */
+.glance .gtry{background:none!important;padding:0!important;margin-top:14px!important;border-radius:0!important;color:#5b7458!important;font:700 14.5px "Be Vietnam Pro",sans-serif!important;border-bottom:1.5px solid currentColor!important}
+.bh .gpill{font-weight:500!important;font-size:10.5px!important;letter-spacing:.16em!important;opacity:.8}
+.bh h1 .tb1{font-weight:900;letter-spacing:-.01em}
+.bh h1{font-size:clamp(30px,4vw,46px)!important}
+@media (max-width:600px){.bh h1{font-size:28px!important;line-height:1.12!important}.bh .by{font-size:15px!important}}
+
 .bh h1{font-size:clamp(28px,3.6vw,42px);line-height:1.12}
 .nav{align-items:center;align-content:flex-start}.nav .btn{white-space:nowrap;flex:none}
 .bh .by{color:#1c2240!important}
@@ -436,7 +443,7 @@ const CART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10
 const BOOK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>';
 // "Today's challenge" card at the top of a post, so readers see the actions straight away.
 const chal=p=>{const it=tryItems(p.body);if(!it.length)return'';const o=getProg(p.id),n=Math.min(o.done.length,it.length),all=n>=it.length;
-  return`<button type="button" class="chal" id="chalB"><span class="ci">✓</span><span class="ct"><small>Today's challenge</small><b>${all?'Done for today. New set tomorrow':`${it.length} small actions to try today`}</b><i><em style="width:${n/it.length*100}%"></em></i></span><span class="cgo">${n?`${n}/${it.length}`:'Start'} →</span></button>`};
+  return`<button type="button" class="chal" id="chalB"><span class="ci">✓</span><span class="ct"><small>Today's challenge</small><b>${all?'Done for today. New set tomorrow':`${it.length} small actions to practice`}</b><i><em style="width:${n/it.length*100}%"></em></i></span><span class="cgo">${n?`${n}/${it.length}`:'Start'} →</span></button>`};
 const buy=(b,label)=>`<a class="btn amzb" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${BOOK}<span>${label||'Get the full book'}</span><i>→</i></a>`;
 const bookBox=p=>'';
 const splitT=t=>{const m=String(t||'').match(/^(.+?):\s*((?:\d+|five|three|four|six|seven)\s+(?:key\s+)?lessons?\b.*)$/i);return m?[m[1],m[2]]:[t,'']};
@@ -673,7 +680,7 @@ function post(id){
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
   const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div></div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
-  const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">✓ Skip to Try this today ↓</button>':''}</div>`:'';
+  const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
   $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>Reader reviews</h3><div id="rvl"><p class="dt">Loading reviews…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
