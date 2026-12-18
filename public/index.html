@@ -662,7 +662,7 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ <span class="nwl">Book of the week</span><span class="nws">Weekly</span></a>':'');
+  let h='<a class="btn" href="#home">Home</a>';
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
   if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
@@ -675,7 +675,7 @@ st.weekly=[];
 async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:'no-cache'});if(r.ok){const w=await r.json();const t=new Date(),today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');st.weekly=(Array.isArray(w)?w:[]).filter(x=>x&&x.week&&x.week<=today).sort((a,b)=>a.week<b.week?1:-1);lastView='';refresh()}}catch(e){}}
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
-function weekBand(){const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
+function weekBand(){return'';const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
   return`<section class="wk" id="botw"><div class="in">${cw(b,'',g)}<div><span class="lbl">★ Book of the week · ${esc(wkRange(w.week))}</span><h2>${esc(w.headline||w.title)}</h2><p class="by">${esc(w.title)} — by ${esc(w.author)}</p><div class="pitch">${md(w.pitch||'')}</div><div class="row">${buy(b)}${post?`<a class="btn" href="/book/${esc(post.id)}">Read the summary</a>`:''}${st.weekly.length>1?'<a class="past" href="#weekly">Past picks →</a>':''}</div></div></div></section>`}
 function weekly(){
   const items=st.weekly.map(w=>{const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
