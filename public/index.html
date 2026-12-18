@@ -82,6 +82,11 @@ a{color:inherit}
 .trow{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:12px;padding:12px 16px;border-radius:10px;background:rgba(246,239,220,.12);font-size:14.5px;line-height:1.5}
 .prose .try li span{transition:opacity .2s}.prose .try li.done::before{animation:tick .3s}
 @keyframes tick{50%{transform:scale(1.25)}}@keyframes pop{from{transform:scale(.9);opacity:0}}
+.nav .getapp{display:inline-flex;align-items:center;gap:7px;background:#f6efdc;border-color:#f6efdc;color:#1c2240;font-weight:800;animation:glow 2.4s ease-in-out infinite}
+.nav .getapp svg{width:18px;height:18px;flex:none}.nav .ws{display:none}
+@media (max-width:520px){.nav{gap:6px!important;flex-wrap:nowrap}.nav .btn,.nav .avb{min-height:36px;padding:0 11px;font-size:13.5px;white-space:nowrap}.nav .getapp{gap:5px}.nav .getapp svg{width:15px;height:15px}.nav .wl{display:none}.nav .ws{display:inline!important}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(239,197,90,.0)}50%{box-shadow:0 0 0 6px rgba(239,197,90,.45)}}
+@media (prefers-reduced-motion:reduce){.nav .getapp{animation:none}}
 .inst{position:fixed;left:12px;right:12px;bottom:12px;z-index:150;max-width:520px;margin:0 auto;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;background:#1c2240;color:#f6efdc;box-shadow:0 12px 34px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,1.2,.4,1)}
 .inst.on{transform:none}.inst img{width:46px;height:46px;border-radius:11px;flex:none}.inst div{flex:1;min-width:0;font-size:14px;line-height:1.4}.inst b{display:block;font-size:15.5px}
 .inst .btn{min-height:40px;background:#efc55a;border-color:#efc55a;color:#1c2240;font-weight:800;white-space:nowrap}.inst .ix{all:unset;cursor:pointer;padding:4px 6px;font-size:20px;opacity:.7}
@@ -532,10 +537,11 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ Book of the week</a>':'');
+  let h='<a class="btn" href="#home">Home</a>'+(st.weekly.length?'<a class="btn" href="#weekly">★ <span class="wl">Book of the week</span><span class="ws">Weekly</span></a>':'');
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
-  $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);$('#signB')?.addEventListener('click',()=>signIn());
+  if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
+  $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);$('#signB')?.addEventListener('click',()=>signIn());$('#appB')?.addEventListener('click',()=>installApp());
   $('#host').textContent=location.host||'5 Book Lessons';
   $('#count').textContent=st.posts.length+(st.posts.length===1?' post':' posts');{const dc=$('#disc'),hb=st.posts.some(p=>p.book);dc.hidden=!hb;dc.textContent='Book summaries are written with the help of AI and simplify the original ideas — read the full book for the complete picture.'}const ab=$('#authB');if(ab){ab.textContent=st.user?'Sign out':'Sign in';ab.hidden=!st.api}
 }
