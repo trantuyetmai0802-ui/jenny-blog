@@ -173,7 +173,7 @@ export async function onRequest({ request: req, env, params }) {
       if (!POST_ID.test(id)) return json({ error: "bad id" }, 400);
       const d = await db(env);
       if (m === "GET" && !sub) {
-        const { results } = await d.prepare("SELECT id, name, text, rating, date, parent, COALESCE(likes, 0) AS likes FROM comments WHERE post = ? ORDER BY date DESC LIMIT 500").bind(id).all();
+        const { results } = await d.prepare("SELECT id, name, text, rating, date, parent, COALESCE(likes, 0) AS likes, pic FROM comments WHERE post = ? ORDER BY date DESC LIMIT 500").bind(id).all();
         return json(results);
       }
       // a like on one comment: /api/comments/<post>/<comment>  (one per visitor per comment, kept by the browser)
@@ -186,7 +186,9 @@ export async function onRequest({ request: req, env, params }) {
       if (m === "POST" && !sub) {
         const b = await req.json().catch(() => ({}));
         if (b.website) return json({ ok: true }); // honeypot: quietly ignore bots
-        const name = String(b.name || "").trim().slice(0, 40);
+        // signed-in readers post under their Google name and photo
+        const name = String((user && (user.name || user.email.split("@")[0])) || b.name || "").trim().slice(0, 40);
+        const pic = user && /^https:\/\//.test(user.picture) ? user.picture.slice(0, 300) : null;
         const text = String(b.text || "").trim().slice(0, 1500);
         const rating = Math.round(Number(b.rating)) || 0;
         if (!name || text.length < 2 || !(rating >= 0 && rating <= 5)) return json({ error: "invalid" }, 400);
@@ -199,8 +201,8 @@ export async function onRequest({ request: req, env, params }) {
         const ip = (await sha256((req.headers.get("cf-connecting-ip") || "") + (env.GOOGLE_CLIENT_ID || ""))).slice(0, 16);
         const recent = await d.prepare("SELECT COUNT(*) n FROM comments WHERE ip = ? AND date > ?").bind(ip, Date.now() - 20000).first();
         if (recent.n) return json({ error: "slow down" }, 429);
-        const c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, text, rating, date: Date.now(), parent, likes: 0 };
-        await d.prepare("INSERT INTO comments (id, post, name, text, rating, date, ip, parent) VALUES (?, ?, ?, ?, ?, ?, ?, ?)").bind(c.id, id, name, text, rating, c.date, ip, parent).run();
+        const c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, text, rating, date: Date.now(), parent, likes: 0, pic };
+        await d.prepare("INSERT INTO comments (id, post, name, text, rating, date, ip, parent, pic) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)").bind(c.id, id, name, text, rating, c.date, ip, parent, pic).run();
         return json(c);
       }
     }

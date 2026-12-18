@@ -374,6 +374,18 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .rbox .dform{margin-top:10px}.rbox .dt1{min-height:64px}
 .dempty{padding:14px 0}
 .dsh .nm{font-size:15px;color:var(--ink)}
+.rv{margin-top:36px!important;padding:24px 22px 18px!important;border:0!important;border-radius:16px;background:#fffaf0;box-shadow:0 2px 0 rgba(28,34,64,.06),0 10px 28px rgba(28,34,64,.10);border-top:5px solid #5b7458!important}
+.rv>h3{display:flex;align-items:center;gap:10px;font-size:26px!important}.rv .dic{font-size:26px}
+.dcnt{font:800 13px/1 "Be Vietnam Pro",sans-serif;padding:5px 9px;border-radius:999px;background:#5b7458;color:#fff}.dcnt:empty{display:none}
+.dme{flex:1;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}.dme img{width:28px;height:28px;border-radius:50%}.dme b{color:var(--ink)}
+.dsi{margin:6px 0 0;font-size:13px;color:var(--soft)}.dsi a{color:#3d5a95;font-weight:700}
+img.av{object-fit:cover;background:#ddd}
+.dteaser{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:12px;align-items:center;width:100%;margin:-8px 0 26px;padding:14px 16px;border-radius:12px;background:#fffaf0;border:1.5px solid rgba(91,116,88,.35)}
+.dteaser>span:first-child{font-size:24px}.dteaser>span:nth-child(2){flex:1}.dteaser small{display:block;font:800 11px "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5b7458}
+.dteaser b{font-size:15.5px}.dteaser i{font-style:normal;font-weight:800;color:#5b7458;white-space:nowrap}.dteaser:hover{border-color:#5b7458}
+@media (max-width:520px){.rv{padding:20px 16px 14px!important;margin-left:-6px;margin-right:-6px}}
+.dteaser b{display:block;line-height:1.3}.dteaser small{margin-bottom:2px}
+@media (max-width:520px){.rv>h3{font-size:22px!important;white-space:nowrap}.rv .dic{font-size:22px}}
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
@@ -701,9 +713,9 @@ function post(id){
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3>💬 Discussion</h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);track.sections();document.title=p.title+' | '+(st.site.name||'5 Book Lessons');
-  document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
+  document.getElementById('dteaser')?.addEventListener('click',()=>$('#reviews')?.scrollIntoView({behavior:'smooth',block:'start'}));document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
   $('#unpub')?.addEventListener('click',async()=>{if(await store.put('drafts',{...p,updated:Date.now()})){await store.del('posts',p.id);location.hash='write-'+p.id}});
@@ -739,6 +751,7 @@ function enhance(p){
     if(m&&m[1]==='3'&&p.book)sec.insertAdjacentHTML('afterend',`<aside class="midbuy"><div><b>Enjoying these lessons?</b><span>The full book has the stories and detail behind every idea.</span></div>${buy(p.book)}</aside>`);
     if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book));
     if(cls==='try')tryBox(sec,p);
+    if(cls==='try')sec.insertAdjacentHTML('afterend','<button type="button" class="dteaser" id="dteaser"><span>💬</span><span><small>Reader discussion</small><b>See what other readers say</b></span><i>Join →</i></button>');
   });
 }
 const today=()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
@@ -810,20 +823,22 @@ async function reviews(p){
   if(!$('#rvl')||curPost()!==p.id)return;
   let liked={};try{liked=JSON.parse(localStorage.getItem('blog-liked')||'{}')||{}}catch(e){}
   let nm='';try{nm=localStorage.getItem('blog-rv-name')||''}catch(e){}
+  const me=st.user?(st.user.name||st.user.email.split('@')[0]):'';
   const top=list.filter(c=>!c.parent),kids=id=>list.filter(c=>c.parent===id).sort((a,b)=>a.date-b.date);
   const ago=t=>{const m=(Date.now()-t)/6e4;return m<1?'just now':m<60?Math.floor(m)+'m ago':m<1440?Math.floor(m/60)+'h ago':m<43200?Math.floor(m/1440)+'d ago':fmt(t)};
-  const one=(c,reply)=>`<div class="dsc${reply?' rep':''}" data-id="${esc(c.id)}"><span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span><div class="dsb"><div class="dsh"><span class="nm">${esc(c.name)}</span><span class="dt">${ago(c.date)}</span></div><p>${esc(c.text)}</p><div class="dsa"><button type="button" class="lk${liked[c.id]?' on':''}" data-like="${esc(c.id)}" aria-label="Like">♥ <span>${c.likes||''}</span></button>${reply?'':`<button type="button" data-reply="${esc(c.id)}">Reply</button>`}${st.edit?`<button type="button" class="x" data-c="${esc(c.id)}">Delete</button>`:''}</div>${reply?'':`<div class="kids">${kids(c.id).map(k=>one(k,true)).join('')}</div><div class="rbox"></div>`}</div></div>`;
+  const one=(c,reply)=>`<div class="dsc${reply?' rep':''}" data-id="${esc(c.id)}">${c.pic?`<img class="av" src="${esc(c.pic)}" alt="" referrerpolicy="no-referrer">`:`<span class="av" style="background:${avCol(c.name)}">${esc(c.name.trim()[0]||'?').toUpperCase()}</span>`}<div class="dsb"><div class="dsh"><span class="nm">${esc(c.name)}</span><span class="dt">${ago(c.date)}</span></div><p>${esc(c.text)}</p><div class="dsa"><button type="button" class="lk${liked[c.id]?' on':''}" data-like="${esc(c.id)}" aria-label="Like">♥ <span>${c.likes||''}</span></button>${reply?'':`<button type="button" data-reply="${esc(c.id)}">Reply</button>`}${st.edit?`<button type="button" class="x" data-c="${esc(c.id)}">Delete</button>`:''}</div>${reply?'':`<div class="kids">${kids(c.id).map(k=>one(k,true)).join('')}</div><div class="rbox"></div>`}</div></div>`;
   const prompts=['Which lesson hit home for you?','How did today’s practice go?','What would you add to this summary?'];
-  const form=(id,ph)=>`<form class="dform" data-parent="${esc(id||'')}"><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><textarea class="f dt1" maxlength="1500" placeholder="${esc(ph)}" required></textarea><div class="drow"><input class="f dn" maxlength="40" placeholder="Your name" value="${esc(nm)}" required><button class="btn pri">${id?'Reply':'Post'}</button></div><p class="msg"></p></form>`;
+  const form=(id,ph)=>`<form class="dform" data-parent="${esc(id||'')}"><label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label><textarea class="f dt1" maxlength="1500" placeholder="${esc(ph)}" required></textarea><div class="drow">${me?`<span class="dme">${st.user.picture?`<img src="${esc(st.user.picture)}" alt="" referrerpolicy="no-referrer">`:''}Posting as <b>${esc(me)}</b></span>`:`<input class="f dn" maxlength="40" placeholder="Your name" value="${esc(nm)}" required>`}<button class="btn pri">${id?'Reply':'Post'}</button></div>${me||!st.api?'':'<p class="dsi">or <a href="#" class="dsin">sign in with Google</a> to post with your name</p>'}<p class="msg"></p></form>`;
   let h=`<p class="dlead">Talk with other readers about this book and how the lessons work in real life.</p><div class="dchips">${prompts.map(t=>`<button type="button" class="dchip">${t}</button>`).join('')}</div>${form('', 'Share a thought, a question or how your practice went…')}`;
   h+=`<div class="dcount">${top.length?`${list.length} comment${list.length===1?'':'s'}`:''}</div>`;
   h+=top.length?top.map(c=>one(c,false)).join(''):'<p class="dt dempty">No comments yet. Start the conversation!</p>';
-  box.innerHTML=h;
-  const send=async(f)=>{const m=f.querySelector('.msg'),t=f.querySelector('.dt1').value.trim(),n=f.querySelector('.dn').value.trim();
+  box.innerHTML=h;const hc=$('#dcnt');if(hc)hc.textContent=list.length?list.length:'';const tz=$('#dteaser b');if(tz)tz.textContent=list.length?`${list.length} comment${list.length===1?'':'s'} from readers`:'Be the first to share how it went';
+  box.querySelectorAll('.dsin').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();signIn()}));
+  const send=async(f)=>{const m=f.querySelector('.msg'),t=f.querySelector('.dt1').value.trim(),n=me||f.querySelector('.dn').value.trim();
     if(!st.api){m.textContent='Comments can be posted once the site is online.';return}
     if(!n||t.length<2){m.textContent='Please add your name and a few words.';return}
     const btn=f.querySelector('.btn');btn.disabled=true;
-    try{await api('comments/'+encodeURIComponent(p.id),{method:'POST',body:JSON.stringify({name:n,text:t,parent:f.dataset.parent||undefined,website:f.website.value})});try{localStorage.setItem('blog-rv-name',n)}catch(x){}track.click?.(f.dataset.parent?'discuss-reply':'discuss-post');await reviews(p)}
+    try{await api('comments/'+encodeURIComponent(p.id),{method:'POST',body:JSON.stringify({name:n,text:t,parent:f.dataset.parent||undefined,website:f.website.value})});if(!me)try{localStorage.setItem('blog-rv-name',n)}catch(x){}track.click?.(f.dataset.parent?'discuss-reply':'discuss-post');await reviews(p)}
     catch(x){m.textContent=x.status===429?'Please wait a few seconds before posting again.':'Couldn’t post, please try again.';btn.disabled=false}};
   box.querySelectorAll('.dform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();send(f)}));
   box.querySelectorAll('.dchip').forEach(c=>c.addEventListener('click',()=>{const ta=box.querySelector('.dform .dt1');ta.value=c.textContent+' ';ta.focus()}));
