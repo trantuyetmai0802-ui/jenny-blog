@@ -16,15 +16,15 @@ Use Asia/Saigon time for every date (Python: `zoneinfo.ZoneInfo("Asia/Saigon")`)
 
 ## 2. Write one post per day from `start` to `horizon`
 For each day, write a post following **AUTOMATION.md steps 2–6** (book choice, Open Library check,
-~400-word English summary with the exact headings, entry shape), with these differences:
+~800-word English summary with 90–120-word lessons and 2 `tryMore` sets with the exact headings, entry shape), with these differences:
 - `date` and `updated` = that day at **06:00 Asia/Saigon**, in milliseconds.
 - `id` = `book-YYYYMMDD-short-slug` using that day's date.
 - Genre balance and "no repeated book" count every post in the file, including the ones you
   just added in this run. Never give two consecutive days the same genre.
 - Keep the array sorted newest first (largest `date` first).
 
-**Deploy budget:** every push to `main` is a production deploy on Netlify, and the free plan only
-allows about 20 a month. So do all the writing on a separate branch and update `main` **once**:
+**Deploy budget:** every push to `main` is a production deploy on Cloudflare Pages (free plan: 500
+builds a month), and a half-written queue should never go live. So do all the writing on a separate branch and update `main` **once**:
 - Before writing, create a branch: `git checkout -b queue-YYYYMMDD` (today's date).
 - Work in batches of **5 posts**: after each batch, run the validation from AUTOMATION.md step 7,
   commit `Queue: <first date> to <last date>` and push the branch
