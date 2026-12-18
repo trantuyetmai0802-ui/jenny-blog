@@ -12,7 +12,7 @@ export async function onRequestGet({ request: req, env, params }) {
     const head = headTags(env, { title: `Not found | ${SITE}`, desc: HOME_DESC, url: origin + "/", type: "website", noindex: true });
     return html(fill(tpl, head, `<p class="empty" style="padding:160px 20px">This page doesn't exist. <a href="/">Go to the home page</a>.</p>`), 404);
   }
-  const list = (await visiblePosts(env, req)).filter((p) => p.book && p.genre === g[0]).sort(byFame).slice(0, 20);
+  const list = (await visiblePosts(env, req)).filter((p) => p.book && p.genre === g[0]).sort(byFame);
   const url = `${origin}/best/${g[0]}-books`;
   const title = `The Best ${g[1]} Books (${list.length} Summaries) | ${SITE}`;
   const desc = `The best ${g[1].toLowerCase()} books, most famous first: ${list.slice(0, 4).map((p) => p.book.title).join(", ")} and more, each with a short summary of its key lessons.`;
