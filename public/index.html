@@ -387,6 +387,7 @@ img.av{object-fit:cover;background:#ddd}
 .dteaser b{display:block;line-height:1.3}.dteaser small{margin-bottom:2px}
 @media (max-width:520px){.rv>h3{font-size:22px!important;white-space:nowrap}.rv .dic{font-size:22px}}
 .shr{margin-top:36px;padding:18px 0;border-top:1px solid rgba(0,0,0,.08);display:flex;flex-wrap:wrap;align-items:center;gap:10px}.shr h3{font:700 16px "Be Vietnam Pro",sans-serif;margin:0 8px 0 0;width:auto}.shr .btn{min-height:40px;padding:0 16px;font-size:14px}
+.nlx{color:var(--ink);margin-top:28px;padding:24px 26px;border-radius:14px;background:#fffaf0;border:1px solid rgba(28,34,64,.12);position:relative}.nlx h3{font:800 22px "Be Vietnam Pro",sans-serif;margin:0 0 6px}.nlx p{margin:0 0 14px;color:var(--soft);font-size:15px;line-height:1.5}.nlx form{display:flex;gap:10px;flex-wrap:wrap}.nlx input[type=email]{flex:1 1 220px;min-height:46px;border-radius:999px;border:1.5px solid rgba(28,34,64,.25);padding:0 18px;font:inherit;font-size:16px;background:#fff}.nlx .nok{color:#3f6a3a;font-weight:700;margin:0}
 .rel{margin-top:40px}.rel h3{font:800 24px "Be Vietnam Pro",sans-serif;margin:0 0 14px}
 .rel .rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .rel a{text-decoration:none;display:block}.rel a b{display:block;font:700 15px/1.25 "Be Vietnam Pro",sans-serif;margin-top:10px}.rel a small{color:var(--soft)}
@@ -442,6 +443,12 @@ img.av{object-fit:cover;background:#ddd}
 .logo small{color:rgba(243,234,210,.8)!important;text-shadow:none!important}
 .hero::after{background:linear-gradient(90deg,rgba(20,28,48,.55),transparent 55%),linear-gradient(180deg,transparent 75%,var(--night))!important}
 footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px;align-items:center}
+.bkl{list-style:none;padding:0;margin:0 0 72px;display:grid;gap:22px}.bkl li{display:grid;grid-template-columns:48px minmax(0,1fr) 110px;gap:18px;align-items:start;padding:22px 24px;border-radius:5px}
+.bkl .bkn{font:800 34px/1 "Be Vietnam Pro",sans-serif;color:var(--gold)}.bkl h2{font:800 23px/1.2 "Be Vietnam Pro",sans-serif;margin:0 0 4px}.bkl h2 a{text-decoration:none}.bkl .by{margin:0 0 8px;color:var(--soft);font-size:14.5px}.bkl p{margin:0 0 12px;line-height:1.55}.bkl .cw{width:110px}
+.bkg{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px}.bkg li{border-radius:5px}.bkc{display:block;padding:22px 24px;text-decoration:none;color:inherit}.bkc h2{font:800 23px/1.2 "Be Vietnam Pro",sans-serif;margin:16px 0 6px}.bkc p{margin:0 0 14px;color:var(--soft);font-size:14.5px;line-height:1.5}.bkv{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.bkv .cw{width:100%}
+.bkl .btn{white-space:nowrap}.bkm{text-align:center;margin:-40px 0 50px}.bkl li[hidden]{display:none}
+.bkh{color:var(--cream);max-width:760px;position:relative;z-index:2;padding-top:120px}.bkh h1{font:800 clamp(32px,5vw,52px)/1.1 "Be Vietnam Pro",sans-serif;margin:0 0 12px}.bkh p{font-size:17px;line-height:1.6;opacity:.9;margin:0 0 28px}.bkh nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.bkh nav a{color:var(--cream);font-size:14px;border:1px solid rgba(243,234,210,.35);border-radius:999px;padding:5px 12px;text-decoration:none}.bkh nav a.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+@media(max-width:600px){.bkh{padding-top:190px}.bkl li{grid-template-columns:24px minmax(0,1fr) 68px;gap:12px;padding:18px 16px}.bkl .cw{width:68px}.bkl .btn{padding:0 14px;font-size:14px}.bkl .bkn{font-size:26px}.bkl h2{font-size:20px}}
 </style>
 <main id="view"><section class="hero"><canvas id="cv"></canvas></section></main>
 <div id="modal"></div>
@@ -663,7 +670,7 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a>';
+  let h='<a class="btn" href="#home">Home</a><a class="btn" href="/best">⭐ Top picks</a>';
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
   if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
@@ -704,12 +711,32 @@ function home(){
 }
 
 let sbuyOn=false;
+const NLK='blog-subscribed';
+const nlBox=post=>`<section class="nlx" data-sec="email"><h3>Get one book summary a week</h3><p>A short email each week with one great book, its key lessons and one thing to try. No spam, unsubscribe any time.</p>${localStorage.getItem(NLK)?'<p class="nok">You are on the list. Thank you!</p>':`<form id="nlF"><input type="email" required placeholder="Your email" aria-label="Your email" autocomplete="email"><input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><button class="btn pri" type="submit">Subscribe</button></form>`}</section>`;
+function nlWire(post){const f=$('#nlF');if(!f)return;f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button'),em=f.querySelector('input[type=email]').value.trim();b.disabled=true;
+  try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,post:post||'',website:f.website.value})});if(!r.ok)throw 0;localStorage.setItem(NLK,'1');f.outerHTML='<p class="nok">You are on the list. Thank you!</p>';track.click('subscribe')}
+  catch(_){b.disabled=false;b.textContent='Try again'}})}
 const shareUrl=p=>location.origin+'/book/'+p.id;
 function shareH(p){const u=encodeURIComponent(shareUrl(p)),t=encodeURIComponent(p.title),im=p.book&&p.book.cover?'&media='+encodeURIComponent(p.book.cover):'';
   return `<section class="shr" data-sec="share"><h3>Share this summary</h3>${navigator.share?'<button class="btn" type="button" id="shrN">Share</button>':''}<a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a><a class="btn" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=${u}${im}&description=${t}">Pinterest</a><a class="btn" target="_blank" rel="noopener" href="https://x.com/intent/post?url=${u}&text=${t}">X</a><button class="btn" type="button" id="shrC">Copy link</button></section>`}
 function shareWire(p){$('#shrN')?.addEventListener('click',()=>navigator.share({title:p.title,url:shareUrl(p)}).catch(()=>{}));
   $('#shrC')?.addEventListener('click',e=>{navigator.clipboard?.writeText(shareUrl(p)).then(()=>{e.target.textContent='Link copied ✓';setTimeout(()=>e.target.textContent='Copy link',2000)})})}
 const seoTitle=p=>p.book&&p.title.startsWith(p.book.title+':')?p.book.title+' Summary:'+p.title.slice(p.book.title.length+1):p.title;
+const oneLine=p=>{const m=String(p.body||'').match(/## The book in one sentence\s+([^\n]+)/i);return m?m[1].replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[*_`=#>]/g,'').trim():excerpt(p.body,160)};
+const BEST_G=[['self-improvement','Self-Improvement'],['productivity','Productivity'],['psychology','Psychology'],['business','Business'],['money','Money & Investing'],['communication','Communication'],['science','Science'],['history-biography','History & Biography'],['health','Health']];
+function bestHome(){
+  const lists=BEST_G.map(([g,n])=>[g,n,st.posts.filter(p=>!p.scheduled&&p.book&&gOf(p)===g).sort(byFame)]).filter(x=>x[2].length);
+  const head=`<div class="wrap bkh"><h1>Top picks for you</h1><p>Not sure what to read next? Start with one of these lists. Each one puts the most loved books first, and every book has a short summary with its key lessons.</p></div>`;
+  $('#view').innerHTML=hero('small',head)+`<div class="wrap"><ul class="bkg">${lists.map(([g,n,l])=>`<li class="paper"><a class="bkc" href="/best/${g}-books"><div class="bkv">${l.slice(0,4).map(p=>cw(p.book,'',g)).join('')}</div><h2>The Best ${esc(n)} Books</h2><p>${l.length} books · ${esc(l.slice(0,3).map(p=>p.book.title).join(', '))}…</p><span class="btn">See the list →</span></a></li>`).join('')}</ul>${nlBox('')}<div style="height:60px"></div></div>`;
+  mountCanvas();nlWire('');document.title='Top picks: the best books by topic | '+(st.site.name||'5 Book Lessons');
+}
+function best(g){
+  const name=(BEST_G.find(x=>x[0]===g)||[,gName(g)])[1],list=st.posts.filter(p=>!p.scheduled&&p.book&&gOf(p)===g).sort(byFame);
+  const head=`<div class="wrap bkh"><h1>The Best ${esc(name)} Books</h1><p>${list.length?`Our top ${Math.min(7,list.length)} picks, most famous first. Each one comes with a short summary: the key lessons, who should read it and something to try today.`:'Loading the list…'}</p><nav><a href="/best">← All top picks</a>${BEST_G.map(x=>`<a class="${x[0]===g?'on':''}" href="/best/${x[0]}-books">${esc(x[1])}</a>`).join('')}</nav></div>`;
+  $('#view').innerHTML=hero('small',head)+`<div class="wrap"><ol class="bkl">${list.map((p,i)=>`<li class="paper"${i>=7?' hidden':''}><span class="bkn">${i+1}</span><div><h2><a href="/book/${esc(p.id)}">${esc(p.book.title)}</a></h2><p class="by">by <b>${esc(p.book.author)}</b></p><p>${esc(oneLine(p))}</p><a class="btn" href="/book/${esc(p.id)}">Read the summary →</a></div>${cw(p.book,'',g)}</li>`).join('')}</ol>${list.length>7?`<div class="bkm"><button class="btn pri" type="button" id="bkMore">More ${esc(name)} books (${list.length-7}) ↓</button></div>`:''}${nlBox('')}<div style="height:60px"></div></div>`;
+  $('#bkMore')?.addEventListener('click',e=>{document.querySelectorAll('.bkl li[hidden]').forEach(x=>x.hidden=false);e.target.closest('.bkm').remove()});
+  mountCanvas();nlWire('');document.title=`The Best ${name} Books (${list.length} Summaries) | `+(st.site.name||'5 Book Lessons');
+}
 function post(id){
   const i=st.posts.findIndex(p=>p.id===id),p=st.posts[i];
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
@@ -720,8 +747,8 @@ function post(id){
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).sort(byFame).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
-  mountCanvas();enhance(p);shareWire(p);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${nlBox(p.id)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
+  mountCanvas();enhance(p);shareWire(p);nlWire(p.id);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
   document.getElementById('dteaser')?.addEventListener('click',()=>$('#reviews')?.scrollIntoView({behavior:'smooth',block:'start'}));document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
   $('#del')?.addEventListener('click',()=>confirmBox('Delete this post?','“'+p.title+'” will be deleted permanently.',async()=>{await store.del('posts',p.id);location.hash='home'}));
@@ -894,14 +921,18 @@ function settings(){
   $('#sf').addEventListener('submit',async e=>{e.preventDefault();const s={name:$('#sn').value.trim()||'5 Book Lessons',tag:$('#sg').value.trim(),author:$('#sa').value.trim()};if(await store.site(s)){st.site=s;$('#modal').innerHTML='';lastView='';refresh()}});
 }
 
+const bestHomePath=()=>/^\/best\/?$/.test(location.pathname);
+const bestPath=()=>{const m=location.pathname.match(/^\/best\/([a-z-]{2,40})-books\/?$/);return m&&GENRES.some(g=>g[0]===m[1])?m[1]:''};
 const bookPath=()=>{const m=location.pathname.match(/^\/book\/([a-z0-9-]{1,60})\/?$/);return m?m[1]:''};
 const curPost=()=>location.hash.startsWith('#p-')?location.hash.slice(3):(!location.hash?bookPath():'');
 var route=function(){nav();const h=location.hash.slice(1);
   if(!h&&bookPath()){post(bookPath());return}
+  if(!h&&bestPath()){best(bestPath());return}
+  if(!h&&bestHomePath()){bestHome();return}
   if(!h.startsWith('p-')&&!h.startsWith('write'))st.genre=h.startsWith('genre-')?h.slice(6):'';
   if(h==='weekly')weekly();else if(h==='me')me();else if(h==='dashboard'&&st.edit)dashboard();else if(h.startsWith('p-'))post(h.slice(2));else if(st.edit&&h==='write')editor(null);else if(st.edit&&h.startsWith('write-'))editor(h.slice(6));else home()}
 let lastView='';
-function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY;route();if(!/^#(p-|write|me|dashboard)/.test(h)&&!bookPath())scrollTo(0,y)}
+function refresh(){const h=location.hash;if(/^#write/.test(h)&&lastView===h&&$('#ed')){nav();return}lastView=h;const y=scrollY;route();if(!/^#(p-|write|me|dashboard)/.test(h)&&!bookPath()&&!bestPath()&&!bestHomePath())scrollTo(0,y)}
 let qT=0;
 $('#hq').addEventListener('input',e=>{st.q=e.target.value;
   if(bookPath()||!/^#?(home|all|genre-.*)?$/.test(location.hash))history.pushState(null,'','/#all');
@@ -1012,7 +1043,7 @@ const dur=s=>{s=Math.round(s||0);return s<60?s+'s':Math.floor(s/60)+'m '+String(
 const barList=(rows,key,lab)=>{const mx=Math.max(1,...rows.map(r=>r.n));return rows.length?rows.map(r=>`<div class="bl"><span>${esc(lab?lab(r[key]):r[key]||'—')}</span><i><u style="width:${r.n/mx*100}%"></u></i><b>${r.n}</b></div>`).join(''):'<p class="mut">No data yet.</p>'};
 async function dashboard(){
   $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">Dashboard</h1><p class="mut">Loading…</p></div>`;mountCanvas();
-  let S,U;try{[S,U]=await Promise.all([api('stats?days='+dDays),api('readers')])}catch(e){fail(e);return}
+  let S,U,SB;try{[S,U,SB]=await Promise.all([api('stats?days='+dDays),api('readers'),api('subscribers').catch(()=>({count:0}))])}catch(e){fail(e);return}
   if(location.hash!=='#dashboard')return;
   const T=S.totals,title=id=>{const p=st.posts.find(x=>x.id===id);return p?splitT(p.title)[0]:id};
   const sec=S.sections;if(!sec.some(x=>x.post===dSel))dSel=sec[0]?.post||'';const cur=sec.find(x=>x.post===dSel);
@@ -1023,6 +1054,7 @@ async function dashboard(){
   $('#view').innerHTML=hero('small','')+`<div class="wrap dash"><h1 class="dh">Dashboard</h1>
   <div class="rng">${[7,30,90].map(d=>`<button class="chip ${d===dDays?'on':''}" data-d="${d}">Last ${d} days</button>`).join('')}<span class="mut">Your own visits while signed in as admin are not counted.</span></div>
   <div class="tiles">${[[T.views,'page views'],[T.visitors,'visitors (daily unique, summed)'],[dur(T.dur),'avg. time on a page'],[Math.round(T.scroll||0)+'%','avg. scroll depth'],[T.amazon,'Amazon clicks · '+(T.views?(T.amazon/T.views*100).toFixed(1):'0')+'% of views'],[T.readers,'signed-up readers · '+T.newReaders+' new']].map(([v,l])=>`<div class="tile paper"><b>${v}</b><span>${esc(l)}</span></div>`).join('')}</div>
+  <div class="dc paper"><h2>Email subscribers: ${SB.count}</h2><p class="mut">Readers who asked for the weekly book email. Download the list to import it into an email tool (for example MailerLite or Brevo).</p>${SB.count?'<a class="btn" href="/api/subscribers?format=csv">Download the list (CSV)</a>':''}</div>
   <div class="dc paper"><h2>Page views per day</h2><div class="chart">${days.map(d=>`<i title="${d}: ${pd[d]||0}"><u style="height:${(pd[d]||0)/mx*100}%"></u></i>`).join('')}</div><div class="cx"><span>${days[0]}</span><span>${days[days.length-1]}</span></div></div>
   <div class="dc paper"><h2>Top pages</h2><div class="tw"><table><tr><th>Page</th><th>Views</th><th>Avg. time</th><th>Scroll</th><th>Amazon clicks</th></tr>${S.pages.map(r=>`<tr><td>${r.post?`<a href="/book/${esc(r.post)}">${esc(title(r.post))}</a>`:esc(r.path)}</td><td>${r.n}</td><td>${dur(r.dur)}</td><td>${Math.round(r.scroll||0)}%</td><td>${r.amazon}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">No data yet.</td></tr>'}</table></div></div>
   <div class="dc paper"><h2>Where readers stop</h2>${cur?`<select class="f" id="dsel">${sec.map(x=>`<option value="${esc(x.post)}" ${x.post===dSel?'selected':''}>${esc(title(x.post))} (${x.n} views)</option>`).join('')}</select><p class="mut">Share of readers who scrolled each part of the article into view.</p>${keys.map(k=>`<div class="bl"><span>${secName[k]} — ${Math.round(cur[k]/cur.n*100)}%</span><i><u style="width:${cur[k]/cur.n*100}%"></u></i><b>${cur[k]}</b></div>`).join('')}`:'<p class="mut">No data yet.</p>'}</div>
