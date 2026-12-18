@@ -1,6 +1,6 @@
 # 5 Book Lessons — hướng dẫn cài đặt trên Cloudflare
 
-Trang: https://5booklessons.com (dự án Pages `5booklessons`, D1 `booklessons`).
+Trang: https://5booklessons.com (dự án Pages `5booklessons`, D1 `booklessons`; admin: 2 email trong biến ADMIN_EMAIL).
 
 Blog chạy trên **Cloudflare Pages** (trang web + hàm máy chủ) và **Cloudflare D1** (cơ sở dữ liệu
 lưu bình luận, độc giả, tiến độ đọc, thống kê). Gói miễn phí của Cloudflare đủ cho blog này.
