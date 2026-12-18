@@ -1,62 +1,120 @@
-# 5lessonbybook — blog tóm tắt sách trên Netlify
+# 5 Book Lessons — hướng dẫn cài đặt trên Cloudflare
+
+Blog chạy trên **Cloudflare Pages** (trang web + hàm máy chủ) và **Cloudflare D1** (cơ sở dữ liệu
+lưu bình luận, độc giả, tiến độ đọc, thống kê). Gói miễn phí của Cloudflare đủ cho blog này.
 
 ## Cấu trúc
-- `public/index.html` — toàn bộ giao diện blog (tranh cánh đồng lúa mì, danh sách bài, trang đọc, trình soạn thảo).
-- `netlify/functions/api.mjs` — API lưu bài viết, bản nháp và cài đặt vào Netlify Blobs; kiểm tra đăng nhập Google.
-- `netlify.toml`, `package.json` — cấu hình build.
+- `public/` — giao diện (index.html, privacy.html) và `public/books/posts.json` (các bài tóm tắt sách),
+  `public/books/weekly.json` (Book of the week).
+- `functions/` — máy chủ: `/api/*`, trang `/book/<id>` cho Google đọc, `sitemap.xml`, `robots.txt`.
+- `lib/` — mã dùng chung (đăng nhập Google, cơ sở dữ liệu, viết thêm bộ "Try this today" bằng Claude).
+- `AUTOMATION.md`, `QUEUE.md`, `WEEKLY.md` — hướng dẫn cho tác vụ viết bài hằng tháng.
 
-Ai cũng đọc được bài đã đăng. Chỉ (các) Gmail bạn khai báo trong `ADMIN_EMAIL` mới viết, sửa, xóa bài và xem bản nháp.
+Bảng dữ liệu trong D1 **tự tạo** ở lần chạy đầu, không cần chạy lệnh SQL nào.
 
-## Bước 1 — Đưa lên Netlify (qua GitHub)
-1. Tạo một repository mới trên GitHub và tải toàn bộ thư mục này lên (không cần `node_modules`).
-2. Vào https://app.netlify.com → **Add new project** → **Import an existing project** → chọn GitHub → chọn repository → **Deploy**.
-3. Ghi lại địa chỉ trang, ví dụ `https://jenny-tran.netlify.app` (có thể đổi tên trong **Project configuration → Change project name**).
+---
 
-> Kéo thả vào Netlify Drop sẽ **không** chạy được phần lưu bài, hãy dùng GitHub (hoặc Netlify CLI).
+## Bước 1 — Tạo tài khoản Cloudflare
+1. Vào https://dash.cloudflare.com/sign-up, đăng ký bằng email và xác nhận email.
+2. Đăng nhập. Mọi thao tác bên dưới đều làm trong trang này (dash.cloudflare.com).
 
-## Bước 2 — Tạo "Client ID" đăng nhập Google
-1. Vào https://console.cloud.google.com → tạo một project mới (tên tùy ý, ví dụ "Jenny Blog").
-2. Mở **Google Auth Platform** (hoặc **APIs & Services → OAuth consent screen**) → điền tên ứng dụng và email của bạn → chọn đối tượng **External**.
-3. Ở phần **Audience**: hoặc thêm Gmail của bạn vào **Test users**, hoặc bấm **Publish app** (chỉ dùng email/hồ sơ cơ bản nên không cần xét duyệt).
-4. Vào **Clients** (hoặc **Credentials → Create credentials → OAuth client ID**) → loại **Web application**.
-5. Ở **Authorized JavaScript origins**, thêm đúng địa chỉ trang Netlify, ví dụ `https://jenny-tran.netlify.app` (thêm cả tên miền riêng nếu có). Không cần điền Redirect URI.
-6. Bấm **Create** và sao chép **Client ID** (dạng `xxxx.apps.googleusercontent.com`).
+## Bước 2 — Tạo cơ sở dữ liệu D1
+1. Menu bên trái: **Storage & Databases → D1 SQL Database → Create database**.
+2. Đặt tên `booklessons` → **Create**. Không cần tạo bảng.
 
-## Bước 3 — Khai báo trên Netlify
-Vào **Project configuration → Environment variables**, thêm 2 biến:
+## Bước 3 — Tạo dự án Pages từ GitHub
+1. Menu bên trái: **Compute (Workers & Pages) → Create → Pages → Import an existing Git repository**
+   (nếu chỉ thấy nút tạo Worker, chọn thẻ/đường dẫn **Pages** ở cuối trang).
+2. **Connect GitHub**, cho phép Cloudflare đọc repository `trantuyetmai0802-ui/jenny-blog`, chọn nó → **Begin setup**.
+3. Điền:
+   - **Project name**: `5booklessons` (địa chỉ tạm sẽ là `https://5booklessons.pages.dev`)
+   - **Production branch**: `main`
+   - **Framework preset**: `None`
+   - **Build command**: để trống
+   - **Build output directory**: `public`
+4. **Save and Deploy**. Lần đầu trang có thể báo thiếu cấu hình, làm tiếp Bước 4–6 rồi deploy lại.
 
-| Key | Value |
-|---|---|
-| `GOOGLE_CLIENT_ID` | Client ID vừa sao chép |
-| `ADMIN_EMAIL` | Gmail được phép viết bài, ví dụ `jennytran@gmail.com` (nhiều email thì cách nhau bằng dấu phẩy) |
+> Trước khi đẩy lên `main`, có thể xem thử nhánh `cloudflare`: Cloudflare tự tạo bản xem trước
+> ở địa chỉ dạng `https://cloudflare.5booklessons.pages.dev` mỗi khi nhánh này có thay đổi.
+> Bản xem trước dùng mục **Preview** của biến và liên kết ở Bước 4–5, nên hãy điền cho cả
+> **Production** lẫn **Preview**.
 
-Sau đó vào **Deploys → Trigger deploy → Deploy project**.
+## Bước 4 — Gắn cơ sở dữ liệu vào trang
+1. **Workers & Pages → 5booklessons → Settings → Bindings → Add → D1 database**.
+2. **Variable name**: `DB` (viết hoa, đúng 2 chữ) — **D1 database**: `booklessons` → **Save**.
+3. Làm lại cho môi trường **Preview** nếu muốn dùng bản xem trước.
 
-## Bước 4 — Viết bài
-Mở trang, kéo xuống cuối bấm **Sign in** → **Sign in with Google** → chọn đúng Gmail. Nút **Write** và **Settings** sẽ hiện ra.
+## Bước 5 — Khai báo các biến
+**Settings → Variables and Secrets → Add**, thêm từng dòng (loại *Text*, riêng API key chọn *Secret*):
 
-Phiên đăng nhập Google kéo dài khoảng 1 giờ. Nếu hết hạn khi đang viết, nội dung vẫn được giữ trong trình duyệt — chỉ cần đăng nhập lại rồi bấm lưu.
+| Tên biến | Giá trị | Bắt buộc? |
+|---|---|---|
+| `GOOGLE_CLIENT_ID` | mã ở Bước 6, dạng `…apps.googleusercontent.com` | Có |
+| `ADMIN_EMAIL` | email Google của chủ blog (nhiều email thì cách nhau bằng dấu phẩy) | Có |
+| `SITE_URL` | địa chỉ chính thức, ví dụ `https://5booklessons.pages.dev` (sau này đổi thành tên miền riêng) | Có |
+| `AMAZON_TAG` | `5booklessons-20` | Có |
+| `ANTHROPIC_API_KEY` | khoá API Claude (Secret), để viết thêm bộ "Try this today" khi độc giả đã làm hết các bộ có sẵn | Không |
+| `GOOGLE_SITE_VERIFICATION` | mã xác minh Google Search Console (phần `content="…"`) | Không |
 
-## Bài review sách tự động mỗi ngày
-- Bài sách nằm trong `public/books/posts.json`. Tác vụ định kỳ của Claude thêm 1 bài mỗi sáng theo hướng dẫn trong `AUTOMATION.md` rồi đẩy lên GitHub; Netlify tự đăng.
-- Trên trang, bài sách có ảnh bìa và nút **Get the book on Amazon**. Bạn sửa/xóa bài sách ngay trên blog như bài thường.
-- **Amazon affiliate:** khi đã có mã Associates (dạng `tenban-20`), thêm biến `AMAZON_TAG` trong Netlify (Keys and secrets) rồi deploy lại. Mọi nút mua sẽ tự gắn mã, và dòng công bố bắt buộc "As an Amazon Associate I earn from qualifying purchases." tự hiện.
+Sau khi thêm biến: **Deployments → … (bản mới nhất) → Retry deployment** để biến có hiệu lực.
 
-## Cách deploy khác: Netlify CLI
+Về `ANTHROPIC_API_KEY`: tạo ở https://console.anthropic.com → **API Keys**, nạp ít tiền vào tài khoản.
+Mỗi bộ mới tốn khoảng 1–3 xu USD, được lưu lại và dùng chung cho mọi độc giả; mỗi độc giả tối đa 3 bộ/ngày.
+Không có khoá này thì mỗi bài vẫn có 3 bộ viết sẵn (1 trong bài + 2 bộ thêm).
+
+## Bước 6 — Đăng nhập bằng Google
+1. Vào https://console.cloud.google.com, tạo (hoặc chọn) một project.
+2. **APIs & Services → OAuth consent screen** (hoặc **Google Auth Platform → Branding**): điền tên app
+   "5 Book Lessons", email hỗ trợ, đường dẫn Privacy `https://<địa chỉ trang>/privacy`.
+   Ở **Audience**, chọn **External** và bấm **Publish app** để mọi người đăng nhập được.
+3. **Credentials → Create credentials → OAuth client ID → Web application**.
+4. **Authorized JavaScript origins**: thêm từng địa chỉ trang, không có dấu `/` ở cuối:
+   - `https://5booklessons.pages.dev`
+   - `https://cloudflare.5booklessons.pages.dev` (nếu dùng bản xem trước)
+   - tên miền riêng khi có, ví dụ `https://5booklessons.com` và `https://www.5booklessons.com`
+   Không cần điền Redirect URI.
+5. **Create**, chép **Client ID** vào biến `GOOGLE_CLIENT_ID` ở Bước 5.
+
+## Bước 7 — Chuyển dữ liệu từ Netlify
+1. Mở trang mới, đăng nhập bằng email admin, vào **Dashboard**.
+2. Mở mục **Move data from the old Netlify site**, giữ địa chỉ `https://5booklessons.netlify.app`, bấm **Import**.
+   Làm lại nhiều lần cũng không sao. Nếu đã đăng nhập hơn 1 giờ, đăng nhập lại trước để chép được cả bản nháp.
+
+## Bước 8 — Mua tên miền trên Cloudflare
+1. Menu trái: **Domain Registration → Register Domains**, tìm tên (ví dụ `5booklessons.com`), thanh toán.
+   Cloudflare bán đúng giá gốc, gia hạn hằng năm, nên bật **Auto-renew**.
+2. **Workers & Pages → 5booklessons → Custom domains → Set up a custom domain**, nhập tên miền → **Activate**.
+   Làm thêm lần nữa cho `www.` nếu muốn. Chờ vài phút đến vài giờ để chứng chỉ HTTPS sẵn sàng.
+3. Cập nhật: biến `SITE_URL` (Bước 5) thành tên miền mới rồi deploy lại; thêm tên miền vào
+   **Authorized JavaScript origins** của Google (Bước 6.4).
+
+## Bước 9 — Google Search Console
+1. https://search.google.com/search-console → **Add property** → **URL prefix** → nhập địa chỉ trang.
+2. Chọn cách **HTML tag**, chép phần `content="…"` vào biến `GOOGLE_SITE_VERIFICATION`, deploy lại, bấm **Verify**.
+3. **Sitemaps** → gửi `sitemap.xml`.
+
+## Bước 10 — Đưa lên chính thức
+Khi bản xem trước đã ổn, gộp nhánh `cloudflare` vào `main`. Cloudflare tự deploy trang chính thức.
+Từ đó mỗi lần tác vụ hằng tháng đẩy bài lên `main`, trang tự cập nhật (gói miễn phí cho 500 lần build/tháng).
+Sau khi trang mới chạy tốt, có thể tắt trang Netlify cũ.
+
+---
+
+## Bài viết tự động
+- Bài sách nằm trong `public/books/posts.json`. Tác vụ hằng tháng (ngày 20) viết trước bài cho ~5 tuần tới
+  theo `QUEUE.md` + `AUTOMATION.md`; bài có ngày trong tương lai sẽ tự hiện đúng ngày.
+- Mỗi bài khoảng 800 chữ: 4–6 bài học, mỗi bài học 90–120 chữ, kèm 5 việc "Try this today" và 2 bộ thêm (`tryMore`).
+- Kiểm tra nhanh: `python3 -c "import json;json.load(open('public/books/posts.json'))"`.
+
+## Chạy thử trên máy
 ```
 npm install
-npx netlify-cli login
-npx netlify-cli deploy --build --prod
+npx wrangler pages dev public --d1 DB=local-db --binding ADMIN_EMAIL=you@gmail.com GOOGLE_CLIENT_ID=... SITE_URL=http://localhost:8788
 ```
+Mở http://localhost:8788.
 
-## Tên miền riêng
-Netlify: **Domain management → Add a domain**. Nhớ thêm tên miền đó vào **Authorized JavaScript origins** ở Google (Bước 2.5).
-
-
-## Google (SEO)
-- Mỗi bài có địa chỉ riêng `/book/<id>`, được máy chủ dựng sẵn tiêu đề, mô tả, ảnh bìa và nội dung (hàm `netlify/functions/pages.mjs`), nên Google đọc được.
-- `/sitemap.xml` tự liệt kê mọi bài đã đến ngày đăng; `/robots.txt` trỏ tới sitemap.
-- Xác minh với Google Search Console: chọn cách **HTML tag**, chép phần `content="..."` vào biến `GOOGLE_SITE_VERIFICATION` trên Netlify, deploy lại, rồi bấm Verify và gửi sitemap.
-
-## Lưu ý credits Netlify (gói Free)
-Mỗi lần đẩy lên nhánh `main` = 1 production deploy = 15 credits; gói Free có 300 credits/tháng (~20 deploy). Tác vụ hằng tháng làm việc trên nhánh riêng và chỉ cập nhật `main` một lần. Hạn chế sửa lẻ tẻ nhiều lần trong tháng.
+## Sự cố thường gặp
+- **Nút Sign in không hiện / báo lỗi origin**: địa chỉ trang chưa có trong Authorized JavaScript origins, hoặc sai `GOOGLE_CLIENT_ID`.
+- **Trang báo chưa cấu hình**: thiếu `GOOGLE_CLIENT_ID`, `ADMIN_EMAIL` hoặc liên kết `DB`; nhớ deploy lại sau khi sửa.
+- **Không vào được Dashboard**: email đăng nhập phải trùng `ADMIN_EMAIL`.
+- **Bình luận/tiến độ mất sau khi đổi dự án**: dữ liệu nằm trong D1 `booklessons`; giữ nguyên liên kết `DB`.
