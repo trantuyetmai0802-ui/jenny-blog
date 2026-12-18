@@ -269,6 +269,20 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .prose .lcard .ldet p:first-child{margin-top:0}.prose .lcard .ldet p:last-child{margin-bottom:6px}
 .prose .lcard .lmore{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center;margin:4px 0 12px;padding:6px 14px;border-radius:999px;font:700 14px "Be Vietnam Pro",sans-serif;color:var(--lc,#3d5a95);background:color-mix(in srgb,var(--lc,#3d5a95) 10%,#fff)}
 .prose .lcard .lmore:hover{background:color-mix(in srgb,var(--lc,#3d5a95) 18%,#fff)}.prose .lcard .lmore:focus-visible{outline:2px solid var(--lc)}
+.btn.amzb{gap:10px;min-height:50px;padding:0 22px;border:0;border-radius:12px;background:linear-gradient(#ffb547,#ff9900);color:#131921;font-weight:800;font-size:16px;box-shadow:0 3px 0 #c76e00,0 8px 18px rgba(255,153,0,.28);text-decoration:none;transition:transform .12s,box-shadow .12s}
+.btn.amzb:hover{transform:translateY(-1px);box-shadow:0 4px 0 #c76e00,0 10px 22px rgba(255,153,0,.35)}.btn.amzb:active{transform:translateY(2px);box-shadow:0 1px 0 #c76e00}
+.btn.amzb svg{width:20px;height:20px;flex:none}.btn.amzb i{font-style:normal;margin-left:auto;padding-left:4px}
+.bh .btn.amzb,.prose .take .btn.amzb{min-width:260px}
+@media (max-width:520px){.bh .btn.amzb,.prose .take .btn.amzb{width:100%;justify-content:center}.bh .btn.amzb i{margin-left:0}}
+.sbuy .btn.amzb{min-height:42px;padding:0 14px;font-size:14px;box-shadow:0 2px 0 #c76e00}
+.midbuy{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:26px 0;padding:18px 20px;border-radius:14px;background:#1c2240;color:#f6efdc}
+.midbuy b{display:block;font:800 18px/1.3 "Be Vietnam Pro",sans-serif;color:#efc55a}.midbuy span{font-size:14.5px;opacity:.85}.midbuy div{flex:1 1 220px}
+/* calmer lesson cards: one accent per card, fewer lines */
+.prose .lcard::before{display:none}
+.prose .lcard{border:1px solid rgba(28,34,64,.08);box-shadow:0 1px 2px rgba(28,34,64,.06)}
+.prose .lcard ul{border-top:0;padding-top:4px}
+.prose .lcard li strong{color:inherit}
+@media (max-width:520px){.prose p{text-align:left}.prose .lcard{padding:20px 18px 10px}.prose .lcard h2{font-size:21px}.prose .lcard blockquote{font-size:16.5px}.midbuy .btn.amzb{width:100%;justify-content:center}}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
 .prose .take .btn{margin:4px 0 16px}
@@ -356,7 +370,8 @@ const gName=g=>(GENRES.find(x=>x[0]===g)||[,''])[1];const gCol=g=>(GENRES.find(x
 const cw=(b,cls,g)=>!b?'':`<span class="cw ${cls||''}" style="--pc:${gCol(g)}"><span class="pc"><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span>${okCover(b.cover)?`<img src="${esc(b.cover)}${/\?/.test(b.cover)?'':'?default=false'}" alt="Cover of ${esc(b.title)}" loading="lazy" onerror="this.remove()">`:''}</span>`;
 const cvr=(b,g)=>cw(b,'',g);
 const amazonRev=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';return b.isbn10?'https://www.amazon.com/product-reviews/'+b.isbn10+(tag?'?'+tag:''):amazon(b)};
-const buy=(b,label)=>`<a class="btn pri" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${label||'Get the book on Amazon'} →</a>`;
+const CART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.6 1.6 0 0 0 1.6 1.3h8.3a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></svg>';
+const buy=(b,label)=>`<a class="btn amzb" href="${esc(amazon(b))}" target="_blank" rel="sponsored noopener">${CART}<span>${label||'Get the book on Amazon'}</span><i>→</i></a>`;
 const bookBox=p=>'';
 const splitT=t=>{const m=String(t||'').match(/^(.+?):\s*((?:\d+|five|three|four|six|seven)\s+(?:key\s+)?lessons?\b.*)$/i);return m?[m[1],m[2]]:[t,'']};
 const ttl=t=>{const[a,b]=splitT(t);return`<span class="tb1">${esc(a)}</span>${b?`<span class="tsub">${esc(b)}</span>`:''}`};
@@ -590,7 +605,7 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">${esc(b.title)} — by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by ${esc(b.author)}</p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div><div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">★ Reader reviews</a></div>${disc()}</div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">✓ Skip to Try this today ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).slice(0,3);
@@ -630,6 +645,7 @@ function enhance(p){
     if(m){sec.id='l-'+m[1];sec.style.setProperty('--lc',cols[(+m[1]-1)%cols.length]);h.innerHTML=`<span class="n">${esc(m[1])}</span><span>${inline(esc(m[2]))}</span>`}
     h.before(sec);let n=h;const move=[];while(n&&!(n!==h&&n.tagName==='H2')){move.push(n);n=n.nextElementSibling}move.forEach(x=>sec.appendChild(x));
     if(m){shapeLesson(sec);foldLesson(sec)}
+    if(m&&m[1]==='3'&&p.book)sec.insertAdjacentHTML('afterend',`<aside class="midbuy"><div><b>Enjoying these lessons?</b><span>The full book has the stories and detail behind every idea.</span></div>${buy(p.book,'See it on Amazon')}</aside>`);
     if(cls==='take'&&p.book)sec.insertAdjacentHTML('beforeend',buy(p.book,'Read the full book'));
     if(cls==='try')tryBox(sec,p);
   });
