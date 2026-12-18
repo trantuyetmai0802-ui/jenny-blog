@@ -207,6 +207,17 @@ export async function onRequest({ request: req, env, params }) {
       }
     }
 
+    /* ---------- email list sign-up ---------- */
+    if (res === "subscribe" && m === "POST") {
+      const b = await req.json().catch(() => ({}));
+      if (b.website) return json({ ok: true }); // honeypot
+      const email = String(b.email || "").trim().toLowerCase().slice(0, 120);
+      if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email)) return json({ error: "invalid" }, 400);
+      await (await db(env)).prepare("INSERT OR IGNORE INTO subscribers (email, joined, post, country) VALUES (?, ?, ?, ?)")
+        .bind(email, Date.now(), POST_ID.test(b.post || "") ? b.post : "", String(req.cf?.country || "").slice(0, 2)).run();
+      return json({ ok: true });
+    }
+
     /* ---------- everything below is for the admin ---------- */
     if (!configured(env)) return json({ error: "not configured" }, 503);
     if (!user) return json({ error: "expired" }, 401);
@@ -243,6 +254,13 @@ export async function onRequest({ request: req, env, params }) {
     }
 
     if (res === "stats" && m === "GET") return json(await stats(env, Number(url.searchParams.get("days")) || 30));
+    if (res === "subscribers" && m === "GET") {
+      const { results } = await (await db(env)).prepare("SELECT email, joined, post, country FROM subscribers ORDER BY joined DESC LIMIT 50000").all();
+      if (url.searchParams.get("format") !== "csv") return json({ count: results.length });
+      const q = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+      const csv = "email,joined,from_post,country\n" + results.map((r) => [r.email, new Date(r.joined).toISOString().slice(0, 10), r.post, r.country].map(q).join(",")).join("\n");
+      return new Response(csv, { headers: { "content-type": "text/csv; charset=utf-8", "content-disposition": 'attachment; filename="5booklessons-subscribers.csv"' } });
+    }
     if (res === "readers" && m === "GET") {
       const { results } = await (await db(env)).prepare(
         "SELECT u.email, u.name, u.joined, u.seen, COALESCE(SUM(json_extract(p.items, '$.past') + json_array_length(json_extract(p.items, '$.done'))), 0) AS actions, COUNT(p.post) AS books " +
