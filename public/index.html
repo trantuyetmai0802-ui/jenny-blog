@@ -175,7 +175,7 @@ details.dc summary{cursor:pointer}
 
 <style>
 .post{max-width:760px;margin:-120px auto 72px;padding:clamp(28px,5vw,56px);border-radius:6px;position:relative;z-index:2}
-@media(min-width:1100px){.post{max-width:1000px;padding:56px 64px}.post .prose{font-size:19px}.bh .chal{max-width:600px}}
+@media(min-width:1024px){.post{max-width:1000px;padding:56px 64px}.post .prose{font-size:19px}.bh .chal{max-width:600px}}
 @media(min-width:1400px){.post{max-width:1080px;padding:60px 72px}}
 .post h1{font:800 clamp(34px,5.5vw,56px)/1.02 "Be Vietnam Pro",sans-serif;margin:4px 0 14px;text-wrap:balance}
 .prose{font:18px/1.8 "Be Vietnam Pro",sans-serif}
@@ -296,6 +296,7 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .bh .facts span+span::before{content:"·";margin:0 8px}
 .prose .lcard blockquote{background:#eef0f6;color:#1c2240}.prose .lcard blockquote::before{color:#3d5a95;opacity:1}
 .prose .lcard .lmore{background:#eef0f6}
+@media(min-width:1024px){.prose .lcard .ldet{max-height:none!important;overflow:visible}.prose .lcard .ldet::after{display:none}.prose .lcard .lmore{display:none!important}}
 @media (max-width:600px){.bh .by{font-size:18px!important}}
 .prose .who,.prose .take{margin:26px 0;padding:22px 24px 10px;border-radius:12px;border:2px dashed var(--lc,#5b7458)}
 .prose .who h2::before{content:"👤 ";}.prose .take h2::before{content:"✺ ";color:#d6a93a}
