@@ -1100,7 +1100,10 @@ const _route=route;route=function(){_route();setTimeout(()=>{track.view();if(!bo
 loadWeekly();
 (async()=>{
   try{const cf=await api('config');CLIENT=cf.clientId;st.amazonTag=cf.amazonTag||'';st.api=true}catch(e){st.api=false}
-  if(!st.api){const L=local();st.posts=sortP(Object.values(L.posts));st.drafts=sortP(Object.values(L.drafts));if(L.site)st.site=L.site;
+  if(!st.api){
+    // No server answer (e.g. a crawler that may not call /api): show the published book posts from the static file.
+    if(location.hostname!=='localhost'){try{const r=await fetch('/books/posts.json');if(r.ok){const now=Date.now();st.posts=sortP((await r.json()).filter(p=>!(Number(p.date)>now)));st.loaded=true;lastView='';refresh();return}}catch(e){}}
+    const L=local();st.posts=sortP(Object.values(L.posts));st.drafts=sortP(Object.values(L.drafts));if(L.site)st.site=L.site;
     st.edit=true;st.loaded=true;note('Preview mode: no server found, posts are saved in this browser only.');lastView='';refresh();return}
   try{setUser(await api('me'))}catch(e){}
   try{await reload()}catch(e){st.loaded=true;note('Couldn’t load posts.');lastView='';refresh()}
