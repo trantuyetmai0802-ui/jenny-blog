@@ -11,7 +11,7 @@
 <meta property="og:description" content="One book a week, one lesson a day. Read, speak and practise English with women around the world.">
 <meta property="og:image" content="https://5booklessons.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Lora:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--night:#1a2440;--night2:#253256;--sky:#3d5a95;--gold:#dcb64e;--olive:#5b7458;--red:#b8553f;--paper:#f6f0e0;--ink:#1c2240;--soft:#5c5a6e;--line:rgba(28,34,64,.14);--green:#3f7a52}
 *{box-sizing:border-box}
@@ -124,6 +124,56 @@ details.nw{margin-top:14px;background:#fff;border:1px solid var(--line);border-r
 .dq .cm{margin:0 0 12px}.dq .cm li{background:#f6f7fb}
 @media (max-width:700px){.dq .body{padding:0 12px 12px}.dq .rc{display:none}}
 
+/* type scale: calmer sizes, more variety */
+body{font-size:15.5px}
+.hero h1{font-size:28px;letter-spacing:-.01em}.hero .by{font-family:Lora,serif;font-style:italic;font-size:16px}.hero .one{font-size:15px;font-weight:300}
+.card h2{font-size:24px;letter-spacing:-.01em;font-weight:800}
+.step h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:#2b3357}
+.step h3 .n{width:24px;height:24px;font-size:12px;letter-spacing:0}
+.intro{font-family:Lora,serif;font-style:italic;font-size:17.5px;line-height:1.6;color:#2b2f45}
+.read{font-size:16.5px;line-height:1.85}
+.ra-ti b{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800}.ra-ti small{font-size:12.5px}
+.v b{font-size:15.5px}.v p{font-size:13.5px}.v .ex{font-family:Lora,serif;font-size:14px}
+.hint{font-size:13px}
+@media (max-width:700px){.read{font-size:16px;line-height:1.8}.card h2{font-size:21px}.intro{font-size:16.5px}.hero h1{font-size:24px}}
+/* subtle buy link in the hero */
+.hbuy{display:inline-flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px;font-weight:500;color:#f3ead2;text-decoration:none;border-bottom:1px solid rgba(220,182,78,.55);padding-bottom:1px;opacity:.9}
+.hbuy:hover{opacity:1;color:var(--gold)}.hbuy svg{width:14px;height:14px}
+/* today's challenge */
+.prac .pk{font-size:12px}.prac h4{margin:4px 0 2px;font-size:21px;font-weight:800;color:#fff}
+.prac .ps{margin:0 0 12px;font-size:14px;color:#d9f5df}.prac .tip{font-family:Lora,serif;font-style:italic;font-size:15px;color:#eafbe9;margin:0 0 12px;border-left:3px solid #ffd34d;padding-left:10px}
+.tl{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.tl li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.96);color:var(--ink);border-radius:12px;padding:11px 14px;cursor:pointer;font-size:15px;line-height:1.5;transition:background .15s}
+.tl li::before{content:'';flex:none;width:22px;height:22px;margin-top:1px;border-radius:7px;border:2px solid #3f8a57;background:#fff}
+.tl li.done{background:#d9f0de}.tl li.done span{text-decoration:line-through;text-decoration-color:rgba(63,138,87,.6);color:#4a5a4d}
+.tl li.done::before{background:#3f8a57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.tl li:focus-visible{outline:3px solid #ffd34d}
+.tbar2{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:13.5px;color:#eafbe9}.tbar2 i{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden}.tbar2 i b{display:block;height:100%;background:#ffd34d;transition:width .3s}
+.tsync{font-size:12.5px;color:#d9f5df}.tsync button{font:inherit;background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;padding:0}
+.tdone{background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:14.5px}
+.prac .btn.big{font-size:15px;padding:10px 18px}
+/* discuss, one shared box */
+.disc>h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:#2b3357}
+.dqs{list-style:none;margin:12px 0 16px;padding:0;display:grid;gap:6px;counter-reset:q}
+.dqs li{counter-increment:q;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.5;padding:9px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);cursor:pointer}
+.dqs li::before{content:'Q' counter(q);flex:none;font-size:11.5px;font-weight:800;color:var(--sky);background:#eef1f8;border-radius:99px;padding:2px 7px;margin-top:2px}
+.dqs li:hover{border-color:var(--sky)}.dqs li.on{border-color:var(--sky);background:#f2f5fc;box-shadow:inset 3px 0 0 var(--sky)}
+.dbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.dbox .who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:var(--soft)}
+.dbox .who input{flex:1 1 220px}.dbox .who img{width:26px;height:26px;border-radius:50%}
+.dbox .who .or{font-size:12.5px}.dbox .who button.lk{font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px;cursor:pointer;color:var(--ink);display:inline-flex;gap:6px;align-items:center}
+.qsel{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--soft)}
+.qsel button{font:inherit;font-size:12.5px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:99px;padding:2px 10px;cursor:pointer;color:var(--sky)}.qsel button.on{background:var(--sky);color:#fff;border-color:var(--sky)}
+.ans{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.ans li{display:flex;gap:10px;background:#fff;border-radius:12px;padding:11px 14px;border:1px solid var(--line)}
+.ans .av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;object-fit:cover}
+.ans .hd{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.ans .hd b{font-size:14px}.ans .hd small{font-size:11.5px;color:var(--soft)}
+.ans .qt{font-size:12px;font-weight:600;color:var(--sky);margin-top:1px}.ans .qt em{font-family:Lora,serif;font-weight:400;color:var(--soft)}
+.ans p{margin:4px 0 0;font-size:15px;line-height:1.55;white-space:pre-wrap}
+.acount{font-size:12.5px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin-top:18px}
+.top nav button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px;background:none;color:#f3ead2;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.top nav button img{width:20px;height:20px;border-radius:50%}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.6);display:grid;place-items:center;z-index:30;padding:18px}.modal>div{background:var(--paper);border-radius:16px;padding:22px;max-width:420px;width:100%}.modal h3{margin:0 0 8px}
+
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
 .hint{font-size:13.5px;color:var(--soft);margin:6px 0 0}
 .vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
@@ -172,7 +222,7 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
 </style>
 </head>
 <body>
-<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a></nav></header>
+<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a><button type="button" id="authB">Sign in</button></nav></header>
 <div class="wrap">
   <section class="hero" id="hero"></section>
   <div class="days" id="days" role="tablist" aria-label="Days of the week"></div>
@@ -188,6 +238,7 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
   </div>
 </div>
 <div class="wrap" id="sheet"></div>
+<div id="modal"></div>
 <footer>5 Lessons Book Club · <a href="/">5booklessons.com</a> · <a href="/privacy">Privacy</a><br>As an Amazon Associate I earn from qualifying purchases.</footer>
 <script>
 (()=>{
@@ -223,9 +274,75 @@ async function record(btn,audio,done){
     rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());audio.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));audio.hidden=false;btn.textContent='🎙 Record again';done&&done()};
     rec.start();btn.textContent='■ Stop recording'}catch(e){btn.textContent='🎙 Microphone not available';done&&done()}}
 
+
+/* ---------- account (same sign-in as the main site) ---------- */
+let ME=null,PROG={},CLIENT=null,POST=null;
+async function loadMe(){try{const r=await fetch('/api/me',{credentials:'same-origin'});if(r.ok){const j=await r.json();ME=j.user||null;PROG=j.progress||{}}}catch(e){}paintAuth()}
+function paintAuth(){const b=$('#authB');if(!b)return;b.innerHTML=ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}${esc((ME.name||'').split(' ')[0]||'Me')}`:'Sign in';b.title=ME?'Signed in as '+(ME.name||ME.email):'Sign in with Google'}
+function loadGIS(){return new Promise((ok,no)=>{if(window.google?.accounts?.id)return ok();const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+async function signIn(){const m=$('#modal');
+  m.innerHTML=`<div class="modal"><div><h3>Sign in</h3><p class="hint" style="font-size:14px">Use your Google account. Your name shows on your answers, and the actions you tick are saved on every device. <a href="/privacy">Privacy</a></p><div id="gbtn" style="min-height:44px;margin:12px 0"></div><p id="le" class="hint" style="color:var(--red)"></p><button class="btn ghost" type="button" id="cn">Cancel</button></div></div>`;
+  $('#cn').onclick=()=>m.innerHTML='';
+  if(!CLIENT){$('#le').textContent='Sign-in works on 5booklessons.com.';return}
+  try{await loadGIS()}catch(e){$('#le').textContent='Could not load Google sign-in.';return}
+  google.accounts.id.initialize({client_id:CLIENT,callback:async r=>{try{const res=await fetch('/api/login',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({credential:r.credential,progress:localProg()})});
+    if(!res.ok){$('#le').textContent='Sign-in failed, please try again.';return}const j=await res.json();ME=j.user;PROG=j.progress||{};try{localStorage.removeItem(PK)}catch(x){}m.innerHTML='';paintAuth();render()}catch(x){$('#le').textContent='Cannot reach the server.'}}});
+  google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'signin_with'})}
+async function signOut(){try{await fetch('/api/logout',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:'{}'})}catch(e){}ME=null;PROG={};paintAuth();render()}
+document.addEventListener('click',e=>{if(e.target.closest('#authB')){ME?(confirm('Sign out?')&&signOut()):signIn()}if(e.target.closest('.sgn')){e.preventDefault();signIn()}});
+
+/* ---------- today's challenge: the same ticks as the book page ---------- */
+const PK='blog-try-v2';
+const today=()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const localProg=()=>{try{return JSON.parse(localStorage.getItem(PK)||'{}')||{}}catch(e){return{}}};
+const getProg=id=>{const o=(ME?PROG:localProg())[id];return o&&typeof o==='object'?{r:o.r|0,done:Array.isArray(o.done)?o.done:[],at:o.at||'',past:o.past|0}:{r:0,done:[],at:'',past:0}};
+function setProg(id,v){if(ME){PROG[id]=v;fetch('/api/progress/'+encodeURIComponent(id),{method:'PUT',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify(v)}).catch(()=>{})}
+  else{const o=localProg();o[id]=v;try{localStorage.setItem(PK,JSON.stringify(o))}catch(e){}}}
+const curProg=id=>{let o=getProg(id);if(o.at&&o.at<today()){o={r:o.r+1,done:[],at:'',past:o.past+o.done.length};setProg(id,o)}return o};
+const tryItems=b=>{const m=String(b||'').match(/(?:^|\n)## Try this today[^\n]*\n([\s\S]*?)(?=\n## |(?![\s\S]))/);return m?m[1].split('\n').filter(l=>/^[-*]\s/.test(l)).map(l=>l.slice(2)):[]};
+const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+async function loadPost(){if(POST)return POST;for(const u of ['/api/posts','/books/posts.json']){try{const r=await fetch(u,{credentials:'same-origin'});if(!r.ok)continue;const a=await r.json();const p=(Array.isArray(a)?a:a.posts||[]).find(x=>x.id===W.post);if(p)return POST=p}catch(e){}}return null}
+async function setItemsFor(p,r){const R=[tryItems(p.body),...(Array.isArray(p.tryMore)?p.tryMore.filter(x=>Array.isArray(x)&&x.length):[])];if(r<R.length)return R[r];
+  try{const x=await (await fetch('/api/tryset/'+encodeURIComponent(p.id)+'/'+r)).json();if(x&&Array.isArray(x.items)&&x.items.length)return x.items}catch(e){}return R[r%R.length]}
+async function challenge(){const box=$('#chal');if(!box)return;const p=await loadPost();if(!$('#chal'))return;
+  if(!p){box.innerHTML='<p class="ps">Open the book page to see today\'s actions.</p>';return}
+  let o=curProg(p.id);const items=await setItemsFor(p,o.r);if(!$('#chal'))return;
+  const draw=()=>{const n=Math.min(o.done.length,items.length),all=n>=items.length&&items.length;
+    box.innerHTML=`<div class="tbar2"><span><b>${n} of ${items.length}</b> done${o.r?` · Set ${o.r+1}`:''}</span><i><b style="width:${items.length?n/items.length*100:0}%"></b></i></div>
+    ${all?'<div class="tdone">🎉 <b>All done for today!</b> A new set of actions unlocks tomorrow.</div>':''}
+    <ul class="tl">${items.map((t,k)=>`<li role="checkbox" tabindex="0" aria-checked="${o.done.includes(k)}" class="${o.done.includes(k)?'done':''}" data-k="${k}"><span>${inl(t)}</span></li>`).join('')}</ul>`;
+    box.querySelectorAll('.tl li').forEach(li=>{const tg=()=>{const k=+li.dataset.k,v=!o.done.includes(k);o.done=v?[...new Set([...o.done,k])]:o.done.filter(x=>x!==k);o.at=o.done.length>=items.length?today():'';setProg(p.id,o);draw()};
+      li.onclick=tg;li.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tg()}}});
+    const sy=$('#tsync');if(sy)sy.innerHTML=ME?'✓ Saved to your account':'Saved on this device. <button type="button" class="sgn">Sign in</button> to keep it everywhere.'};
+  draw()}
+// coming back from the book page: show its ticks here
+addEventListener('focus',async()=>{if(!W||!$('#chal'))return;if(ME)await loadMe();challenge()});
+addEventListener('storage',e=>{if(e.key===PK&&$('#chal'))challenge()});
+
+/* ---------- discuss: question list, one shared answer box, all answers together ---------- */
+const COLS=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a4f9a','#2f7f86','#a0566f'];
+const avc=n=>COLS[[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%COLS.length];
+function discuss(d){const f=$('#pf');let qi=-1,all=[];
+  const who=()=>{$('#who').innerHTML=ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>Posting as <b>${esc(ME.name||ME.email.split('@')[0])}</b></span>`
+    :`<input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" value="${esc(localStorage.getItem('club-name')||'')}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`};who();
+  const pick=i=>{qi=i;document.querySelectorAll('.qsel button').forEach(b=>b.classList.toggle('on',+b.dataset.q===i));document.querySelectorAll('.dqs li').forEach(l=>l.classList.toggle('on',+l.dataset.q===i));f.text.placeholder=i<0?'Write your answer in English.':'Your answer to Q'+(i+1)+', in English.'};
+  document.querySelectorAll('.qsel button').forEach(b=>b.onclick=()=>pick(+b.dataset.q));
+  document.querySelectorAll('.dqs li').forEach(l=>{const go=()=>{pick(+l.dataset.q);f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.text.focus({preventScroll:true}),400)};l.onclick=go;l.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}}});
+  document.querySelectorAll('.st button').forEach(b=>b.onclick=()=>{f.text.value=(f.text.value?f.text.value+' ':'')+b.dataset.s.replace(/…$/,' ');f.text.focus()});
+  const qOf=t=>{const m=/^\[Q([1-9])\]\s*/.exec(t);return m?{q:+m[1]-1,t:t.slice(m[0].length)}:{q:-1,t}};
+  const seed=(d.seed||[]).map(c=>({name:c.name,date:Date.parse(c.date+'T09:00:00'),q:c.q-1,t:c.text,ex:1}));
+  const paint=()=>{const L=[...all.map(c=>({...c,...qOf(c.text)})).sort((a,b)=>b.date-a.date),...seed];
+    $('#acount').textContent=L.length?L.length+' answers':'';
+    $('#ans').innerHTML=L.length?L.map(c=>`<li>${c.pic?`<img class="av" src="${esc(c.pic)}" alt="" referrerpolicy="no-referrer">`:`<span class="av" style="background:${avc(c.name)}">${esc((c.name.trim()[0]||'?').toUpperCase())}</span>`}<div><div class="hd"><b>${esc(c.name)}</b><small>${c.ex?'example answer':new Date(c.date).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</small></div>${c.q>=0&&d.questions[c.q]?`<div class="qt">Q${c.q+1} · <em>${esc(d.questions[c.q])}</em></div>`:''}<p>${esc(c.t)}</p></div></li>`).join(''):'<li class="hint">Be the first to share today.</li>'};
+  const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=(await r.json()).filter(c=>!c.parent)}catch(e){all=[]}paint()};load();
+  f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const nm=ME?'':(f.name?.value||'').trim(),t=f.text.value.trim();
+    if(!ME&&!nm){$('#pmsg').textContent='Please add your name and country, or sign in.';f.name.focus();return}
+    const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
+    try{await postComment(cid(d),nm||'Reader',(qi>=0?'[Q'+(qi+1)+'] ':'')+t);if(nm)localStorage.setItem('club-name',nm);f.text.value='';$('#pmsg').innerHTML='<span class="ok">Shared. Thank you!</span>';await load()}catch(err){$('#pmsg').textContent=err.message}b.disabled=false}}
+
 /* ---------- views ---------- */
 function hero(){const d0=new Date(W.start+'T00:00:00');const before=new Date()<d0;
-  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}One lesson a day · watch, read aloud, learn new words, practise, discuss</span></div>`}
+  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><a class="hbuy" href="${esc(amz())}" target="_blank" rel="sponsored noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>Get the full book</a><br><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}One lesson a day · watch, read aloud, learn new words, practise, discuss</span></div>`}
 function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.label||'Lesson '+d.n}</small></button>`).join('');
   $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
 function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
@@ -263,15 +380,23 @@ function lessonView(d){
   <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="meta" style="margin:0">Reading the book too? Today's chapters: ${esc(d.chapters)}</p></div>
   <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">${d.video?esc(d.video.len):''}</span></h3>${d.video?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(d.video.yt)}?rel=0" title="${esc(d.video.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="hint">${esc(d.video.title)} · ${esc(d.video.by)}. Turn on English subtitles (CC) if it helps.</p>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
   <div class="step">${readBox(d)}</div>
-  <section class="prac" id="prac"><div class="pk">✅ Step 4 · Practise today</div><p class="pt">${bold(d.try)}</p><div class="row" style="margin:0"><a class="btn big" href="/book/${esc(W.post)}?try=1">Open today's challenge →</a><span class="ph">Tick it off on the book page and keep your streak.</span></div></section>
+  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it. Your ticks are the same as on the book page.</p>
+   <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
+   <div id="chal"><p class="ps">Loading today's actions…</p></div>
+   <div class="row" style="margin:0"><a class="btn big" href="/book/${esc(W.post)}?try=1">Open the book page →</a><span class="tsync" id="tsync"></span></div></section>
   ${d.circle?circleBox(d.circle):''}
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
   <div class="buy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">📖 Get the full book →</a></div>
-  <section class="disc" id="talk"><h3>💬 Step 5 · Discuss</h3><p class="hint" style="font-size:14.5px">Choose a question, say your answer out loud first (30–60 seconds), then write it in English. Simple is perfect.</p>
-  <div class="dql" id="dql">${d.questions.map((q,i)=>`<div class="dq" id="dq${i}"><button type="button" data-q="${i}" aria-expanded="false"><span class="qn">Q${i+1}</span><span class="qt">${esc(q)}</span><span class="rc" id="rc${i}"></span><span class="go">Reply →</span></button><div class="body"><ul class="cm" id="cm${i}"></ul><div class="slot-f"></div></div></div>`).join('')}</div>
-  <form class="post" id="pf" hidden><div class="st">${d.starters.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div><input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" required><textarea name="text" placeholder="Write your answer in English." required maxlength="1400"></textarea><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Reply</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
+  <section class="disc" id="talk"><h3>💬 Step 5 · Discuss</h3><p class="hint" style="font-size:14px;margin-top:4px">Pick a question, say your answer out loud first (30–60 seconds), then write it in English. Simple is perfect.</p>
+  <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
+  <form class="dbox post" id="pf"><div class="who" id="who"></div>
+   <div class="qsel">Answering: ${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1" class="on">Any</button></div>
+   <textarea name="text" placeholder="Write your answer in English." required maxlength="1400"></textarea>
+   <div class="st">${d.starters.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Share my answer</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
+  <div class="acount" id="acount"></div><ul class="ans" id="ans"><li class="hint">Loading…</li></ul>
   <p class="hint">Kind words only, and no correcting others unless they ask.</p></section></article>
-  <a class="fab" id="fab" href="#prac" hidden>✅ Today's practice</a>`}
+  <a class="fab" id="fab" href="#prac" hidden>✅ Today's challenge</a>`}
 
 function wire(d){
   $('#done').onclick=()=>{S.done[d.day]=true;save();tabs();meCard();$('#done').textContent='✓ Done for today';const n=W.days.filter(x=>S.done[x.day]).length;const nx=W.days[cur+1];$('#done').insertAdjacentHTML('afterend',`<span class="ok">Great job! ${n} of 7 days.${nx?' Come back tomorrow for '+esc(nx.title)+'.':' You finished the week!'}</span>`)};
@@ -308,22 +433,7 @@ function wire(d){
   document.querySelectorAll('#read .vw').forEach(w=>w.onclick=()=>{const nw=$('#nw');nw.open=true;const c=$('#v'+w.dataset.k);c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('fl');setTimeout(()=>c.classList.remove('fl'),1600)});
   const fab=$('#fab'),pr=$('#prac');if(fab&&pr&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{fab.hidden=e.isIntersecting||e.boundingClientRect.top<0}),{threshold:.2});io.observe(pr);fab.onclick=e=>{e.preventDefault();pr.scrollIntoView({behavior:'smooth',block:'center'})}}
   if(d.circle)votes(d);
-  /* discuss: pick a question, the form opens under it; replies are stored as "[Q2] text" */
-  const f=$('#pf');const nm=localStorage.getItem('club-name');if(nm)f.name.value=nm;let qi=-1,all=[];
-  document.querySelectorAll('.st button').forEach(b=>b.onclick=()=>{f.text.value=(f.text.value?f.text.value+' ':'')+b.dataset.s.replace(/…$/,' ');f.text.focus()});
-  const qOf=c=>{const m=/^\[Q([1-9])\]\s*/.exec(c.text);return m?{q:+m[1]-1,t:c.text.slice(m[0].length)}:{q:-1,t:c.text}};
-  const seed=(d.seed||[]).map(c=>({name:c.name,date:c.date+'T09:00:00',q:c.q-1,t:c.text,ex:1}));
-  const paintC=()=>d.questions.forEach((_,i)=>{const L=[...seed,...all.map(c=>({...c,...qOf(c)}))].filter(c=>c.q===i);
-    $('#rc'+i).innerHTML=L.length?`<b>${L.length}</b> ${L.length===1?'reply':'replies'}`:'';
-    $('#cm'+i).innerHTML=L.length?L.map(c=>`<li><b>${esc(c.name)}</b><small>${c.ex?'example answer':new Date(c.date).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</small><p>${esc(c.t)}</p></li>`).join(''):'<li class="hint">No replies yet. Be the first!</li>'});
-  const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=(await r.json()).filter(c=>!c.parent)}catch(e){all=[]}paintC()};load();
-  document.querySelectorAll('.dq>button').forEach(b=>b.onclick=()=>{const i=+b.dataset.q,box=$('#dq'+i),open=!box.classList.contains('open');
-    document.querySelectorAll('.dq').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});
-    if(!open){qi=-1;f.hidden=true;return}
-    qi=i;box.classList.add('open');b.setAttribute('aria-expanded','true');box.querySelector('.slot-f').appendChild(f);f.hidden=false;$('#pmsg').textContent='';
-    f.text.placeholder='Your answer to Q'+(i+1)+', in English.';setTimeout(()=>f.text.focus({preventScroll:true}),50)});
-  f.onsubmit=async e=>{e.preventDefault();if(f.website.value||qi<0)return;const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
-    try{await postComment(cid(d),f.name.value.trim(),'[Q'+(qi+1)+'] '+f.text.value.trim());localStorage.setItem('club-name',f.name.value.trim());f.text.value='';$('#pmsg').innerHTML='<span class="ok">Shared. Thank you!</span>';await load()}catch(err){$('#pmsg').textContent=err.message}b.disabled=false}
+  challenge();discuss(d);
 }
 async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[];try{const r=await fetch('/api/comments/'+id);if(r.ok)list=await r.json()}catch(e){}
   const mine=localStorage.getItem(id);
@@ -344,7 +454,7 @@ fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(w=>{W=w;
   const start=new Date(W.start+'T00:00:00'),now=new Date(),i=Math.floor((now-start)/864e5);
   const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
   cur=hi>=0?hi:Math.min(6,Math.max(0,i));
-  hero();meCard();sheet();render();fetch('/api/config').then(r=>r.json()).then(c=>{if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
+  hero();meCard();sheet();loadMe().then(render);fetch('/api/config').then(r=>r.json()).then(c=>{CLIENT=c&&c.clientId||null;if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a,.hbuy').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
 })();
 </script>
 </body>
