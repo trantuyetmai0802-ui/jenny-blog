@@ -72,6 +72,44 @@
     "Today I tried…",
     "The idea that stayed with me is…",
     "One thing I'll change is…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "Reading English. I will read just one page every night before bed. One page is so small that I can't say no.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 1,
+     "name": "Maria, Brazil",
+     "text": "Walking. Today I walked 10 minutes after lunch. Tomorrow I will try 11 minutes!",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 2,
+     "name": "Aisha, Nigeria",
+     "text": "Yes, the gym. I went for three weeks and my body looked the same, so I stopped. Now I understand I was on the plateau.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 3,
+     "name": "Yuki, Japan",
+     "text": "Checking my phone in bed. Five minutes every night feels harmless, but it is more than 30 hours a year.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 4,
+     "name": "Sofia, Italy",
+     "text": "My English speaking. I study a lot but I still feel shy. Maybe I am close to the melting point.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 5,
+     "name": "Priya, India",
+     "text": "Honestly, a little tired and a little bored. This question made me want to change one small thing this week.",
+     "date": "2027-01-04"
+    }
    ]
   },
   {
@@ -138,6 +176,38 @@
     "My goal is… and my system is…",
     "Every day I will…",
     "I used to focus on…, now I…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Hana, South Korea",
+     "text": "My goal is to pass IELTS. My system: 20 minutes of listening every morning on the bus.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "I lost 5 kilos for my wedding, then I gained them back. I had a goal, but no system after the day.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 3,
+     "name": "Fatima, Morocco",
+     "text": "Yes! I'll be happy when I have a bigger house. But my small house is already full of good people.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 4,
+     "name": "Linh, Vietnam",
+     "text": "I make tea at 6 a.m. and write three lines in my journal. It works because it is so easy.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 5,
+     "name": "Carmen, Mexico",
+     "text": "Goal: speak better English. System: I read today's lesson out loud after I wash the dishes.",
+     "date": "2027-01-05"
+    }
    ]
   },
   {
@@ -204,6 +274,44 @@
     "I am the kind of person who…",
     "Today I cast a vote for…",
     "I want to become someone who…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Grace, Philippines",
+     "text": "I am the kind of person who finishes what she starts.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 1,
+     "name": "Nadia, Ukraine",
+     "text": "I am the kind of person who speaks English every day, even with mistakes.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 2,
+     "name": "Mei, China",
+     "text": "\"I'm not a smoker\" sounds like me. When it is part of who you are, you don't need to fight every day.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 3,
+     "name": "Ana, Spain",
+     "text": "I put on my running shoes and walked around the block. Small, but it was a vote for \"I am an active person\".",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 4,
+     "name": "Thu, Vietnam",
+     "text": "\"I am bad at English.\" I said this for ten years. I want to let it go.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 5,
+     "name": "Olivia, Canada",
+     "text": "Because one vote doesn't decide the election. You only need more good votes than bad ones.",
+     "date": "2027-01-06"
+    }
    ]
   },
   {
@@ -270,6 +378,38 @@
     "The law I forget most is…",
     "To make it easier, I will…",
     "My habit tracker today shows…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Sara, Egypt",
+     "text": "Make it attractive. I always choose habits I don't enjoy, then I quit.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 2,
+     "name": "Huong, Vietnam",
+     "text": "I left my English notebook open on the kitchen table. I see it every morning with my coffee.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 3,
+     "name": "Julia, Poland",
+     "text": "I only listen to my favourite podcast while I clean the house. Now I almost want to clean!",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 4,
+     "name": "Rina, Indonesia",
+     "text": "Yoga for 30 minutes becomes: roll out the mat and do one stretch.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 5,
+     "name": "Chloe, France",
+     "text": "Online shopping. I deleted the app and logged out on my laptop. Now it takes too many steps.",
+     "date": "2027-01-07"
+    }
    ]
   },
   {
@@ -336,6 +476,38 @@
     "In my home, I moved…",
     "My new cue is…",
     "Without willpower, I…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Leila, Iran",
+     "text": "The kitchen at night. The snacks are right in front of me.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 2,
+     "name": "Mai, Vietnam",
+     "text": "I moved the fruit bowl to the middle of the table and put the cookies in a high cupboard.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 3,
+     "name": "Elena, Romania",
+     "text": "I agree. My friend who never eats sweets simply doesn't keep any at home. It's not magic.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 4,
+     "name": "Amara, Kenya",
+     "text": "The bed and my phone. I go to bed early but then I scroll for an hour.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 5,
+     "name": "Nora, Turkey",
+     "text": "I charge my phone in the living room now, not next to my bed. I slept better two nights in a row.",
+     "date": "2027-01-08"
+    }
    ]
   },
   {
@@ -403,6 +575,38 @@
     "The two-minute version of my habit is…",
     "Tonight I will set out…",
     "On hard days I can still…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Isabel, Argentina",
+     "text": "\"Write every day for one hour.\" I lasted four days.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 2,
+     "name": "Kim, Vietnam",
+     "text": "Learn English becomes: read one sentence out loud. Today I read the whole paragraph!",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 3,
+     "name": "Zara, Pakistan",
+     "text": "Yes. On bad days showing up is the win. Being good comes later.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 4,
+     "name": "Ngoc, Vietnam",
+     "text": "Open this club page and press Listen. After that, it is easy to continue.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 5,
+     "name": "Hannah, USA",
+     "text": "Put on my walking shoes. Most days I end up walking anyway.",
+     "date": "2027-01-09"
+    }
    ]
   },
   {
@@ -501,7 +705,45 @@
      "The 7 Habits of Highly Effective People",
      "Deep Work"
     ]
-   }
+   },
+   "seed": [
+    {
+     "q": 1,
+     "name": "Lucia, Peru",
+     "text": "Making coffee. I do it every single morning without thinking.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 2,
+     "name": "Trang, Vietnam",
+     "text": "After I pour my morning coffee, I will read one new English word out loud.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 3,
+     "name": "Ines, Portugal",
+     "text": "I missed my run on Wednesday because of the rain. On Thursday I ran anyway, slowly.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 4,
+     "name": "Ayumi, Japan",
+     "text": "Missing twice is the start of a new habit, the habit of not doing it.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 5,
+     "name": "Bich, Vietnam",
+     "text": "Environment beats willpower. I already moved my phone out of the bedroom.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 5,
+     "name": "Rosa, Colombia",
+     "text": "1% better every day. I will keep reading out loud with this club.",
+     "date": "2027-01-10"
+    }
+   ]
   }
  ]
 }
