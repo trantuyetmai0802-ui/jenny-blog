@@ -15,7 +15,12 @@
    "title": "Get 1% better, then let time do the work",
    "intro": "Today is about patience. You'll see why a change of just 1% a day looks like nothing at first, and why it becomes huge with time. Watch the video, then read the lesson aloud.",
    "text": "Imagine you get just one percent better every day. On a single day, nobody would notice. That is exactly why most people give up. But small gains don't add, they multiply. After a year of tiny improvements, you are not a little better. You are many times better. James Clear calls this the power of compounding, and it works for money, knowledge and habits.\n\nIt also works in the other direction. One fast-food lunch or one late night seems harmless. Repeated every day, small bad choices quietly compound into big problems.\n\nHere is the hard part. Results often lag behind effort. You can work for weeks and see nothing, as if the work were wasted. Clear calls this the plateau of latent potential. Think of an ice cube in a cold room. You warm the room one degree at a time, and nothing happens, until one more degree makes it melt. The earlier work was not wasted. It was being stored.\n\nSo don't judge yourself by today's results. Look at your trajectory, the direction your daily habits are taking you.",
-   "video": "/club/video/atomic-habits-1.mp4",
+   "video": {
+    "yt": "U_nzqnXWvSo",
+    "title": "Atomic Habits: How to Get 1% Better Every Day",
+    "by": "James Clear · APB Speakers",
+    "len": "8:04"
+   },
    "chapters": "Ch. 1 (first half)",
    "try": "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
    "vocab": [
@@ -50,17 +55,19 @@
      "example": "Results often lag behind effort."
     },
     {
-     "word": "remarkable",
-     "ipa": "/rɪˈmɑːr.kə.bəl/",
-     "meaning": "unusual and worth noticing",
-     "example": "After a year, the difference is remarkable."
+     "word": "harmless",
+     "ipa": "/ˈhɑːrm.ləs/",
+     "meaning": "not able to cause any damage or problems",
+     "example": "One fast-food lunch seems harmless."
     }
    ],
-   "questions": {
-    "new": "Which small habit would you like to get 1% better at?",
-    "reading": "Why do small gains feel meaningless at first?",
-    "read": "Where have you seen the plateau of latent potential in your own life?"
-   },
+   "questions": [
+    "Which small habit would you like to get 1% better at, starting today?",
+    "Have you ever given up on something because you couldn't see results? What happened?",
+    "What is one small bad habit that could quietly compound in your life?",
+    "The ice cube melts at one more degree. Where in your life might you be close to that point?",
+    "If you keep living exactly like today, where will you be in one year?"
+   ],
    "starters": [
     "Today I tried…",
     "The idea that stayed with me is…",
@@ -74,7 +81,12 @@
    "title": "Fix the system, not the goal",
    "intro": "Today we look at goals. Everyone has them, so why do some people succeed and others don't? James Clear says the answer is the system behind the goal.",
    "text": "Think of any competition. Every athlete wants to win. Every person in a job interview wants the job. If winners and losers have the same goals, then goals can't be what makes the difference. The difference is the system: the small, daily processes that lead to results.\n\nGoals have other hidden problems. Reaching a goal only changes your life for a moment. You clean a messy room once, but if the habits that made it messy stay the same, the mess comes back. Goals can also make you unhappy, because you tell yourself, \"I'll be happy when I reach it.\" And when you finally reach it, many people stop, and slowly slide back.\n\nA system keeps working after the finish line. Clear's advice is simple. Use goals to choose a direction, but put your energy into your routines. Instead of \"I want to read twenty books this year,\" build a system: \"I read ten pages after dinner every night.\"\n\nIf your results disappoint you, don't raise the target. Look at the process that creates the results, and fix that.",
-   "video": null,
+   "video": {
+    "yt": "QXd6jeDElWM",
+    "title": "Forget About Setting Goals. Focus on This Instead",
+    "by": "James Clear · EntreLeadership",
+    "len": "4:17"
+   },
    "chapters": "Ch. 1 (second half)",
    "try": "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
    "vocab": [
@@ -103,10 +115,10 @@
      "example": "Put your energy into your routines."
     },
     {
-     "word": "achieve",
-     "ipa": "/əˈtʃiːv/",
-     "meaning": "to succeed in reaching something",
-     "example": "Many people stop after they achieve their goal."
+     "word": "disappoint",
+     "ipa": "/ˌdɪs.əˈpɔɪnt/",
+     "meaning": "to make you sad because something is not as good as you hoped",
+     "example": "If your results disappoint you, fix the process."
     },
     {
      "word": "slide back",
@@ -115,11 +127,13 @@
      "example": "Some people slowly slide back to old habits."
     }
    ],
-   "questions": {
-    "new": "Which of your goals really needs a system?",
-    "reading": "What is one goal in the chapter that a system would fix?",
-    "read": "Systems vs goals: did this change how you plan your year?"
-   },
+   "questions": [
+    "What is one goal you have right now? What system could support it?",
+    "Have you ever reached a goal and then slid back? Why do you think it happened?",
+    "\"I'll be happy when…\" Do you ever think like this? Give an example.",
+    "Describe one routine you already have that works well for you.",
+    "Change one of your goals into a daily system, like \"I read ten pages after dinner\"."
+   ],
    "starters": [
     "My goal is… and my system is…",
     "Every day I will…",
@@ -133,7 +147,12 @@
    "title": "Change your identity, and behaviour follows",
    "intro": "Today goes deeper: who do you believe you are? You'll learn why habits stick best when they match your identity, and how every small action is a vote for the person you want to be.",
    "text": "Most people try to change their habits by focusing on what they want to achieve, like losing ten kilos. Some focus on what they want to do, like going to the gym. James Clear suggests a deeper layer: who you want to become.\n\nCompare two people who are offered a cigarette. The first says, \"No thanks, I'm trying to quit.\" The second says, \"No thanks, I'm not a smoker.\" The second person has changed something deeper. She is not fighting herself. She is simply acting in character.\n\nEvery action you take is like casting a vote for the type of person you want to be. Read one page, and you cast a vote for \"I am a reader.\" Do one push-up, and you vote for \"I am someone who exercises.\" You don't need every vote. You only need a majority. So a missed day doesn't erase your progress.\n\nThis is why identity makes habits last. When a habit matches your self-image, you don't need much motivation. You are just proving to yourself who you already are.\n\nStart with one question: who is the type of person who would get the result I want?",
-   "video": null,
+   "video": {
+    "yt": "9tOjN8qp3R8",
+    "title": "How to Become Your Ideal Self",
+    "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
+    "len": "9:41"
+   },
    "chapters": "Ch. 2",
    "try": "**Write one identity sentence**: \"I am the kind of person who…\"",
    "vocab": [
@@ -144,10 +163,10 @@
      "example": "Lasting change starts with identity."
     },
     {
-     "word": "outcome",
-     "ipa": "/ˈaʊt.kʌm/",
-     "meaning": "the result of an action",
-     "example": "Losing ten kilos is an outcome."
+     "word": "erase",
+     "ipa": "/ɪˈreɪs/",
+     "meaning": "to remove something completely",
+     "example": "A missed day doesn't erase your progress."
     },
     {
      "word": "cast a vote",
@@ -174,11 +193,13 @@
      "example": "She is not fighting herself; she is acting in character."
     }
    ],
-   "questions": {
-    "new": "What kind of person do you want to become?",
-    "reading": "Which identity example in the chapter felt closest to you?",
-    "read": "How has an identity shift changed one of your habits?"
-   },
+   "questions": [
+    "Who do you want to become? Start with \"I am the kind of person who…\".",
+    "Think of the two people offered a cigarette. Which answer sounds more like you, and why?",
+    "What small action today could be a vote for your new identity?",
+    "Is there an old identity you would like to let go of?",
+    "Why do you think a missed day doesn't erase your progress?"
+   ],
    "starters": [
     "I am the kind of person who…",
     "Today I cast a vote for…",
@@ -192,7 +213,12 @@
    "title": "The Four Laws of Behaviour Change",
    "intro": "Today is the most practical lesson of the book: four simple laws that make any good habit easier to start, and any bad habit easier to stop.",
    "text": "James Clear turns his advice into four simple laws.\n\nThe first law is: make it obvious. A habit starts with a cue, something you see or notice. If you want to read more, put a book on your pillow. If you want to run, put your running shoes by the door.\n\nThe second law is: make it attractive. We do more of what we look forward to. Clear suggests temptation bundling: pair a habit you need with something you enjoy. For example, only listen to your favourite podcast while you clean the house.\n\nThe third law is: make it easy. Reduce the friction between you and the habit. Make the first step so small it takes less than two minutes. Don't plan to \"do yoga\". Plan to \"roll out the yoga mat\".\n\nThe fourth law is: make it satisfying. We repeat what feels good right away. A simple habit tracker works well: tick a box every day you do it, and enjoy watching the chain grow.\n\nTo break a bad habit, invert the laws. Make it invisible, unattractive, difficult and unsatisfying.",
-   "video": null,
+   "video": {
+    "yt": "zCkHtvu8Fs4",
+    "title": "How to make or break a habit with the 4 Laws of Behavior Change",
+    "by": "James Clear with Peter Attia, M.D.",
+    "len": "7:33"
+   },
    "chapters": "Ch. 3",
    "try": "**Tick a box** on a habit tracker each day you do it.",
    "vocab": [
@@ -233,11 +259,13 @@
      "example": "To break a bad habit, invert the four laws."
     }
    ],
-   "questions": {
-    "new": "Which of the four laws do you forget most often?",
-    "reading": "Which law does the chapter make easiest to use today?",
-    "read": "Which law works best for you in real life, and why?"
-   },
+   "questions": [
+    "Which of the four laws do you forget most often?",
+    "What cue could you place in your home to start a good habit?",
+    "Try temptation bundling: what habit could you pair with something you enjoy?",
+    "What is the two-minute version of a habit you want to build?",
+    "Pick one bad habit. How could you make it invisible or difficult?"
+   ],
    "starters": [
     "The law I forget most is…",
     "To make it easier, I will…",
@@ -251,7 +279,12 @@
    "title": "Environment beats willpower",
    "intro": "Today we finish the book's five lessons with a surprise: people with great self-control are often not stronger. They just live in a smarter environment.",
    "text": "We often admire people with strong willpower. They never seem to eat junk food or waste time on their phones. But James Clear points out something surprising. These people usually don't resist temptation better than the rest of us. They simply spend less time in tempting situations.\n\nSelf-control is a short-term tactic. It works for an afternoon, not for a lifetime. A better strategy is to design your surroundings so that the good choice is the easy one.\n\nSmall changes make a big difference. Keep fruit on the kitchen counter and put the snacks out of sight. Leave your phone in another room while you work. Lay out your gym clothes the night before. Each change removes a decision you would otherwise have to win with willpower.\n\nClear also notes that habits are tied to context. Your sofa may already mean \"television\", and your bed may mean \"scrolling\". That's why a new space, or even a new corner of a room, can make it easier to start a new routine. One chair for reading, one desk for work.\n\nYou don't need to be stronger. You need a smarter environment.",
-   "video": null,
+   "video": {
+    "yt": "uGWELW82Eoc",
+    "title": "How Your Environment Quietly Controls Your Habits",
+    "by": "James Clear with Peter Attia, M.D.",
+    "len": "10:02"
+   },
    "chapters": "Ch. 6–7",
    "try": "**Put one good cue in sight** and hide one bad one.",
    "vocab": [
@@ -286,17 +319,19 @@
      "example": "Habits are tied to context, like your sofa and the TV."
     },
     {
-     "word": "outperform",
-     "ipa": "/ˌaʊt.pɚˈfɔːrm/",
-     "meaning": "to do better than something else",
-     "example": "Small changes outperform willpower."
+     "word": "admire",
+     "ipa": "/ədˈmaɪɚ/",
+     "meaning": "to respect and like someone for what they do",
+     "example": "We often admire people with strong willpower."
     }
    ],
-   "questions": {
-    "new": "What did you change in your home today?",
-    "reading": "Which environment example surprised you?",
-    "read": "What is one space you redesigned, and what happened?"
-   },
+   "questions": [
+    "Where in your home do you lose the most willpower?",
+    "What could you move, hide or put in sight to make a good choice easier?",
+    "Do you agree that people with self-control just avoid temptation? Why or why not?",
+    "Which place in your home is tied to a bad habit, like the sofa and the TV?",
+    "Describe a small change to your environment you made this week."
+   ],
    "starters": [
     "In my home, I moved…",
     "My new cue is…",
