@@ -622,10 +622,11 @@ const dt=x=>new Date(x+'T00:00:00');
 const fmt=x=>dt(x).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 function nowWeek(){const now=NOW();let c=WEEKS[0];WEEKS.forEach(w=>{if(dt(w.start)<=now)c=w});return c}
 function weekWord(w){const now=NOW(),s0=dt(w.start),e0=new Date(+s0+7*864e5);return now<s0?(w.slug===WEEKS[0].slug?'Starts '+fmt(w.start):'Coming up'):now<e0?'This week':'Past week · '+fmt(w.start)}
-const wkHref=w=>w.ready?'/club/'+w.slug+(TODAY?'?today='+TODAY:''):'/book/'+w.post;
+const isOpen=w=>w.ready&&NOW()>=new Date(+dt(w.start)-4*864e5);
+const wkHref=w=>isOpen(w)?'/club/'+w.slug+(TODAY?'?today='+TODAY:''):'/book/'+w.post;
 function nextLine(w){const k=WEEKS.findIndex(x=>x.slug===w.slug),n=WEEKS[k+1];return n?`<p class="nextw">${NOW()<dt(n.start)?'Next week':'Then'}: <a href="${esc(wkHref(n))}">${esc(n.title)}</a> <span>· from ${esc(fmt(n.start))}</span></p>`:''}
 function shelf(){const cw=nowWeek(),k=WEEKS.findIndex(x=>x.slug===cw.slug),past=WEEKS.slice(0,Math.max(0,k)).reverse(),next=WEEKS.slice(k+1,k+3);
-  const q=TODAY?'?today='+TODAY:'';const href=w=>w.ready?'/club/'+w.slug+q:'/book/'+w.post;
+  const q=TODAY?'?today='+TODAY:'';const href=w=>isOpen(w)?'/club/'+w.slug+q:'/book/'+w.post;
   const it=w=>`<a class="wk${w.slug===WEEK?' on':''}" href="${esc(href(w))}"><img src="${esc(w.cover)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span><b>${esc(w.title)}</b><small>${esc(fmt(w.start))}${w.slug===WEEK?' · open now':''}</small></span></a>`;
   const back=WEEK!==cw.slug?`<a class="wkback" href="/club/${esc(cw.slug)}${q}">← Back to this week: <b>${esc(cw.title)}</b></a>`:'';
   $('#shelf').innerHTML=(past.length||next.length)?`<section class="card shelfc">${back}<div class="shcols"><div><h3>Previous weeks</h3>${past.length?`<p class="hint">Every week keeps its lessons and answers. Catch up any time.</p><div class="wks">${past.map(it).join('')}</div>`:'<p class="hint">This is our first week. Past weeks will be saved here.</p>'}</div><div><h3>Coming next</h3>${next.length?`<div class="wks">${next.map(it).join('')}</div>`:'<p class="hint">New books are announced soon.</p>'}</div></div></section>`:''}
@@ -635,7 +636,7 @@ function soon(w){W=w;document.title=w.title+' · 5 Lessons Book Club';
   $('#app').innerHTML=`<div class="card soonc"><h2>${NOW()<dt(w.start)?'See you on '+esc(fmt(w.start)):'Lessons are on their way'}</h2><p>This week's lessons are being prepared. While you wait, read the short summary of the book, or catch up on the weeks before.</p><div class="row"><a class="btn gold" href="/book/${esc(w.post)}">Read the 5-lesson summary</a><a class="btn ghost" href="#join">Remind me by email</a></div></div>`;
   shelf();loadMe()}
 function openWeek(slug){const w=WEEKS.find(x=>x.slug===slug);if(!w){$('#app').innerHTML='<div class="card">This week was not found. <a href="/club/">Go to this week\'s book</a>.</div>';return}
-  WEEK=w.slug;initState();if(!w.ready)return soon(w);
+  WEEK=w.slug;initState();if(!isOpen(w))return soon(w);
   fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(x=>{W=x;document.title=W.title+' · 5 Lessons Book Club';shelf();
   const start=new Date(W.start+'T00:00:00'),now=NOW(),i=Math.floor((now-start)/864e5);
   const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
