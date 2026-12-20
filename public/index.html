@@ -165,6 +165,26 @@ details.dc summary{cursor:pointer}
 .hmi{font-size:24px;line-height:1}.hm>span:last-child{display:flex;flex-direction:column;gap:3px}
 .hm b{font-size:16px;font-weight:700}.hm em{font-style:normal;font-size:13.5px;color:#cfc9ba;line-height:1.4}.hm i{font-style:normal;margin-top:6px;font-size:14px;font-weight:700;color:#efc55a}
 @media(max-width:520px){.hmini{grid-template-columns:1fr}}
+.hero.plain canvas{display:none}.hero.plain{background:radial-gradient(80% 70% at 85% 20%,rgba(239,197,90,.10),transparent 60%),radial-gradient(70% 60% at 10% 90%,rgba(61,90,149,.35),transparent 60%),linear-gradient(180deg,#1f2747,#1a2140)}
+.hero.plain::before{opacity:.18}
+.demo{display:block;align-self:center;justify-self:end;width:100%;max-width:430px;padding:22px 22px 18px;border-radius:18px;background:#f6f1e4;color:#1c2240;text-decoration:none;font-family:"Be Vietnam Pro",sans-serif;box-shadow:0 24px 50px rgba(5,10,25,.45)}
+.dmh{display:flex;gap:14px;align-items:center;margin-bottom:14px}.dmh .cw{width:58px!important;flex:none;transform:none!important;box-shadow:0 4px 10px rgba(0,0,0,.25)!important}
+.dmh small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#b8553f}.dmh b{display:block;font-size:20px;line-height:1.2}.dmh span{font-size:13px;color:#6b6f85}
+.dml{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px}
+.dml li{display:flex;gap:10px;align-items:center;font-size:14.5px;line-height:1.35;opacity:.25;transition:opacity .4s}
+.dml li i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e4dcc6;color:#1c2240;font-style:normal;font-size:12px;font-weight:700;transition:background .4s,color .4s}
+.dmc{padding:12px 14px;border-radius:12px;background:#5b7458;color:#f6efdc}.dmc small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#efc55a;margin-bottom:6px}
+.dmc p{display:flex;gap:9px;align-items:center;margin:4px 0;font-size:13.5px}.dmc p i{flex:none;width:16px;height:16px;border-radius:4px;border:2px solid #efc55a;transition:background .3s}
+.dmgo{display:inline-block;margin-top:14px;font-weight:700;font-size:14.5px;color:#1c2240;border-bottom:2px solid #efc55a}
+.demo.run .dml li{animation:dmIn .5s ease forwards;animation-delay:calc(var(--d)*.9s + .3s)}
+.demo.run .dml li i{animation:dmNum .4s ease forwards;animation-delay:calc(var(--d)*.9s + .5s)}
+.demo.run .dmc p i{animation:dmTick .3s ease forwards;animation-delay:calc(var(--d)*.8s + 5.4s)}
+.demo.done .dml li{opacity:1}.demo.done .dml li i{background:#1c2240;color:#efc55a}.demo.done .dmc p i{background:#efc55a}
+@keyframes dmIn{to{opacity:1}}@keyframes dmNum{to{background:#1c2240;color:#efc55a}}@keyframes dmTick{to{background:#efc55a}}
+.hstep{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;font-family:"Be Vietnam Pro",sans-serif}
+.hstep li{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:2px solid rgba(239,197,90,.35)}
+.hstep b{font-size:34px;font-weight:800;line-height:1;color:#efc55a}.hstep strong{font-size:18px;color:#f6efdc}.hstep span{font-size:14.5px;line-height:1.5;color:#c9c4b8}
+@media(max-width:820px){.hstep{grid-template-columns:1fr 1fr;gap:22px 18px}}
 .covl{align-self:center;min-width:0}
 .hk{margin:0 0 14px;font:700 14px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#efc55a}
 .cov h1.ht{display:block;gap:0}.cov h1.ht span{display:block;background:none!important;padding:0!important;margin:0!important;transform:none!important;text-shadow:0 2px 14px rgba(10,14,30,.7)}
@@ -760,7 +780,7 @@ async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
 // First-visit explainer: what the site is + how the Book Club works.
-const heroSub=()=>`<div class="hmini" id="how"><a class="hm" href="#" id="brGo"><span class="hmi">📖</span><span><b>Read a book</b><em>5 lessons + today's challenge</em><i>Browse books →</i></span></a><a class="hm" href="/club/"><span class="hmi">📚</span><span><b>Join the Book Club</b><em>One lesson a day, together</em><i>Join free →</i></span></a></div>`;
+const heroSub=()=>`<div class="hsub"><div class="wtb"><a class="btn pri" href="#" id="brGo">Find books</a><a class="btn" href="/club/">📚 Join the Book Club</a></div></div>`;
 let clubWeeks=null;
 function clubNow(){if(!clubWeeks)return null;const t=new Date().toISOString().slice(0,10),ok=clubWeeks.filter(w=>w.ready!==false);
   const cur=ok.filter(w=>w.start<=t).pop(),nx=ok.find(w=>w.start>t);
@@ -774,14 +794,17 @@ function clubBox(p){const w=clubWeeks&&clubWeeks.find(x=>x.post===p.id);
   const when=now<+st0?`Starts ${fd(st0)}`:now<end?`Happening now · Day ${Math.floor((now-st0)/864e5)+1} of 7`:'Past week · join at your own pace';
   return`<a class="bcx" href="/club/${esc(w.slug)}"><small>Book Club</small><b>Read it together in 7 days</b><span>${when} · free</span><em>Join the club →</em></a>`}
 function clubBoxLoad(p){if(clubWeeks)return;fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#bcx');if(el)el.innerHTML=clubBox(p)}).catch(()=>{})}
+// Hero: animated "how a summary works" card built from today's book (lessons tick in, then the challenge).
+function demoCard(p){const L=[...String(p.body||'').matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>m[2].replace(/[*_`=]/g,''));if(L.length<3||!p.book)return'';
+  const T=tryItems(p.body).slice(0,3).map(t=>t.replace(/\*\*([^*]+)\*\*/g,'$1').replace(/[*_`=]/g,'').split(/[.:—-]\s/)[0]).map(t=>t.length>46?t.slice(0,44).replace(/\s+\S*$/,'')+'…':t);
+  return`<a class="demo" href="/book/${esc(p.id)}" aria-label="Read ${esc(p.book.title)}"><div class="dmh">${cw(p.book,'',gOf(p))}<div><small>Book of the day</small><b>${esc(p.book.title)}</b><span>${mins(p.body)} min read · ${L.length} lessons</span></div></div>
+<ol class="dml">${L.slice(0,5).map((t,i)=>`<li style="--d:${i}"><i>${i+1}</i>${esc(t)}</li>`).join('')}</ol>
+${T.length?`<div class="dmc"><small>Today's challenge</small>${T.map((t,i)=>`<p style="--d:${i}"><i></i>${esc(t)}</p>`).join('')}</div>`:''}<span class="dmgo">Read it now →</span></a>`}
+function demoLoop(){const d=$('.demo');if(!d||matchMedia('(prefers-reduced-motion: reduce)').matches){d?.classList.add('done');return}
+  clearInterval(demoLoop.t);const run=()=>{d.classList.remove('run');void d.offsetWidth;d.classList.add('run')};run();demoLoop.t=setInterval(()=>{if(!document.body.contains(d))return clearInterval(demoLoop.t);run()},11000)}
 function howIt(){
-  return`<section class="how" id="how"><h3 class="h3">New here? Here's how it works</h3><div class="hwg">
-<div class="hwc paper"><span class="hwi">📖</span><h4>Book summaries</h4><p class="hwd">Famous non-fiction books, each turned into 5 lessons you can read in about 5 minutes. Free, no sign-up.</p>
-<ol class="hws"><li><b>1</b><span><strong>Pick a book</strong>Browse by shelf: habits, money, psychology, business…</span></li><li><b>2</b><span><strong>Read the 5 key lessons</strong>Each lesson has one key idea, a short explanation and a takeaway.</span></li><li><b>3</b><span><strong>Try today's challenge</strong>3 small actions to use the ideas today. Tick them off as you go.</span></li></ol>
-<a class="btn pri" href="#" id="brGo">Browse all books ↓</a></div>
-<div class="hwc paper"><span class="hwi">📚</span><h4>The Book Club <i>free · online</i></h4><p class="hwd">One book a week, one lesson a day, with readers around the world. You don't need to have read the book, and it's great English practice.</p>
-<ol class="hws"><li><b>▶</b><span><strong>Watch</strong>a short talk about today's lesson.</span></li><li><b>🗣</b><span><strong>Read out loud</strong>Listen, repeat and learn new words.</span></li><li><b>✓</b><span><strong>Do today's challenge</strong>a few small actions from the lesson.</span></li><li><b>💬</b><span><strong>Share your answer</strong>and read what other members wrote.</span></li></ol>
-<div id="hwk">${clubCard()}</div><a class="btn pri" href="/club/">Join the Book Club →</a></div></div></section>`}
+  const S=[['Pick a book','Famous non-fiction, sorted by shelf.'],['Read 5 key lessons','About a minute each, 5 minutes in total.'],['Try today\'s challenge','3 small actions to use what you learned.'],['Read with others','Join the free Book Club: one book a week.']];
+  return`<section class="how" id="how"><h3 class="h3">How it works</h3><ol class="hstep">${S.map(([t,d],i)=>`<li><b>${i+1}</b><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol></section>`}
 function howWire(){const go=(b,t)=>$(b)?.addEventListener('click',e=>{e.preventDefault();$(t)?.scrollIntoView({behavior:'smooth',block:'start'})});go('#howGo','#how');go('#brGo','#stories');
   $('#bq')?.addEventListener('input',e=>{const v=e.target.value,pos=e.target.selectionStart;st.q=v;$('#hq').value=v;lastView='';refresh();const n=$('#bq');if(n){n.focus();n.setSelectionRange(pos,pos);const t=$('#stories');if(t&&v.trim())scrollTo({top:t.getBoundingClientRect().top+scrollY-20})}});
   if(!clubWeeks)fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#hwk');if(el)el.innerHTML=clubCard()}).catch(()=>{})}
@@ -800,16 +823,17 @@ function home(){
   const counts={};st.posts.filter(hit).forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
   const list=st.posts.filter(p=>(!g||gOf(p)===g)&&hit(p)).map((p,i)=>[p,i]).sort((a,b)=>strong(a[0])-strong(b[0])||(q?0:byFame(a[0],b[0]))||a[1]-b[1]).map(x=>x[0]);
   const top=st.posts.find(p=>!p.scheduled);
-  const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
+  const demo=top&&demoCard(top);
+  const feat=demo?demo:top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
-  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><div class="covl"><p class="hk">One book a day · free</p><h1 class="ht"><span class="t1">Read a whole book<br>in 5 minutes</span><span class="t2">Its 5 key lessons, without the 300 pages</span></h1>${heroSub()}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand());
+  let h=hero(q?'small':'plain',q?'':`<div class="wrap cov"><div class="covl"><p class="hk">Free · a new book every day</p><h1 class="ht"><span class="t1">Learn 5 lessons from a great book</span><span class="t2">every day, in about 5 minutes</span></h1>${heroSub()}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand()+howIt());
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
     const tabs=[['','All',st.posts.filter(hit).length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
     h+=`<div class="brh" id="stories"><h3 class="h3">${q?`Results for “${esc(st.q.trim())}”`:g?esc(gName(g)):'Browse by shelf'}</h3><label class="bqs"><span aria-hidden="true">⌕</span><input id="bq" type="search" placeholder="Search books, authors, ideas…" aria-label="Search books" autocomplete="off" value="${esc(st.q)}"></label></div><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav>`;
     h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
-  h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();
+  h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();demoLoop();
 }
 
 let sbuyOn=false;
