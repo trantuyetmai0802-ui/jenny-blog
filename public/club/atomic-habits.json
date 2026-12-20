@@ -186,7 +186,13 @@
      "replies": []
     }
    ],
-   "sum": "Tiny daily improvements look like nothing at first, but over time they multiply into remarkable results."
+   "sum": "Tiny daily improvements look like nothing at first, but over time they multiply into remarkable results.",
+   "tries": [
+    "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
+    "**Do it once today**, even if it feels too small to matter.",
+    "**Write down one thing** you want to be 1% better at this week.",
+    "**Mark today on a calendar** so you can see your chain start to grow."
+   ]
   },
   {
    "day": "Tue",
@@ -328,7 +334,13 @@
      "replies": []
     }
    ],
-   "sum": "Goals tell you where you want to go, but a good daily system is what actually gets you there."
+   "sum": "Goals tell you where you want to go, but a good daily system is what actually gets you there.",
+   "tries": [
+    "**Write your goal in one line**, then write the daily routine that serves it.",
+    "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
+    "**Do the routine today** without checking how close you are to the goal.",
+    "**Remove one step** that makes your routine harder than it needs to be."
+   ]
   },
   {
    "day": "Wed",
@@ -483,7 +495,13 @@
      "replies": []
     }
    ],
-   "sum": "Decide who you want to become, and prove it to yourself with small wins every day."
+   "sum": "Decide who you want to become, and prove it to yourself with small wins every day.",
+   "tries": [
+    "**Write one identity sentence**: \"I am the kind of person who…\"",
+    "**Do one small action** today that proves that sentence true.",
+    "**Say it out loud in English** once, then read it again before bed.",
+    "**Notice one old label** you use about yourself and rewrite it kindly."
+   ]
   },
   {
    "day": "Thu",
@@ -620,7 +638,13 @@
      "replies": []
     }
    ],
-   "sum": "To build a good habit, make it obvious, attractive, easy and satisfying."
+   "sum": "To build a good habit, make it obvious, attractive, easy and satisfying.",
+   "tries": [
+    "**Make it obvious**: put one cue for a good habit where you will see it.",
+    "**Make it attractive**: pair the habit with something you enjoy.",
+    "**Make it easy**: cut the habit down until it takes two minutes.",
+    "**Make it satisfying**: tick a box on a habit tracker when you do it."
+   ]
   },
   {
    "day": "Fri",
@@ -757,7 +781,13 @@
      "replies": []
     }
    ],
-   "sum": "Don't rely on willpower: shape your surroundings so the good choice is the easy one."
+   "sum": "Don't rely on willpower: shape your surroundings so the good choice is the easy one.",
+   "tries": [
+    "**Put one good cue in sight**, such as a book on your pillow.",
+    "**Hide one bad cue**: move your phone or snacks out of reach.",
+    "**Give one space one job**, like a chair only for reading.",
+    "**Add one step** between you and a bad habit, like logging out of an app."
+   ]
   },
   {
    "day": "Sat",
@@ -895,7 +925,13 @@
      "replies": []
     }
    ],
-   "sum": "Start any new habit with a version that takes less than two minutes, and just show up."
+   "sum": "Start any new habit with a version that takes less than two minutes, and just show up.",
+   "tries": [
+    "**Shrink one habit** until it takes less than two minutes.",
+    "**Set out tomorrow's tools** tonight: clothes, a book or your English notebook.",
+    "**Do the two-minute version today** and stop when the time is up.",
+    "**Write down the full version** you will grow it into later."
+   ]
   },
   {
    "day": "Sun",
@@ -1082,7 +1118,13 @@
      "replies": []
     }
    ],
-   "sum": "Link each new habit to one you already have, and if you slip once, never miss twice."
+   "sum": "Link each new habit to one you already have, and if you slip once, never miss twice.",
+   "tries": [
+    "**Write one habit stack**: \"After I [old habit], I will [new habit].\"",
+    "**Try your stack once today.**",
+    "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice.",
+    "**Look back at your week** and tick every day you showed up."
+   ]
   }
  ]
 }

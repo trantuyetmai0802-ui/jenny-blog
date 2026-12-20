@@ -410,9 +410,19 @@ const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'
 async function loadPost(){if(POST)return POST;for(const u of ['/api/posts','/books/posts.json']){try{const r=await fetch(u,{credentials:'same-origin'});if(!r.ok)continue;const a=await r.json();const p=(Array.isArray(a)?a:a.posts||[]).find(x=>x.id===W.post);if(p)return POST=p}catch(e){}}return null}
 async function setItemsFor(p,r){const R=[tryItems(p.body),...(Array.isArray(p.tryMore)?p.tryMore.filter(x=>Array.isArray(x)&&x.length):[])];if(r<R.length)return R[r];
   try{const x=await (await fetch('/api/tryset/'+encodeURIComponent(p.id)+'/'+r)).json();if(x&&Array.isArray(x.items)&&x.items.length)return x.items}catch(e){}return R[r%R.length]}
-async function challenge(){const box=$('#chal');if(!box)return;const p=await loadPost();if(!$('#chal'))return;
+function dayChal(d){const box=$('#chal'),items=d.tries.slice(0,4);S.tries=S.tries||{};let done=S.tries[d.day]||[];
+  const draw=()=>{const k=done.length,all=k>=items.length;
+    box.innerHTML=`<div class="tbar2"><span><b>${k} of ${items.length}</b> done</span><i><b style="width:${k/items.length*100}%"></b></i></div>
+    ${all?'<div class="tdone">🎉 <b>All done for today!</b> A new set comes with tomorrow\'s lesson.</div>':''}
+    <ul class="tl">${items.map((t,i)=>`<li role="checkbox" tabindex="0" aria-checked="${done.includes(i)}" class="${done.includes(i)?'done':''}" data-k="${i}"><span>${inl(t)}</span></li>`).join('')}</ul>`;
+    box.querySelectorAll('.tl li').forEach(li=>{const tg=()=>{const i=+li.dataset.k;done=done.includes(i)?done.filter(x=>x!==i):[...done,i];S.tries[d.day]=done;save();draw()};
+      li.onclick=tg;li.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tg()}}});
+    const sy=$('#tsync');if(sy)sy.innerHTML=''};
+  draw()}
+async function challenge(d){if(d&&Array.isArray(d.tries)&&d.tries.length)return dayChal(d);
+  const box=$('#chal');if(!box)return;const p=await loadPost();if(!$('#chal'))return;
   if(!p){box.innerHTML='<p class="ps">Open the book page to see today\'s actions.</p>';return}
-  let o=curProg(p.id);const items=await setItemsFor(p,o.r);if(!$('#chal'))return;
+  let o=curProg(p.id);const items=(await setItemsFor(p,o.r)).slice(0,4);if(!$('#chal'))return;
   const draw=()=>{const n=Math.min(o.done.length,items.length),all=n>=items.length&&items.length;
     box.innerHTML=`<div class="tbar2"><span><b>${n} of ${items.length}</b> done${o.r?` · Set ${o.r+1}`:''}</span><i><b style="width:${items.length?n/items.length*100:0}%"></b></i></div>
     ${all?'<div class="tdone">🎉 <b>All done for today!</b> A new set of actions unlocks tomorrow.</div>':''}
@@ -422,8 +432,9 @@ async function challenge(){const box=$('#chal');if(!box)return;const p=await loa
     const sy=$('#tsync');if(sy)sy.innerHTML=ME?'✓ Saved to your account':'💡 <button type="button" class="sgn">Sign in</button> to save your progress on every device and join the discussion with your name.'};
   draw()}
 // coming back from the book page: show its ticks here
-addEventListener('focus',async()=>{if(!W||!$('#chal'))return;if(ME)await loadMe();challenge()});
-addEventListener('storage',e=>{if(e.key===PK&&$('#chal'))challenge()});
+const curDay=()=>W&&W.days[cur];
+addEventListener('focus',async()=>{if(!W||!$('#chal')||(curDay()||{}).tries)return;if(ME)await loadMe();challenge(curDay())});
+addEventListener('storage',e=>{if(e.key===PK&&$('#chal')&&!(curDay()||{}).tries)challenge(curDay())});
 
 /* ---------- discuss: question list, one shared answer box, all answers together ---------- */
 const COLS=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a4f9a','#2f7f86','#a0566f'];
@@ -554,8 +565,8 @@ function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
   <div class="step"><h3><span class="n">1</span>Lesson highlights</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
   <div class="step"><h3><span class="n">2</span>Watch the video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
-  <section class="prac" id="prac"><div class="pk">✅ Step 3</div><h4>Today's practice challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it.</p>
-   <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
+  <section class="prac" id="prac"><div class="pk">✅ Step 3</div><h4>Today's practice challenge</h4><p class="ps">${d.tries&&d.tries.length?`${Math.min(4,d.tries.length)} small actions from today's lesson. Tick each one as you do it.`:`Small actions from ${esc(W.title)}. Tick each one as you do it.`}</p>
+   ${d.tries&&d.tries.length?'':`<p class="tip">From today's lesson: ${esc(strip(d.try))}</p>`}
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
    <p class="tsync" id="tsync" style="margin:0"></p></section>
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
@@ -609,7 +620,7 @@ function wire(d){
   document.querySelectorAll('#read .vw').forEach(w=>w.onclick=()=>{const nw=$('#nw');nw.open=true;const c=$('#v'+w.dataset.k);c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('fl');setTimeout(()=>c.classList.remove('fl'),1600)});
   const fab=$('#fab'),pr=$('#prac');if(fab&&pr&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{fab.hidden=e.isIntersecting||e.boundingClientRect.top<0}),{threshold:.2});io.observe(pr);fab.onclick=e=>{e.preventDefault();pr.scrollIntoView({behavior:'smooth',block:'center'})}}
   showVideo(d);
-  challenge();discuss(d);
+  challenge(d);discuss(d);
 }
 async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[];try{const r=await fetch('/api/comments/'+id);if(r.ok)list=await r.json()}catch(e){}
   const mine=localStorage.getItem(id);
