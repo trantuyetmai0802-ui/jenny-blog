@@ -171,6 +171,28 @@ body{font-size:15.5px}
 .ans .qt{font-size:12px;font-weight:600;color:var(--sky);margin-top:1px}.ans .qt em{font-family:Lora,serif;font-weight:400;color:var(--soft)}
 .ans p{margin:4px 0 0;font-size:15px;line-height:1.55;white-space:pre-wrap}
 .acount{font-size:12.5px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin-top:18px}
+/* discuss v3: section break, like + reply, see more */
+.disc{border-top:0;margin-top:40px;padding-top:0}
+.dbreak{display:flex;align-items:center;gap:14px;color:var(--gold);margin:0 0 18px}.dbreak::before,.dbreak::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line) 30%,var(--line) 70%,transparent)}.dbreak span{font-size:14px;letter-spacing:.4em}
+.dhead{background:linear-gradient(135deg,#1f2a4d,#3d5a95);color:#f3ead2;border-radius:18px;padding:22px 22px 20px;position:relative;overflow:hidden}
+.dhead::after{content:'💬';position:absolute;right:18px;top:12px;font-size:54px;opacity:.18}
+.dhead .dk{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffd34d}
+.dhead h2{margin:6px 0 4px;font-size:27px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.dhead p{margin:0;font-family:Lora,serif;font-style:italic;font-size:15px;color:#dfe5f5;max-width:560px}
+.ans li{flex-wrap:nowrap}.ans .ab{flex:1;min-width:0}
+.ans p.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ans .more{font:inherit;font-size:12.5px;font-weight:600;background:none;border:0;padding:2px 0;color:var(--sky);cursor:pointer}
+.acts{display:flex;gap:4px;margin-top:6px}
+.acts button{font:inherit;font-size:12.5px;font-weight:600;color:var(--soft);background:none;border:0;border-radius:99px;padding:3px 10px;cursor:pointer;margin-left:-6px}
+.acts button:hover{background:#f2f4f9}.acts .like.on{color:#c0436b}.acts .like.on:hover{background:none}
+.ans .kids{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}.ans .kids:empty{display:none}
+.ans li.rp{background:#f6f7fb;border:0;padding:8px 12px;border-radius:10px}.ans li.rp .av{width:26px;height:26px;font-size:12px}.ans li.rp p{font-size:14px}.ans li.rp .acts{margin-top:2px}
+.rform{display:grid;gap:8px;margin-top:8px}.rform .who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--soft)}.rform .who img{width:22px;height:22px;border-radius:50%}
+.rform .who input{flex:1 1 200px}.rform .who button.lk{font:inherit;font-size:12.5px;background:none;border:1px solid var(--line);border-radius:99px;padding:4px 10px;cursor:pointer}
+.rform input,.rform textarea{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fff;width:100%;box-sizing:border-box}.rform textarea{min-height:60px;resize:vertical}
+.btn.sm{font-size:13px;padding:6px 14px}
+.seemore{display:block;width:100%;margin:12px 0 0;font:inherit;font-size:14px;font-weight:700;color:var(--sky);background:#fff;border:1px dashed var(--sky);border-radius:12px;padding:10px;cursor:pointer}.seemore:hover{background:#f2f5fc}
+@media (max-width:700px){.dhead{padding:18px 16px}.dhead h2{font-size:23px}.dhead::after{font-size:40px}}
 .top nav button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px;background:none;color:#f3ead2;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.top nav button img{width:20px;height:20px;border-radius:50%}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.6);display:grid;place-items:center;z-index:30;padding:18px}.modal>div{background:var(--paper);border-radius:16px;padding:22px;max-width:420px;width:100%}.modal h3{margin:0 0 8px}
 
@@ -263,7 +285,7 @@ function say(text,rate,onWord,onEnd){if(!synth){alertNo();return}synth.cancel();
 function alertNo(){const h=$('#nosp');if(h)h.textContent='Your browser cannot read aloud. Try Chrome, Edge or Safari.'}
 
 /* ---------- discussion (uses the site's comment API) ---------- */
-async function postComment(id,name,text){const r=await fetch('/api/comments/'+encodeURIComponent(id),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({name,text,website:''})});if(r.status===429)throw new Error('Please wait a few seconds and try again.');if(!r.ok)throw new Error('Could not post. Please try again.');return r.json()}
+async function postComment(id,name,text,parent){const r=await fetch('/api/comments/'+encodeURIComponent(id),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({name,text,parent,website:''})});if(r.status===429)throw new Error('Please wait a few seconds and try again.');if(!r.ok)throw new Error('Could not post. Please try again.');return r.json()}
 
 /* ---------- recording yourself (stays on the device) ---------- */
 let rec=null, chunks=[];
@@ -322,19 +344,51 @@ addEventListener('storage',e=>{if(e.key===PK&&$('#chal'))challenge()});
 /* ---------- discuss: question list, one shared answer box, all answers together ---------- */
 const COLS=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a4f9a','#2f7f86','#a0566f'];
 const avc=n=>COLS[[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%COLS.length];
-function discuss(d){const f=$('#pf');let qi=-1,all=[];
-  const who=()=>{$('#who').innerHTML=ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>Posting as <b>${esc(ME.name||ME.email.split('@')[0])}</b></span>`
-    :`<input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" value="${esc(localStorage.getItem('club-name')||'')}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`};who();
+function discuss(d){const f=$('#pf');let qi=0,all=[],shown=5;
+  let liked={};try{liked=JSON.parse(localStorage.getItem('blog-liked')||'{}')||{}}catch(e){}
+  const meName=()=>ME?(ME.name||ME.email.split('@')[0]):'';
+  const nameField=()=>ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>Posting as <b>${esc(meName())}</b></span>`
+    :`<input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" value="${esc(localStorage.getItem('club-name')||'')}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`;
+  $('#who').innerHTML=nameField();
   const pick=i=>{qi=i;document.querySelectorAll('.qsel button').forEach(b=>b.classList.toggle('on',+b.dataset.q===i));document.querySelectorAll('.dqs li').forEach(l=>l.classList.toggle('on',+l.dataset.q===i));f.text.placeholder=i<0?'Write your answer in English.':'Your answer to Q'+(i+1)+', in English.'};
+  pick(0);
   document.querySelectorAll('.qsel button').forEach(b=>b.onclick=()=>pick(+b.dataset.q));
   document.querySelectorAll('.dqs li').forEach(l=>{const go=()=>{pick(+l.dataset.q);f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.text.focus({preventScroll:true}),400)};l.onclick=go;l.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}}});
   document.querySelectorAll('.st button').forEach(b=>b.onclick=()=>{f.text.value=(f.text.value?f.text.value+' ':'')+b.dataset.s.replace(/…$/,' ');f.text.focus()});
   const qOf=t=>{const m=/^\[Q([1-9])\]\s*/.exec(t);return m?{q:+m[1]-1,t:t.slice(m[0].length)}:{q:-1,t}};
-  const seed=(d.seed||[]).map(c=>({name:c.name,date:Date.parse(c.date+'T09:00:00'),q:c.q-1,t:c.text,ex:1}));
-  const paint=()=>{const L=[...all.map(c=>({...c,...qOf(c.text)})).sort((a,b)=>b.date-a.date),...seed];
-    $('#acount').textContent=L.length?L.length+' answers':'';
-    $('#ans').innerHTML=L.length?L.map(c=>`<li>${c.pic?`<img class="av" src="${esc(c.pic)}" alt="" referrerpolicy="no-referrer">`:`<span class="av" style="background:${avc(c.name)}">${esc((c.name.trim()[0]||'?').toUpperCase())}</span>`}<div><div class="hd"><b>${esc(c.name)}</b><small>${c.ex?'example answer':new Date(c.date).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</small></div>${c.q>=0&&d.questions[c.q]?`<div class="qt">Q${c.q+1} · <em>${esc(d.questions[c.q])}</em></div>`:''}<p>${esc(c.t)}</p></div></li>`).join(''):'<li class="hint">Be the first to share today.</li>'};
-  const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=(await r.json()).filter(c=>!c.parent)}catch(e){all=[]}paint()};load();
+  const toOf=t=>{const m=/^\[to:(s-[a-z]+-\d+)\]\s*/.exec(t);return m?{to:m[1],t:t.slice(m[0].length)}:null};
+  const ago=t=>{const m=(Date.now()-t)/6e4;return m<1?'just now':m<60?Math.floor(m)+'m ago':m<1440?Math.floor(m/60)+'h ago':m<10080?Math.floor(m/1440)+'d ago':new Date(t).toLocaleDateString(undefined,{month:'short',day:'numeric'})};
+  const av=c=>c.pic?`<img class="av" src="${esc(c.pic)}" alt="" referrerpolicy="no-referrer">`:`<span class="av" style="background:${avc(c.name)}">${esc((c.name.trim()[0]||'?').toUpperCase())}</span>`;
+  const seedDate=c=>Date.parse(c.date+'T09:00:00');
+  const build=()=>{const top=[],kids={};
+    all.forEach(c=>{const r=toOf(c.text);if(c.parent){(kids[c.parent]=kids[c.parent]||[]).push({...c,real:1})}else if(r){(kids[r.to]=kids[r.to]||[]).push({...c,t:r.t,real:1})}else top.push({...c,...qOf(c.text),real:1})});
+    top.sort((a,b)=>b.date-a.date);
+    const seed=(d.seed||[]).map(c=>({id:c.id,name:c.name,date:seedDate(c),q:c.q-1,t:c.text,likes:c.likes||0,
+      sk:(c.replies||[]).map((r,k)=>({id:c.id+'-r'+k,name:r.name,t:r.text,date:seedDate(c)+(k+1)*36e5,likes:0}))}));
+    return [...top,...seed].map(c=>({...c,kids:[...(c.sk||[]),...(kids[c.id]||[]).map(k=>({...k,t:k.t||k.text})).sort((a,b)=>a.date-b.date)]}))};
+  const one=(c,rep)=>{const long=c.t.length>320,lk=liked[c.id];
+    return `<li class="${rep?'rp':''}" data-id="${esc(c.id)}">${av(c)}<div class="ab"><div class="hd"><b>${esc(c.name)}</b><small>${ago(c.date)}</small></div>${!rep&&c.q>=0&&d.questions[c.q]?`<div class="qt">Q${c.q+1} · <em>${esc(d.questions[c.q])}</em></div>`:''}<p class="${long?'clamp':''}">${esc(c.t)}</p>${long?'<button type="button" class="more">Read more</button>':''}
+    <div class="acts"><button type="button" class="like${lk?' on':''}" data-like="${esc(c.id)}" data-real="${c.real?1:''}" aria-label="Like">♥ <span>${(c.likes||0)+(lk&&!c.real?1:0)||''}</span></button>${rep?'':`<button type="button" class="rbtn" data-reply="${esc(c.id)}" data-real="${c.real?1:''}">Reply${c.kids.length?' · '+c.kids.length:''}</button>`}</div>
+    ${rep?'':`<ul class="kids">${c.kids.map(k=>one(k,1)).join('')}</ul><div class="rbox"></div>`}</div></li>`};
+  const paint=()=>{const L=build(),n=L.length+L.reduce((a,c)=>a+c.kids.length,0);
+    $('#acount').textContent=L.length?L.length+' answers · '+(n-L.length)+' replies':'';
+    $('#ans').innerHTML=L.length?L.slice(0,shown).map(c=>one(c,0)).join(''):'<li class="hint">Be the first to share today.</li>';
+    $('#amore').innerHTML=L.length>shown?`<button type="button" class="seemore">See more answers (${L.length-shown})</button>`:'';
+    const sm=$('#amore .seemore');if(sm)sm.onclick=()=>{shown+=5;paint()};
+    const box=$('#ans');
+    box.querySelectorAll('.more').forEach(b=>b.onclick=()=>{const pp=b.previousElementSibling;const o=pp.classList.toggle('clamp');b.textContent=o?'Read more':'Show less'});
+    box.querySelectorAll('[data-like]').forEach(b=>b.onclick=()=>{const id=b.dataset.like;if(liked[id])return;liked[id]=1;try{localStorage.setItem('blog-liked',JSON.stringify(liked))}catch(e){}
+      b.classList.add('on');const sp=b.querySelector('span');sp.textContent=(+sp.textContent||0)+1;
+      if(b.dataset.real)fetch('/api/comments/'+encodeURIComponent(cid(d))+'/'+encodeURIComponent(id),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:'{}'}).catch(()=>{})});
+    box.querySelectorAll('[data-reply]').forEach(b=>b.onclick=()=>{const li=b.closest('li'),rb=li.querySelector('.rbox');if(rb.innerHTML){rb.innerHTML='';return}
+      const to=li.querySelector('.hd b').textContent.split(',')[0];
+      rb.innerHTML=`<form class="rform"><div class="who">${nameField()}</div><textarea name="text" required maxlength="800" placeholder="Reply to ${esc(to)}…"></textarea><div class="row" style="margin:0"><button class="btn green sm" type="submit">Reply</button><button class="btn ghost sm" type="button" data-x>Cancel</button><span class="hint rmsg" style="margin:0"></span></div></form>`;
+      const rf=rb.querySelector('form');rf.text.focus();rb.querySelector('[data-x]').onclick=()=>rb.innerHTML='';
+      rf.onsubmit=async e=>{e.preventDefault();const nm=ME?'':(rf.name?.value||'').trim(),t=rf.text.value.trim(),m=rf.querySelector('.rmsg');
+        if(!ME&&!nm){m.textContent='Please add your name and country, or sign in.';rf.name.focus();return}
+        const btn=rf.querySelector('button[type=submit]');btn.disabled=true;
+        try{const id=b.dataset.reply;await postComment(cid(d),nm||'Reader',b.dataset.real?t:'[to:'+id+'] '+t,b.dataset.real?id:undefined);if(nm)localStorage.setItem('club-name',nm);await load()}catch(err){m.textContent=err.message;btn.disabled=false}}})};
+  const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=await r.json()}catch(e){all=[]}paint()};load();
   f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const nm=ME?'':(f.name?.value||'').trim(),t=f.text.value.trim();
     if(!ME&&!nm){$('#pmsg').textContent='Please add your name and country, or sign in.';f.name.focus();return}
     const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
@@ -387,14 +441,14 @@ function lessonView(d){
   ${d.circle?circleBox(d.circle):''}
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
   <div class="buy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">📖 Get the full book →</a></div>
-  <section class="disc" id="talk"><h3>💬 Step 5 · Discuss</h3><p class="hint" style="font-size:14px;margin-top:4px">Pick a question, say your answer out loud first (30–60 seconds), then write it in English. Simple is perfect.</p>
+  <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dhead"><div class="dk">Step 5 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div>
   <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
   <form class="dbox post" id="pf"><div class="who" id="who"></div>
-   <div class="qsel">Answering: ${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1" class="on">Any</button></div>
+   <div class="qsel">Answering: ${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}" class="${i?'':'on'}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1">Any</button></div>
    <textarea name="text" placeholder="Write your answer in English." required maxlength="1400"></textarea>
    <div class="st">${d.starters.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
    <input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Share my answer</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
-  <div class="acount" id="acount"></div><ul class="ans" id="ans"><li class="hint">Loading…</li></ul>
+  <div class="acount" id="acount"></div><ul class="ans" id="ans"><li class="hint">Loading…</li></ul><div id="amore"></div>
   <p class="hint">Kind words only, and no correcting others unless they ask.</p></section></article>
   <a class="fab" id="fab" href="#prac" hidden>✅ Today's challenge</a>`}
 
