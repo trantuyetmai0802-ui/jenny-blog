@@ -150,6 +150,15 @@ details.dc summary{cursor:pointer}
 .feat h2{font:800 32px/1.1 "Be Vietnam Pro",sans-serif;margin:6px 0 10px;text-wrap:balance}
 .feat h2 a{text-decoration:none}
 .feat p{font:16px/1.65 "Be Vietnam Pro",sans-serif;margin:0 0 18px;color:#3a3a4a}
+#bcx:empty{display:none}
+.bcx{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;border-radius:14px;background:#1f5a43;color:#d6e3da;text-decoration:none;font-family:"Be Vietnam Pro",sans-serif;box-shadow:0 10px 24px rgba(20,40,30,.25);transition:transform .2s}
+.bcx:hover{transform:translateY(-2px)}
+.bcx small{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#f0c75e}
+.bcx b{font-size:18px;line-height:1.3;color:#fff;margin:2px 0 4px}.bcx span{font-size:13.5px;line-height:1.45}
+.bcx em{font-style:normal;margin-top:10px;align-self:flex-start;padding:8px 14px;border-radius:999px;background:#f0c75e;color:#173c33;font-weight:700;font-size:14px}
+@media(min-width:1024px){.bh{grid-template-columns:190px minmax(0,1fr) 230px!important;align-items:start}#bcx{align-self:start}}
+@media(max-width:1023px){.bh>#bcx{display:block;grid-column:1/-1;margin-top:16px}}
+@media(max-width:520px){.logo small{display:none}.logo .mk{width:40px!important;height:40px!important}#siteName{font-size:21px!important}.logo{gap:9px!important}.mast .acct{gap:6px!important}.mast .acct .getapp{padding:0!important;width:38px;justify-content:center}.mast .acct .getapp .gal{display:none}.mast .acct .getapp svg{width:18px!important;height:18px!important}}
 .covl{align-self:center;min-width:0}
 .cov h1.ht{display:block;gap:0}.cov h1.ht span{display:block;background:none!important;padding:0!important;margin:0!important;transform:none!important;text-shadow:0 2px 14px rgba(10,14,30,.7)}
 .ht .t1{font:700 clamp(38px,5vw,66px)/1.05 "Be Vietnam Pro",sans-serif;color:#f6efdc;letter-spacing:-.015em}
@@ -731,7 +740,7 @@ function nav(){
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   let a='';
   if(st.api)a+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
-  if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))a+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';
+  if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))a+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="gal">Get app</span></button>';
   $('#acct').innerHTML=a;
   $('#nav').innerHTML=h;$('#setB')?.addEventListener('click',settings);$('#signB')?.addEventListener('click',()=>signIn());$('#appB')?.addEventListener('click',()=>installApp());
   $('#host').textContent=location.host||'5 Book Lessons';
@@ -748,6 +757,13 @@ let clubWeeks=null;
 function clubNow(){if(!clubWeeks)return null;const t=new Date().toISOString().slice(0,10),ok=clubWeeks.filter(w=>w.ready!==false);
   const cur=ok.filter(w=>w.start<=t).pop(),nx=ok.find(w=>w.start>t);
   return cur&&new Date(cur.start)>Date.now()-7*864e5?{w:cur,now:1}:nx?{w:nx,now:0}:cur?{w:cur,now:1}:null}
+// Book page: invite readers to the Book Club week for this book (top-right box).
+function clubBox(p){const w=clubWeeks&&clubWeeks.find(x=>x.post===p.id);
+  if(!w)return CLUB[p.id]?`<a class="bcx" href="${CLUB[p.id]}"><small>📚 Book Club</small><b>Read this book together in 7 days</b><span>Free · online · one lesson a day</span><em>Join the Book Club →</em></a>`:'';
+  const st0=new Date(w.start+'T00:00:00'),now=Date.now(),end=+st0+7*864e5,fd=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+  const when=now<+st0?`Starts ${fd(st0)}`:now<end?`Happening now · Day ${Math.floor((now-st0)/864e5)+1} of 7`:'Past week · join at your own pace';
+  return`<a class="bcx" href="/club/${esc(w.slug)}"><small>📚 Book Club</small><b>Read this book together in 7 days</b><span>${when}</span><span>Free · online · one lesson a day</span><em>Join the Book Club →</em></a>`}
+function clubBoxLoad(p){if(clubWeeks)return;fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#bcx');if(el)el.innerHTML=clubBox(p)}).catch(()=>{})}
 function howIt(){
   const col=(ic,t,d,steps,btn)=>`<div class="hwx"><h4><span>${ic}</span>${t}</h4><p>${d}</p><ol>${steps.map((x,i)=>`<li><b>${i+1}</b>${x}</li>`).join('')}</ol>${btn}</div>`;
   return`<section class="how" id="how"><h3 class="h3">How it works</h3><div class="hwg2">
@@ -817,13 +833,13 @@ function post(id){
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
   const nx=st.posts[i-1],pv=st.posts[i+1],g=gOf(p),b=p.book;
   const lessons=[...p.body.matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>[m[1],m[2]]);
-  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">💬 Join the discussion</a>${CLUB[p.id]?`<a class="btn bclub" href="${CLUB[p.id]}">📚 Join the Book Club</a>`:''}</div></div></header>`
+  const head=b?`<header class="bh">${cw(b,'',g)}<div><a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${ttl(p.title)}</h1><p class="by">by <b>${esc(b.author)}</b></p><div class="facts"><span><b>${mins(p.body)} min</b>read</span>${lessons.length?`<span><b>${lessons.length}</b>key lessons</span>`:''}<span><b>${fmt(p.date).replace(/,.*/,'')}</b>${new Date(p.date).getFullYear()}</span></div>${chal(p)}<div class="row">${buy(b)}<a class="btn" href="#reviews" id="toRv">💬 Join the discussion</a></div></div><div id="bcx">${clubBox(p)}</div></header>`
     :`<a class="gpill" style="--g:${gCol(g)}" href="#genre-${g}">${esc(gName(g))}</a><h1>${esc(p.title)}</h1><div class="meta"><span>${esc(st.site.author||'')}</span><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div>`;
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).sort(byFame).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
   $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${nlBox(p.id)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
-  mountCanvas();enhance(p);shareWire(p);nlWire(p.id);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
+  mountCanvas();enhance(p);shareWire(p);nlWire(p.id);clubBoxLoad(p);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
   document.getElementById('dteaser')?.addEventListener('click',()=>$('#reviews')?.scrollIntoView({behavior:'smooth',block:'start'}));document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   if(/[?&]try=1/.test(location.search))setTimeout(()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}),400);
   $('#toRv')?.addEventListener('click',e=>{e.preventDefault();$('#reviews').scrollIntoView({behavior:'smooth'})});
