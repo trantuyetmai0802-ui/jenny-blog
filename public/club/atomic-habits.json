@@ -5,8 +5,28 @@
  "author": "James Clear",
  "isbn10": "0735211299",
  "cover": "https://covers.openlibrary.org/b/id/12886417-L.jpg",
- "start": "2027-01-04",
+ "start": "2026-12-21",
  "oneLine": "Big results don't come from big moves; they come from small, repeatable behaviours that compound quietly until they become who you are.",
+ "videoAlts": [
+  {
+   "yt": "btp-sbwb7zM",
+   "title": "Atomic Habits Summary & Review (Animated)",
+   "by": "Successful By Design",
+   "len": "9:59"
+  },
+  {
+   "yt": "_u8lxBrIm0c",
+   "title": "Atomic Habits by James Clear: Core Message",
+   "by": "Productivity Game",
+   "len": "8:37"
+  },
+  {
+   "yt": "1gdkBt9it84",
+   "title": "Atomic Habits: Tiny Changes, Remarkable Results",
+   "by": "After Skool",
+   "len": "9:05"
+  }
+ ],
  "days": [
   {
    "day": "Mon",
@@ -21,7 +41,7 @@
     "by": "James Clear · APB Speakers",
     "len": "8:04"
    },
-   "chapters": "Ch. 1 (first half)",
+   "chapters": "Chapter 1 (first half)",
    "try": "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
    "vocab": [
     {
@@ -73,42 +93,104 @@
     "The idea that stayed with me is…",
     "One thing I'll change is…"
    ],
+   "sum": "Tiny daily improvements look like nothing at first, but over time they multiply into remarkable results.",
+   "tries": [
+    "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
+    "**Do it once today**, even if it feels too small to matter.",
+    "**Write down one thing** you want to be 1% better at this week.",
+    "**Mark today on a calendar** so you can see your chain start to grow."
+   ],
    "seed": [
     {
+     "id": "s-mon-6",
+     "q": 2,
+     "name": "Chloe, France",
+     "text": "Yes, piano. I started at 35 because I always dreamed of it. For two months I practised every evening, but my hands were still slow and my songs sounded terrible. One night my daughter laughed, and I closed the piano and never opened it again. Now I see I quit right in the valley of disappointment. The progress was there, I just could not see it yet. This week I will open the piano again, only for five minutes a day.",
+     "date": "2026-12-21",
+     "likes": 14,
+     "replies": [
+      {
+       "name": "Maria, Brazil",
+       "text": "Please open the piano again! Five minutes is perfect."
+      },
+      {
+       "name": "Lan, Vietnam",
+       "text": "Same story with my guitar. Let's both start again this week."
+      }
+     ]
+    },
+    {
+     "id": "s-mon-7",
+     "q": 5,
+     "name": "Ngoc, Vietnam",
+     "text": "If I live exactly like today, I will be a little more tired and a lot more stressed. Today I scrolled my phone for almost two hours and I did not move my body at all. Two hours a day is more than 700 hours in one year! That is scary. But the good news from this lesson is the same math works the other way. If I change just one small thing, like a ten-minute walk, it also adds up. So my answer is: I don't want to live exactly like today.",
+     "date": "2026-12-21",
+     "likes": 11,
+     "replies": [
+      {
+       "name": "Yuki, Japan",
+       "text": "700 hours! I need to count my phone time too."
+      }
+     ]
+    },
+    {
+     "id": "s-mon-0",
      "q": 1,
      "name": "Lan, Vietnam",
      "text": "Reading English. I will read just one page every night before bed. One page is so small that I can't say no.",
-     "date": "2027-01-04"
+     "date": "2026-12-21",
+     "likes": 9,
+     "replies": []
     },
     {
-     "q": 1,
-     "name": "Maria, Brazil",
-     "text": "Walking. Today I walked 10 minutes after lunch. Tomorrow I will try 11 minutes!",
-     "date": "2027-01-04"
-    },
-    {
-     "q": 2,
-     "name": "Aisha, Nigeria",
-     "text": "Yes, the gym. I went for three weeks and my body looked the same, so I stopped. Now I understand I was on the plateau.",
-     "date": "2027-01-04"
-    },
-    {
+     "id": "s-mon-3",
      "q": 3,
      "name": "Yuki, Japan",
      "text": "Checking my phone in bed. Five minutes every night feels harmless, but it is more than 30 hours a year.",
-     "date": "2027-01-04"
+     "date": "2026-12-21",
+     "likes": 6,
+     "replies": []
     },
     {
+     "id": "s-mon-1",
+     "q": 1,
+     "name": "Maria, Brazil",
+     "text": "Walking. Today I walked 10 minutes after lunch. Tomorrow I will try 11 minutes!",
+     "date": "2026-12-21",
+     "likes": 4,
+     "replies": []
+    },
+    {
+     "id": "s-mon-2",
+     "q": 2,
+     "name": "Aisha, Nigeria",
+     "text": "Yes, the gym. I went for three weeks and my body looked the same, so I stopped. Now I understand I was on the plateau.",
+     "date": "2026-12-21",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-mon-4",
      "q": 4,
      "name": "Sofia, Italy",
      "text": "My English speaking. I study a lot but I still feel shy. Maybe I am close to the melting point.",
-     "date": "2027-01-04"
+     "date": "2026-12-21",
+     "likes": 0,
+     "replies": [
+      {
+       "name": "Aisha, Nigeria",
+       "text": "You write very well. Keep going, the ice is melting!"
+      }
+     ]
     },
     {
+     "id": "s-mon-5",
      "q": 5,
      "name": "Priya, India",
      "text": "Honestly, a little tired and a little bored. This question made me want to change one small thing this week.",
-     "date": "2027-01-04"
+     "date": "2026-12-21",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -125,7 +207,7 @@
     "by": "James Clear · EntreLeadership",
     "len": "4:17"
    },
-   "chapters": "Ch. 1 (second half)",
+   "chapters": "Chapter 1 (second half)",
    "try": "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
    "vocab": [
     {
@@ -177,36 +259,86 @@
     "Every day I will…",
     "I used to focus on…, now I…"
    ],
+   "sum": "Goals tell you where you want to go, but a good daily system is what actually gets you there.",
+   "tries": [
+    "**Write your goal in one line**, then write the daily routine that serves it.",
+    "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
+    "**Do the routine today** without checking how close you are to the goal.",
+    "**Remove one step** that makes your routine harder than it needs to be."
+   ],
    "seed": [
     {
-     "q": 1,
-     "name": "Hana, South Korea",
-     "text": "My goal is to pass IELTS. My system: 20 minutes of listening every morning on the bus.",
-     "date": "2027-01-05"
-    },
-    {
+     "id": "s-tue-5",
      "q": 2,
-     "name": "Emma, Germany",
-     "text": "I lost 5 kilos for my wedding, then I gained them back. I had a goal, but no system after the day.",
-     "date": "2027-01-05"
+     "name": "Rosa, Peru",
+     "text": "Yes, with saving money. Last year I saved for a trip to Japan and I was so proud. I cooked at home, I didn't buy clothes, I checked every price. Then I went on the trip and came back, and after one month my savings were zero again. I think the goal was the trip, not the habit. When the trip was over, my reason was over too. Now I want a system: 10% of my salary goes to savings on payday, before I can spend it.",
+     "date": "2026-12-22",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Hana, South Korea",
+       "text": "Paying yourself first is such a good system. I will try it."
+      }
+     ]
     },
     {
+     "id": "s-tue-6",
      "q": 3,
-     "name": "Fatima, Morocco",
-     "text": "Yes! I'll be happy when I have a bigger house. But my small house is already full of good people.",
-     "date": "2027-01-05"
+     "name": "Amira, Jordan",
+     "text": "All the time! I'll be happy when my English is perfect. I'll be happy when my kids are older. I'll be happy when I have a better job. This lesson made me laugh a little, because these 'whens' never really come. Today I tried something different: I was happy because I read one page in English and I understood most of it. Small, but real.",
+     "date": "2026-12-22",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Carmen, Mexico",
+       "text": "Understanding one page in English is a big win!"
+      }
+     ]
     },
     {
+     "id": "s-tue-3",
      "q": 4,
      "name": "Linh, Vietnam",
      "text": "I make tea at 6 a.m. and write three lines in my journal. It works because it is so easy.",
-     "date": "2027-01-05"
+     "date": "2026-12-22",
+     "likes": 5,
+     "replies": []
     },
     {
+     "id": "s-tue-1",
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "I lost 5 kilos for my wedding, then I gained them back. I had a goal, but no system after the day.",
+     "date": "2026-12-22",
+     "likes": 3,
+     "replies": []
+    },
+    {
+     "id": "s-tue-0",
+     "q": 1,
+     "name": "Hana, South Korea",
+     "text": "My goal is to pass IELTS. My system: 20 minutes of listening every morning on the bus.",
+     "date": "2026-12-22",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-tue-2",
+     "q": 3,
+     "name": "Fatima, Morocco",
+     "text": "Yes! I'll be happy when I have a bigger house. But my small house is already full of good people.",
+     "date": "2026-12-22",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-tue-4",
      "q": 5,
      "name": "Carmen, Mexico",
      "text": "Goal: speak better English. System: I read today's lesson out loud after I wash the dishes.",
-     "date": "2027-01-05"
+     "date": "2026-12-22",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -223,7 +355,7 @@
     "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
     "len": "9:41"
    },
-   "chapters": "Ch. 2",
+   "chapters": "Chapter 2",
    "try": "**Write one identity sentence**: \"I am the kind of person who…\"",
    "vocab": [
     {
@@ -275,42 +407,99 @@
     "Today I cast a vote for…",
     "I want to become someone who…"
    ],
+   "sum": "Decide who you want to become, and prove it to yourself with small wins every day.",
+   "tries": [
+    "**Write one identity sentence**: \"I am the kind of person who…\"",
+    "**Do one small action** today that proves that sentence true.",
+    "**Say it out loud in English** once, then read it again before bed.",
+    "**Notice one old label** you use about yourself and rewrite it kindly."
+   ],
    "seed": [
     {
-     "q": 1,
-     "name": "Grace, Philippines",
-     "text": "I am the kind of person who finishes what she starts.",
-     "date": "2027-01-06"
+     "id": "s-wed-6",
+     "q": 4,
+     "name": "Lucia, Argentina",
+     "text": "Yes. For many years I said \"I am not a sporty person\". At school I was always the last one picked for the team, and I believed it was just who I am. Last month I started walking with a neighbour every morning, only twenty minutes. Yesterday she said \"you are a walker now\" and I felt something change inside. Maybe I can let the old story go, one walk at a time.",
+     "date": "2026-12-23",
+     "likes": 13,
+     "replies": [
+      {
+       "name": "Ana, Spain",
+       "text": "\"You are a walker now\" made me smile. Your neighbour is a good friend."
+      },
+      {
+       "name": "Mei, China",
+       "text": "One walk at a time. I love this."
+      }
+     ]
     },
     {
-     "q": 1,
-     "name": "Nadia, Ukraine",
-     "text": "I am the kind of person who speaks English every day, even with mistakes.",
-     "date": "2027-01-06"
-    },
-    {
-     "q": 2,
-     "name": "Mei, China",
-     "text": "\"I'm not a smoker\" sounds like me. When it is part of who you are, you don't need to fight every day.",
-     "date": "2027-01-06"
-    },
-    {
-     "q": 3,
-     "name": "Ana, Spain",
-     "text": "I put on my running shoes and walked around the block. Small, but it was a vote for \"I am an active person\".",
-     "date": "2027-01-06"
-    },
-    {
+     "id": "s-wed-4",
      "q": 4,
      "name": "Thu, Vietnam",
      "text": "\"I am bad at English.\" I said this for ten years. I want to let it go.",
-     "date": "2027-01-06"
+     "date": "2026-12-23",
+     "likes": 10,
+     "replies": [
+      {
+       "name": "Nadia, Ukraine",
+       "text": "Your English is good! Let it go 😊"
+      }
+     ]
     },
     {
+     "id": "s-wed-1",
+     "q": 1,
+     "name": "Nadia, Ukraine",
+     "text": "I am the kind of person who speaks English every day, even with mistakes.",
+     "date": "2026-12-23",
+     "likes": 7,
+     "replies": []
+    },
+    {
+     "id": "s-wed-0",
+     "q": 1,
+     "name": "Grace, Philippines",
+     "text": "I am the kind of person who finishes what she starts.",
+     "date": "2026-12-23",
+     "likes": 2,
+     "replies": []
+    },
+    {
+     "id": "s-wed-2",
+     "q": 2,
+     "name": "Mei, China",
+     "text": "\"I'm not a smoker\" sounds like me. When it is part of who you are, you don't need to fight every day.",
+     "date": "2026-12-23",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-wed-3",
+     "q": 3,
+     "name": "Ana, Spain",
+     "text": "I put on my running shoes and walked around the block. Small, but it was a vote for \"I am an active person\".",
+     "date": "2026-12-23",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-wed-5",
      "q": 5,
      "name": "Olivia, Canada",
      "text": "Because one vote doesn't decide the election. You only need more good votes than bad ones.",
-     "date": "2027-01-06"
+     "date": "2026-12-23",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-wed-7",
+     "q": 1,
+     "name": "Kim, Vietnam",
+     "text": "I am the kind of person who keeps small promises to herself. When I say I will read tonight, I read, even if it is only one page.",
+     "date": "2026-12-23",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -327,7 +516,7 @@
     "by": "James Clear with Peter Attia, M.D.",
     "len": "7:33"
    },
-   "chapters": "Ch. 3",
+   "chapters": "Chapter 3",
    "try": "**Tick a box** on a habit tracker each day you do it.",
    "vocab": [
     {
@@ -379,36 +568,81 @@
     "To make it easier, I will…",
     "My habit tracker today shows…"
    ],
+   "sum": "To build a good habit, make it obvious, attractive, easy and satisfying.",
+   "tries": [
+    "**Make it obvious**: put one cue for a good habit where you will see it.",
+    "**Make it attractive**: pair the habit with something you enjoy.",
+    "**Make it easy**: cut the habit down until it takes two minutes.",
+    "**Make it satisfying**: tick a box on a habit tracker when you do it."
+   ],
    "seed": [
     {
-     "q": 1,
-     "name": "Sara, Egypt",
-     "text": "Make it attractive. I always choose habits I don't enjoy, then I quit.",
-     "date": "2027-01-07"
+     "id": "s-thu-6",
+     "q": 5,
+     "name": "Jasmine, Malaysia",
+     "text": "Online shopping at night. I deleted the shopping apps from my phone and logged out on my laptop, so now buying something takes five or six steps. Last night I wanted new shoes, but I was too lazy to type my password. In the morning I didn't want them anymore!",
+     "date": "2026-12-24",
+     "likes": 11,
+     "replies": [
+      {
+       "name": "Sara, Egypt",
+       "text": "Too lazy to type the password, that's the trick!"
+      }
+     ]
     },
     {
+     "id": "s-thu-5",
+     "q": 2,
+     "name": "Elena, Romania",
+     "text": "I put my yoga mat on the floor next to my bed before I sleep. In the morning I literally step on it when I get up, so I don't have to think. I also put a small card on it that says \"just one stretch\". Some days I only do one stretch and go, but most days I stay for ten minutes. Before, the mat was rolled up in the closet and I used it maybe once a month.",
+     "date": "2026-12-24",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-thu-1",
      "q": 2,
      "name": "Huong, Vietnam",
      "text": "I left my English notebook open on the kitchen table. I see it every morning with my coffee.",
-     "date": "2027-01-07"
+     "date": "2026-12-24",
+     "likes": 4,
+     "replies": []
     },
     {
+     "id": "s-thu-0",
+     "q": 1,
+     "name": "Sara, Egypt",
+     "text": "Make it attractive. I always choose habits I don't enjoy, then I quit.",
+     "date": "2026-12-24",
+     "likes": 0,
+     "replies": []
+    },
+    {
+     "id": "s-thu-2",
      "q": 3,
      "name": "Julia, Poland",
      "text": "I only listen to my favourite podcast while I clean the house. Now I almost want to clean!",
-     "date": "2027-01-07"
+     "date": "2026-12-24",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-thu-3",
      "q": 4,
      "name": "Rina, Indonesia",
      "text": "Yoga for 30 minutes becomes: roll out the mat and do one stretch.",
-     "date": "2027-01-07"
+     "date": "2026-12-24",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-thu-4",
      "q": 5,
      "name": "Chloe, France",
      "text": "Online shopping. I deleted the app and logged out on my laptop. Now it takes too many steps.",
-     "date": "2027-01-07"
+     "date": "2026-12-24",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -425,7 +659,7 @@
     "by": "James Clear with Peter Attia, M.D.",
     "len": "10:02"
    },
-   "chapters": "Ch. 6–7",
+   "chapters": "Chapters 6–7",
    "try": "**Put one good cue in sight** and hide one bad one.",
    "vocab": [
     {
@@ -477,36 +711,81 @@
     "My new cue is…",
     "Without willpower, I…"
    ],
+   "sum": "Don't rely on willpower: shape your surroundings so the good choice is the easy one.",
+   "tries": [
+    "**Put one good cue in sight**, such as a book on your pillow.",
+    "**Hide one bad cue**: move your phone or snacks out of reach.",
+    "**Give one space one job**, like a chair only for reading.",
+    "**Add one step** between you and a bad habit, like logging out of an app."
+   ],
    "seed": [
     {
+     "id": "s-fri-5",
+     "q": 1,
+     "name": "Bich, Vietnam",
+     "text": "The kitchen, after 9 p.m. I am tired, the house is quiet, and the snacks are in the cupboard right next to the kettle. Every time I make tea, I see the cookies and I take two, or five. I always thought I had no willpower. After this lesson, I think the problem is that the cookies live in the wrong place. Tonight I will move them to the top shelf and put fruit next to the kettle instead.",
+     "date": "2026-12-25",
+     "likes": 15,
+     "replies": [
+      {
+       "name": "Isabel, Chile",
+       "text": "Fruit next to the kettle, great idea. Tell us tomorrow how it went!"
+      }
+     ]
+    },
+    {
+     "id": "s-fri-6",
+     "q": 3,
+     "name": "Isabel, Chile",
+     "text": "Partly yes. I don't think they are robots, I think they are clever. My friend who never eats sweets simply doesn't buy them. She is not stronger than me, she just doesn't fight the same battle every evening.",
+     "date": "2026-12-25",
+     "likes": 6,
+     "replies": []
+    },
+    {
+     "id": "s-fri-0",
      "q": 1,
      "name": "Leila, Iran",
      "text": "The kitchen at night. The snacks are right in front of me.",
-     "date": "2027-01-08"
+     "date": "2026-12-25",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-fri-1",
      "q": 2,
      "name": "Mai, Vietnam",
      "text": "I moved the fruit bowl to the middle of the table and put the cookies in a high cupboard.",
-     "date": "2027-01-08"
+     "date": "2026-12-25",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-fri-2",
      "q": 3,
      "name": "Elena, Romania",
      "text": "I agree. My friend who never eats sweets simply doesn't keep any at home. It's not magic.",
-     "date": "2027-01-08"
+     "date": "2026-12-25",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-fri-3",
      "q": 4,
      "name": "Amara, Kenya",
      "text": "The bed and my phone. I go to bed early but then I scroll for an hour.",
-     "date": "2027-01-08"
+     "date": "2026-12-25",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-fri-4",
      "q": 5,
      "name": "Nora, Turkey",
      "text": "I charge my phone in the living room now, not next to my bed. I slept better two nights in a row.",
-     "date": "2027-01-08"
+     "date": "2026-12-25",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -524,7 +803,7 @@
     "by": "James Clear · CBS Mornings",
     "len": "4:47"
    },
-   "chapters": "Ch. 11–13 (optional)",
+   "chapters": "Chapters 11–13 (optional)",
    "try": "**Set out tomorrow's tools** tonight, such as gym clothes, a book or your English notebook.",
    "vocab": [
     {
@@ -576,36 +855,81 @@
     "Tonight I will set out…",
     "On hard days I can still…"
    ],
+   "sum": "Start any new habit with a version that takes less than two minutes, and just show up.",
+   "tries": [
+    "**Shrink one habit** until it takes less than two minutes.",
+    "**Set out tomorrow's tools** tonight: clothes, a book or your English notebook.",
+    "**Do the two-minute version today** and stop when the time is up.",
+    "**Write down the full version** you will grow it into later."
+   ],
    "seed": [
     {
+     "id": "s-sat-5",
+     "q": 1,
+     "name": "Helen, UK",
+     "text": "Running a marathon. I read one inspiring article, bought expensive shoes and made a plan for five runs a week. I ran three times in the first week and then my knee hurt and I felt like a failure. The habit was simply too big for a person who was not running at all. If I start again, my two-minute version is putting on the shoes and stepping outside. That's it.",
+     "date": "2026-12-26",
+     "likes": 10,
+     "replies": [
+      {
+       "name": "Trang, Vietnam",
+       "text": "Shoes on and step outside. That is my plan too."
+      }
+     ]
+    },
+    {
+     "id": "s-sat-6",
+     "q": 4,
+     "name": "Trang, Vietnam",
+     "text": "Opening the club page and pressing Listen. Once I hear the first sentence, I usually want to read the rest out loud too.",
+     "date": "2026-12-26",
+     "likes": 5,
+     "replies": []
+    },
+    {
+     "id": "s-sat-0",
      "q": 1,
      "name": "Isabel, Argentina",
      "text": "\"Write every day for one hour.\" I lasted four days.",
-     "date": "2027-01-09"
+     "date": "2026-12-26",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sat-1",
      "q": 2,
      "name": "Kim, Vietnam",
      "text": "Learn English becomes: read one sentence out loud. Today I read the whole paragraph!",
-     "date": "2027-01-09"
+     "date": "2026-12-26",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sat-2",
      "q": 3,
      "name": "Zara, Pakistan",
      "text": "Yes. On bad days showing up is the win. Being good comes later.",
-     "date": "2027-01-09"
+     "date": "2026-12-26",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sat-3",
      "q": 4,
      "name": "Ngoc, Vietnam",
      "text": "Open this club page and press Listen. After that, it is easy to continue.",
-     "date": "2027-01-09"
+     "date": "2026-12-26",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sat-4",
      "q": 5,
      "name": "Hannah, USA",
      "text": "Put on my walking shoes. Most days I end up walking anyway.",
-     "date": "2027-01-09"
+     "date": "2026-12-26",
+     "likes": 0,
+     "replies": []
     }
    ]
   },
@@ -615,7 +939,7 @@
    "n": 7,
    "label": "Bonus",
    "title": "Habit stacking and never missing twice",
-   "intro": "Today is the last lesson of the week: two simple tools to keep your new habits alive. Link a new habit to an old one, and when you slip, get back on track fast. After that, join the Sunday circle if you can.",
+   "intro": "Today is the last lesson of the week: two simple tools to keep your new habits alive. Link a new habit to an old one, and when you slip, get back on track fast.",
    "text": "You already have dozens of habits. You brush your teeth, make coffee and check your phone, often without thinking. James Clear suggests using these old habits as anchors for new ones. He calls it habit stacking.\n\nThe formula is simple: \"After I do my current habit, I will do my new habit.\" After I pour my morning coffee, I will write one sentence in English. After I sit down for dinner, I will say one thing I am grateful for. The old habit becomes the cue for the new one, so you don't need to remember it.\n\nBut even with a good plan, you will miss a day. Everyone does. Life gets in the way. Clear's rule for this moment is short: never miss twice.\n\nMissing once is an accident. Missing twice is the start of a new habit, the wrong one. The first mistake is never the one that ruins you. It is the spiral of mistakes that follows.\n\nSo be kind to yourself when you slip, and get back on track the very next day. Even doing a little is better than doing nothing. Progress is not about being perfect. It is about coming back.",
    "video": {
     "yt": "5g2Kyc8Ra5U",
@@ -623,7 +947,7 @@
     "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
     "len": "9:14"
    },
-   "chapters": "Ch. 5 and 16 (optional)",
+   "chapters": "Chapters 5 and 16 (optional)",
    "try": "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice.",
    "vocab": [
     {
@@ -678,11 +1002,11 @@
    "circle": {
     "slots": [
      {
-      "utc": "2027-01-10T13:00:00Z",
+      "utc": "2026-12-27T13:00:00Z",
       "label": "Circle A"
      },
      {
-      "utc": "2027-01-11T01:00:00Z",
+      "utc": "2026-12-28T01:00:00Z",
       "label": "Circle B"
      }
     ],
@@ -701,47 +1025,104 @@
      ]
     ],
     "vote": [
-     "The Power of Habit",
-     "The 7 Habits of Highly Effective People",
-     "Deep Work"
+     "The Psychology of Money",
+     "Mindset",
+     "Ikigai"
     ]
    },
+   "sum": "Link each new habit to one you already have, and if you slip once, never miss twice.",
+   "tries": [
+    "**Write one habit stack**: \"After I [old habit], I will [new habit].\"",
+    "**Try your stack once today.**",
+    "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice.",
+    "**Look back at your week** and tick every day you showed up."
+   ],
    "seed": [
     {
+     "id": "s-sun-7",
+     "q": 5,
+     "name": "Van, Vietnam",
+     "text": "Lesson 3, about identity. I always said \"I am bad at English\". This week I read out loud every day and I shared my answers here, so I have seven small votes that say \"I am a person who speaks English\". Thank you everyone for the kind replies, it really helped me.",
+     "date": "2026-12-27",
+     "likes": 16,
+     "replies": [
+      {
+       "name": "Patricia, USA",
+       "text": "Seven votes! So proud of you."
+      },
+      {
+       "name": "Chloe, France",
+       "text": "See you next week, Van."
+      }
+     ]
+    },
+    {
+     "id": "s-sun-6",
+     "q": 3,
+     "name": "Patricia, USA",
+     "text": "Thursday. My son was sick, I slept badly and I didn't do my English practice. On Friday morning I wanted to skip again because I felt like I had already broken the chain. Then I remembered \"never miss twice\". I did only two minutes on Friday, just one sentence out loud, but I did it. It felt like a small win, and on Saturday I did the full lesson again.",
+     "date": "2026-12-27",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Helen, UK",
+       "text": "Two minutes on Friday saved the whole week. Well done."
+      }
+     ]
+    },
+    {
+     "id": "s-sun-0",
      "q": 1,
      "name": "Lucia, Peru",
      "text": "Making coffee. I do it every single morning without thinking.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sun-1",
      "q": 2,
      "name": "Trang, Vietnam",
      "text": "After I pour my morning coffee, I will read one new English word out loud.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sun-2",
      "q": 3,
      "name": "Ines, Portugal",
      "text": "I missed my run on Wednesday because of the rain. On Thursday I ran anyway, slowly.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sun-3",
      "q": 4,
      "name": "Ayumi, Japan",
      "text": "Missing twice is the start of a new habit, the habit of not doing it.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sun-4",
      "q": 5,
      "name": "Bich, Vietnam",
      "text": "Environment beats willpower. I already moved my phone out of the bedroom.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     },
     {
+     "id": "s-sun-5",
      "q": 5,
      "name": "Rosa, Colombia",
      "text": "1% better every day. I will keep reading out loud with this club.",
-     "date": "2027-01-10"
+     "date": "2026-12-27",
+     "likes": 0,
+     "replies": []
     }
    ]
   }
