@@ -151,11 +151,16 @@ details.dc summary{cursor:pointer}
 .feat h2 a{text-decoration:none}
 .feat p{font:16px/1.65 "Be Vietnam Pro",sans-serif;margin:0 0 18px;color:#3a3a4a}
 #bcx:empty{display:none}
-.bcx{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;border-radius:14px;background:#e2efe5;border:1.5px solid #2f7d4f;color:#3d5546;text-decoration:none;font-family:"Be Vietnam Pro",sans-serif;box-shadow:0 8px 20px rgba(47,125,79,.18);transition:transform .2s}
-.bcx:hover{transform:translateY(-2px)}
-.bcx small{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#2f7d4f}
-.bcx b{font-size:18px;line-height:1.3;color:#173c33;margin:2px 0 2px}.bcx span{font-size:13.5px;line-height:1.45}
-.bcx em{font-style:normal;margin-top:10px;align-self:flex-start;padding:9px 16px;border-radius:999px;background:#2f7d4f;color:#fff;font-weight:700;font-size:14px}
+.bcx{display:block;overflow:hidden;border-radius:16px;background:#fbfaf5;border:1px solid #cfe0d3;color:#3d5546;text-decoration:none;font-family:"Be Vietnam Pro",sans-serif;box-shadow:0 10px 26px rgba(23,60,51,.13);transition:transform .2s,box-shadow .2s}
+.bcx:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(23,60,51,.18)}
+.bcx .bct{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 16px;background:#2f7d4f;color:#fff;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.bcx .bcl{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.18);font-size:10.5px;letter-spacing:.08em;color:#fff}.bcx .bcl i{width:7px;height:7px;border-radius:50%;background:#7dff9e;box-shadow:0 0 0 0 rgba(125,255,158,.7);animation:bcp 1.8s infinite}
+@keyframes bcp{70%{box-shadow:0 0 0 7px rgba(125,255,158,0)}100%{box-shadow:0 0 0 0 rgba(125,255,158,0)}}
+.bcx .bcb{display:flex;flex-direction:column;gap:3px;padding:14px 16px 16px}
+.bcx b{font-size:18px;line-height:1.25;color:#173c33}.bcx span{font-size:13.5px;line-height:1.45;color:#5b6b60}
+.bcx .bcd{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 4px}.bcx .bcd u{height:6px;border-radius:3px;background:#dfe8e1}.bcx .bcd u.on{background:#2f7d4f}.bcx .bcd u.now{background:#efc55a}
+.bcx .bcs{font-size:12.5px;font-weight:600;color:#2f7d4f}
+.bcx em{font-style:normal;display:block;margin-top:12px;padding:11px 14px;border-radius:10px;background:#2f7d4f;color:#fff;font-weight:700;font-size:14.5px;text-align:center}
 @media(min-width:1024px){.bh{grid-template-columns:190px minmax(0,1fr) 250px!important;align-items:start}#bcx{align-self:start}}
 @media(max-width:1023px){.bh>#bcx{display:block;grid-column:1/-1;margin-top:16px}}
 @media(max-width:520px){.logo small{display:none}.logo .mk{width:40px!important;height:40px!important}#siteName{font-size:21px!important}.logo{gap:9px!important}.mast .acct{gap:6px!important}.mast .acct .getapp{padding:0!important;width:38px;justify-content:center}.mast .acct .getapp .gal{display:none}.mast .acct .getapp svg{width:18px!important;height:18px!important}}
@@ -804,10 +809,13 @@ function clubCard(){const c=clubNow();if(!c)return'';const w=c.w,d=new Date(w.st
   return`<a class="hwk" href="/club/${esc(w.slug)}"><img src="${esc(w.cover)}" alt="" loading="lazy"><span><small>${c.now?'This week':'Starts '+d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</small><b>${esc(w.title)}</b><em>by ${esc(w.author)}</em></span></a>`}
 // Book page: invite readers to the Book Club week for this book (top-right box).
 function clubBox(p){const w=clubWeeks&&clubWeeks.find(x=>x.post===p.id);
-  if(!w)return CLUB[p.id]?`<a class="bcx" href="${CLUB[p.id]}"><small>📚 Book Club</small><b>Read it together in 7 days</b><span>Free, online, one lesson a day</span><em>Join the Book Club →</em></a>`:'';
+  const card=(top,body,btn)=>`<a class="bcx" href="${w?'/club/'+esc(w.slug):CLUB[p.id]}"><div class="bct">📚 Book Club${top}</div><div class="bcb">${body}<em>${btn}</em></div></a>`;
+  if(!w)return CLUB[p.id]?card('','<b>Read it together in 7 days</b><span>One short lesson a day · free, online</span>','Join the Book Club →'):'';
   const st0=new Date(w.start+'T00:00:00'),now=Date.now(),end=+st0+7*864e5,fd=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
-  const when=now<+st0?`Starts ${fd(st0)}`:now<end?`Happening now · Day ${Math.floor((now-st0)/864e5)+1} of 7`:'Past week · join at your own pace';
-  return`<a class="bcx" href="/club/${esc(w.slug)}"><small>📚 Book Club</small><b>Read it together in 7 days</b><span>${when} · free</span><em>Join the Book Club →</em></a>`}
+  if(now<+st0)return card('','<b>Read it together in 7 days</b><span>One short lesson a day · free, online</span><span class="bcs" style="margin-top:8px">Starts '+fd(st0)+'</span>','Join the Book Club →');
+  if(now<end){const d=Math.floor((now-st0)/864e5)+1;
+    return card('<span class="bcl"><i></i>Live</span>',`<b>Read it together</b><span>One lesson a day for 7 days · free</span><div class="bcd">${[1,2,3,4,5,6,7].map(k=>`<u class="${k<d?'on':k===d?'now':''}"></u>`).join('')}</div><span class="bcs">Day ${d} of 7 · join anytime</span>`,"Join today's lesson →")}
+  return card('','<b>Read it together in 7 days</b><span>Past week · all 7 lessons are open, go at your own pace</span>','Open the Book Club →')}
 function clubBoxLoad(p){if(clubWeeks)return;fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#bcx');if(el)el.innerHTML=clubBox(p)}).catch(()=>{})}
 // Hero: animated "how a summary works" card built from today's book (lessons tick in, then the challenge).
 function demoCard(p){const L=[...String(p.body||'').matchAll(/^##\s+Lesson\s+(\d+):\s*(.+)$/gm)].map(m=>m[2].replace(/[*_`=]/g,''));if(L.length<3||!p.book)return'';
