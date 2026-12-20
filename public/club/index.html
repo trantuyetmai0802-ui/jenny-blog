@@ -326,6 +326,15 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
 .rb,.rb.coachb{border:1px solid rgba(28,34,64,.2);background:#fff;color:var(--ink);font-weight:500;font-size:13.5px;padding:6px 13px}
 .rb:hover,.rb.coachb:hover{background:#f1ede2}
 .rb.on,.rb.on:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lhd{text-align:center;padding:6px 0 4px;margin-bottom:8px}
+.lhd .lmeta{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#a8842c}
+.lhd .bars{display:inline-flex;gap:4px;align-items:center}.lhd .bars i{display:block;width:3px;height:14px;border-radius:2px;background:var(--gold)}.lhd .bars i:nth-child(2){height:20px}
+.card .lhd h2{margin:0;font-size:36px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--red)}
+.lhd .orn{display:flex;align-items:center;gap:14px;max-width:320px;margin:14px auto 0;color:var(--gold);font-size:14px}.lhd .orn::before,.lhd .orn::after{content:"";flex:1;height:1.5px;background:linear-gradient(90deg,transparent,var(--gold))}.lhd .orn::after{background:linear-gradient(90deg,var(--gold),transparent)}
+@media (max-width:700px){.card .lhd h2{font-size:28px}}
+.step .shd{background:#efe4c4;border-left:5px solid var(--gold);border-radius:12px;padding:12px 18px;margin:0 0 14px}
+.step .shd h3{margin:0}
+.lhd+.step{border-top:0;margin-top:4px}
 </style>
 </head>
 <body>
@@ -572,9 +581,9 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
   <table class="ag">${c.agenda.map(a=>`<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td></tr>`).join('')}</table>
   <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
 function lessonView(d){
-  return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
-  <div class="step"><div class="sk">Step 1 · Read</div><h3>Lesson highlights</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
-  <div class="step"><div class="sk">Step 2 · Watch</div><h3>Today's video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
+  return `<article class="card"><header class="lhd"><p class="lmeta"><span class="bars"><i></i><i></i><i></i></span>Day ${cur+1} of 7 · ${d.label?'Bonus lesson':'Lesson '+d.n}<span class="bars"><i></i><i></i><i></i></span></p><h2>${esc(d.title)}</h2><div class="orn"><span>✦</span></div></header>
+  <div class="step"><div class="shd"><div class="sk">Step 1 · Read</div><h3>Lesson highlights</h3></div><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
+  <div class="step"><div class="shd"><div class="sk">Step 2 · Watch</div><h3>Today's video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3></div><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
   <section class="prac" id="prac"><div class="pk">✅ Step 3</div><h4>Today's practice challenge</h4><p class="ps">${d.tries&&d.tries.length?`${Math.min(4,d.tries.length)} small actions from today's lesson. Tick each one as you do it.`:`Small actions from ${esc(W.title)}. Tick each one as you do it.`}</p>
    ${d.tries&&d.tries.length?'':`<p class="tip">From today's lesson: ${esc(strip(d.try))}</p>`}
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
