@@ -340,64 +340,168 @@
   },
   {
    "day": "Sat",
-   "kind": "practice",
-   "title": "Practice day",
-   "chapters": "Ch. 11–17 (optional)",
-   "tries": [
-    "**Move your phone** to another room for your next hour of focus.",
-    "**Pair a habit you need** with something you enjoy, like a podcast during chores.",
-    "**Add one step of friction** to a bad habit, like logging out of an app.",
-    "**Set out tomorrow's tools** tonight, such as gym clothes or a notebook.",
-    "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice."
+   "kind": "lesson",
+   "n": 6,
+   "label": "Bonus",
+   "title": "Make it easy: the two-minute rule",
+   "intro": "Today is a bonus lesson from the third law, make it easy. You'll learn a tiny trick for days when you have no energy: shrink the habit until it takes less than two minutes.",
+   "text": "Most people make the same mistake when they start a new habit. They try to do too much, too soon. They plan to run five kilometres, read a whole chapter or study English for an hour. After a few days, life gets busy and the plan falls apart.\n\nJames Clear suggests a simple fix called the two-minute rule. When you start a new habit, it should take less than two minutes to do. In other words, shrink the habit until it feels almost too easy. \"Read before bed each night\" becomes \"read one page\". \"Do thirty minutes of yoga\" becomes \"take out my yoga mat\". \"Study English\" becomes \"open my English notebook\".\n\nThis sounds too easy, and that is the point. The goal is not to finish the task. The goal is to show up. A habit must be established before it can be improved. You cannot improve a habit that doesn't exist.\n\nThe first two minutes act like a doorway. Once you open the book or put on your running shoes, it is much easier to continue. And on hard days, two minutes is still a win.\n\nMaster the art of showing up. Then make it bigger, one small step at a time.",
+   "video": {
+    "yt": "GECcjrYHH8w",
+    "title": "How small habits and a two-minute rule can help your productivity",
+    "by": "James Clear · CBS Mornings",
+    "len": "4:47"
+   },
+   "chapters": "Ch. 11–13 (optional)",
+   "try": "**Set out tomorrow's tools** tonight, such as gym clothes, a book or your English notebook.",
+   "vocab": [
+    {
+     "word": "established",
+     "ipa": "/ɪˈstæb.lɪʃt/",
+     "meaning": "firmly in place and working",
+     "example": "A habit must be established before it can be improved."
+    },
+    {
+     "word": "fall apart",
+     "ipa": "/fɔːl əˈpɑːrt/",
+     "meaning": "to fail or stop working",
+     "example": "After a few days, the plan falls apart."
+    },
+    {
+     "word": "shrink",
+     "ipa": "/ʃrɪŋk/",
+     "meaning": "to make something smaller",
+     "example": "Shrink the habit until it takes two minutes."
+    },
+    {
+     "word": "show up",
+     "ipa": "/ʃoʊ ʌp/",
+     "meaning": "to arrive and be present, even when it's hard",
+     "example": "The goal is to show up."
+    },
+    {
+     "word": "doorway",
+     "ipa": "/ˈdɔːr.weɪ/",
+     "meaning": "an opening that leads you into something",
+     "example": "The first two minutes act like a doorway."
+    },
+    {
+     "word": "master",
+     "ipa": "/ˈmæs.tɚ/",
+     "meaning": "to learn to do something very well",
+     "example": "Master the art of showing up."
+    }
    ],
-   "question": "What is one thing you will keep from this week?",
+   "questions": [
+    "What habit have you tried before that was too big to keep?",
+    "What is the two-minute version of a habit you want to build?",
+    "\"The goal is to show up.\" Do you agree? Why or why not?",
+    "What would be your \"doorway\" action for studying English every day?",
+    "On a hard day, what is the smallest thing you could still do?"
+   ],
    "starters": [
-    "This week I learned…",
-    "The habit I'll keep is…",
-    "My favourite word this week was…"
+    "The two-minute version of my habit is…",
+    "Tonight I will set out…",
+    "On hard days I can still…"
    ]
   },
   {
    "day": "Sun",
-   "kind": "circle",
-   "title": "Sunday circle",
-   "chapters": "Ch. 18–20 (optional)",
-   "slots": [
+   "kind": "lesson",
+   "n": 7,
+   "label": "Bonus",
+   "title": "Habit stacking and never missing twice",
+   "intro": "Today is the last lesson of the week: two simple tools to keep your new habits alive. Link a new habit to an old one, and when you slip, get back on track fast. After that, join the Sunday circle if you can.",
+   "text": "You already have dozens of habits. You brush your teeth, make coffee and check your phone, often without thinking. James Clear suggests using these old habits as anchors for new ones. He calls it habit stacking.\n\nThe formula is simple: \"After I do my current habit, I will do my new habit.\" After I pour my morning coffee, I will write one sentence in English. After I sit down for dinner, I will say one thing I am grateful for. The old habit becomes the cue for the new one, so you don't need to remember it.\n\nBut even with a good plan, you will miss a day. Everyone does. Life gets in the way. Clear's rule for this moment is short: never miss twice.\n\nMissing once is an accident. Missing twice is the start of a new habit, the wrong one. The first mistake is never the one that ruins you. It is the spiral of mistakes that follows.\n\nSo be kind to yourself when you slip, and get back on track the very next day. Even doing a little is better than doing nothing. Progress is not about being perfect. It is about coming back.",
+   "video": {
+    "yt": "5g2Kyc8Ra5U",
+    "title": "Habit Stacking: Structure Your Day for Peak Focus",
+    "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
+    "len": "9:14"
+   },
+   "chapters": "Ch. 5 and 16 (optional)",
+   "try": "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice.",
+   "vocab": [
     {
-     "utc": "2027-01-10T13:00:00Z",
-     "label": "Circle A"
+     "word": "anchor",
+     "ipa": "/ˈæŋ.kɚ/",
+     "meaning": "something that holds another thing firmly in place",
+     "example": "Use old habits as anchors for new ones."
     },
     {
-     "utc": "2027-01-11T01:00:00Z",
-     "label": "Circle B"
+     "word": "formula",
+     "ipa": "/ˈfɔːr.mjə.lə/",
+     "meaning": "a fixed pattern or rule you can follow",
+     "example": "The formula is simple."
+    },
+    {
+     "word": "grateful",
+     "ipa": "/ˈɡreɪt.fəl/",
+     "meaning": "feeling thankful",
+     "example": "I will say one thing I am grateful for."
+    },
+    {
+     "word": "slip",
+     "ipa": "/slɪp/",
+     "meaning": "to make a small mistake or fall back",
+     "example": "Be kind to yourself when you slip."
+    },
+    {
+     "word": "spiral",
+     "ipa": "/ˈspaɪ.rəl/",
+     "meaning": "a situation that gets worse and worse",
+     "example": "It is the spiral of mistakes that follows."
+    },
+    {
+     "word": "get back on track",
+     "ipa": "/ɡet bæk ɑːn træk/",
+     "meaning": "to return to the right plan after a problem",
+     "example": "Get back on track the very next day."
     }
    ],
-   "agenda": [
-    [
-     "0–5 min",
-     "The host sums up the 5 lessons in slow, clear English."
+   "questions": [
+    "Which daily habit could be an anchor for a new one?",
+    "Finish this sentence: \"After I ___, I will ___.\"",
+    "When did you last miss a habit? What happened next?",
+    "Why do you think missing twice is more dangerous than missing once?",
+    "Looking back at this week, which lesson will you keep?"
+   ],
+   "starters": [
+    "After I…, I will…",
+    "When I slip, I will…",
+    "This week I learned…"
+   ],
+   "circle": {
+    "slots": [
+     {
+      "utc": "2027-01-10T13:00:00Z",
+      "label": "Circle A"
+     },
+     {
+      "utc": "2027-01-11T01:00:00Z",
+      "label": "Circle B"
+     }
     ],
-    [
-     "5–25 min",
-     "Small rooms of 4–5 by English level. Each person speaks for 2 minutes using a prompt card, then the group asks one question."
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
     ],
-    [
-     "25–30 min",
-     "Vote for next week's book and cheer for the most improved speaker."
+    "vote": [
+     "The Power of Habit",
+     "The 7 Habits of Highly Effective People",
+     "Deep Work"
     ]
-   ],
-   "prompts": [
-    "Tell us about one habit you tried this week.",
-    "Which lesson was the hardest for you, and why?",
-    "Describe your environment before and after this week.",
-    "Who do you want to become? Say it as \"I am…\"."
-   ],
-   "try": "Plan your comeback: if you miss a day, decide how you'll avoid missing twice.",
-   "vote": [
-    "The Power of Habit",
-    "The 7 Habits of Highly Effective People",
-    "Deep Work"
-   ]
+   }
   }
  ]
 }
