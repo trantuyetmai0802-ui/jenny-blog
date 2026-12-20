@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 Lessons Book Club: 15 minutes a day | 5 Book Lessons</title>
+<meta name="description" content="A free online book club for women around the world. One book a week, one lesson a day, 15 minutes: listen, read aloud, learn new words, try one small thing and share in English.">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="5 Lessons Book Club: 15 minutes a day">
+<meta property="og:description" content="One book a week, one lesson a day. Read, speak and practise English with women around the world.">
+<meta property="og:image" content="https://5booklessons.com/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1a2440;--night2:#253256;--sky:#3d5a95;--gold:#dcb64e;--olive:#5b7458;--red:#b8553f;--paper:#f6f0e0;--ink:#1c2240;--soft:#5c5a6e;--line:rgba(28,34,64,.14);--green:#3f7a52}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--night);color:var(--ink);line-height:1.6;font-size:16px}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:12px;max-width:980px;margin:0 auto;padding:14px 18px;color:#f3ead2}
+.top a{text-decoration:none}
+.logo{font-weight:800;font-size:18px}.logo span{color:var(--gold)}
+.top nav{margin-left:auto;display:flex;gap:8px}
+.top nav a{font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 40px}
+.hero{color:#f3ead2;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;padding:10px 0 22px}
+.hero img{width:120px;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:5px 6px 0 rgba(0,0,0,.3);background:#d9cfb4}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{margin:4px 0 2px;font-size:30px;line-height:1.2}
+.hero .by{opacity:.85;margin:0 0 8px}
+.hero .one{margin:0;opacity:.9;max-width:640px}
+.pill{display:inline-block;margin-top:10px;font-size:13px;background:rgba(220,182,78,.16);color:var(--gold);padding:4px 12px;border-radius:99px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:16px}
+.days button{font:inherit;border:0;border-radius:10px;padding:8px 4px;background:var(--night2);color:#f3ead2;cursor:pointer;line-height:1.25}
+.days button b{display:block;font-size:14px}.days button small{font-size:11.5px;opacity:.75}
+.days button.on{background:var(--gold);color:var(--ink)}
+.days button.done small::before{content:'✓ ';color:#7fd197}
+.days button.on.done small::before{color:var(--green)}
+.card{background:var(--paper);border-radius:14px;padding:22px 24px;margin-bottom:14px}
+.card h2{margin:0 0 4px;font-size:23px;line-height:1.3}
+.meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff8e6;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0 4px}
+.clock{font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
+.btn{font:inherit;font-size:14.5px;font-weight:600;border:0;border-radius:99px;padding:8px 16px;background:var(--sky);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.green{background:var(--green)}
+.btn:disabled{opacity:.55;cursor:default}
+.step{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.step h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:10px}
+.step h3 .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:grid;place-items:center}
+.step h3 .t{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--soft)}
+.read{font-size:17px;line-height:1.75;background:#fff;border-radius:10px;padding:14px 16px;border-left:4px solid var(--gold)}
+.read .w.hl{background:rgba(220,182,78,.45);border-radius:3px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.hint{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.v{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.v .hd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.v b{font-size:16.5px}.v .ipa{color:var(--soft);font-size:13.5px}
+.v button{margin-left:auto;border:0;background:#eef1f8;border-radius:99px;cursor:pointer;font-size:14px;padding:2px 9px}
+.v p{margin:4px 0 0;font-size:14.5px}.v .ex{font-style:italic;color:#3a3f5c}
+.try{display:flex;gap:10px;align-items:flex-start;background:#eef6ef;border-radius:10px;padding:12px 14px;font-size:16px}
+.try input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:none}
+.q{font-size:18px;font-weight:600;margin:0 0 6px}
+.lvl{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.lvl button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 11px;cursor:pointer}
+.lvl button.on{background:var(--ink);color:#fff}
+.st{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.st button{font:inherit;font-size:13.5px;border:1px dashed var(--sky);background:transparent;color:var(--sky);border-radius:8px;padding:3px 10px;cursor:pointer}
+form.post{display:grid;gap:8px}
+form.post input,form.post textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;width:100%}
+form.post textarea{min-height:84px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+.cm{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.cm li{background:#fff;border-radius:10px;padding:9px 12px;font-size:15px}
+.cm li b{font-size:14px}.cm li small{color:var(--soft);font-size:12px;margin-left:6px}
+.cm li p{margin:2px 0 0;white-space:pre-wrap}
+.ok{color:var(--green);font-weight:600}
+.list{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+table.ag{width:100%;border-collapse:collapse;font-size:15px}
+table.ag td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+table.ag td:first-child{white-space:nowrap;font-weight:600;width:90px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.slot{background:#fff;border-radius:10px;padding:10px 14px;border:1px solid var(--line)}
+.slot b{display:block}
+.vote{display:grid;gap:8px}
+.vote button{font:inherit;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;display:flex;justify-content:space-between}
+.vote button.me{border-color:var(--green);background:#eef6ef}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.side .card{margin:0}
+.side h3{margin:0 0 6px;font-size:17px}
+.prog{height:8px;background:#e6dec8;border-radius:99px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--green);border-radius:99px}
+footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;padding:0 18px 30px}
+#sheet{display:none}
+@media (max-width:700px){.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button b{font-size:12.5px}.days button small{display:none}.top nav a.hm{display:none}}
+@media print{body{background:#fff}.top,.days,#app,.side,footer,.hero .pill{display:none!important}.hero{color:var(--ink)}#sheet{display:block}
+ #sheet h2{font-size:18px;margin:18px 0 4px;page-break-after:avoid}#sheet table{width:100%;border-collapse:collapse;font-size:12.5px}#sheet td,#sheet th{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}#sheet .day{page-break-inside:avoid}#sheet .lines{border-bottom:1px solid #999;height:26px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a></nav></header>
+<div class="wrap">
+  <section class="hero" id="hero"></section>
+  <div class="days" id="days" role="tablist" aria-label="Days of the week"></div>
+  <main id="app"><div class="card">Loading this week's book…</div></main>
+  <div class="side">
+    <section class="card" id="me"></section>
+    <section class="card" id="join">
+      <h3>Join the Book Club</h3>
+      <p class="hint" style="margin-top:0">Free. One short email each morning with the day's lesson, plus the Sunday circle link.</p>
+      <form class="post" id="jf"><input type="email" name="email" placeholder="Your email" required autocomplete="email"><input class="hp" name="website" tabindex="-1" autocomplete="off"><button class="btn gold" type="submit">Join the club</button></form>
+      <p class="hint">Haven't read the book? That's fine. Each day's lesson is all you need.</p>
+    </section>
+  </div>
+</div>
+<div class="wrap" id="sheet"></div>
+<footer>5 Lessons Book Club · <a href="/">5booklessons.com</a> · <a href="/privacy">Privacy</a><br>As an Amazon Associate I earn from qualifying purchases.</footer>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strip=s=>String(s).replace(/\*\*/g,'');
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const WEEK='atomic-habits', KEY='club-'+WEEK;
+let W, cur=0, level=localStorage.getItem('club-level')||'new', tag='';
+let S={}; try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+S.done=S.done||{}; S.tried=S.tried||{};
+const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
+const cid=d=>'club-'+WEEK+'-'+d.day.toLowerCase();
+
+/* ---------- speech: listen and pronounce ---------- */
+const synth=window.speechSynthesis;
+let voice=null;
+const pickVoice=()=>{if(!synth)return;const vs=synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang));voice=vs.find(v=>/Samantha|Google US English|Aria|Jenny|Zira/i.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs[0]||null};
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice}
+function say(text,rate,onWord,onEnd){if(!synth){alertNo();return}synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';if(voice)u.voice=voice;u.rate=rate||1;if(onWord)u.onboundary=e=>{if(e.name==='word'||e.name===undefined)onWord(e.charIndex)};u.onend=u.onerror=()=>onEnd&&onEnd();synth.speak(u)}
+function alertNo(){const h=$('#nosp');if(h)h.textContent='Your browser cannot read aloud. Try Chrome, Edge or Safari.'}
+
+/* ---------- 15-minute timer ---------- */
+let left=900, tick=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function timer(){const b=$('#tgo');if(tick){clearInterval(tick);tick=null;b.textContent='▶ Resume';return}
+  b.textContent='❚❚ Pause';tick=setInterval(()=>{left=Math.max(0,left-1);$('#clock').textContent=fmt(left);if(!left){clearInterval(tick);tick=null;b.textContent='▶ Start again';left=900;$('#tdone').textContent='15 minutes done. Well done!'}},1000)}
+
+/* ---------- discussion (uses the site's comment API) ---------- */
+async function loadComments(id,box){try{const r=await fetch('/api/comments/'+encodeURIComponent(id));if(!r.ok)throw 0;const list=(await r.json()).filter(c=>!c.parent);box.innerHTML=list.length?list.map(c=>`<li><b>${esc(c.name)}</b><small>${new Date(c.date).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</small><p>${esc(c.text)}</p></li>`).join(''):'<li class="hint">Be the first to share today.</li>';return list}catch(e){box.innerHTML='<li class="hint">The discussion opens on 5booklessons.com.</li>';return[]}}
+async function postComment(id,name,text){const r=await fetch('/api/comments/'+encodeURIComponent(id),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({name,text,website:''})});if(r.status===429)throw new Error('Please wait a few seconds and try again.');if(!r.ok)throw new Error('Could not post. Please try again.');return r.json()}
+
+/* ---------- recording yourself (stays on the device) ---------- */
+let rec=null, chunks=[];
+async function record(btn,audio){
+  if(rec&&rec.state==='recording'){rec.stop();return}
+  try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);chunks=[];
+    rec.ondataavailable=e=>chunks.push(e.data);
+    rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());audio.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));audio.hidden=false;btn.textContent='🎙 Record again'};
+    rec.start();btn.textContent='■ Stop recording'}catch(e){btn.textContent='🎙 Microphone not available'}}
+
+/* ---------- views ---------- */
+function hero(){const d0=new Date(W.start+'T00:00:00');const before=new Date()<d0;
+  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}15 minutes a day · listen, read aloud, learn words, try, share</span></div>`}
+function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.kind==='lesson'?'Lesson '+d.n:d.kind==='practice'?'Practice':'Circle'}</small></button>`).join('');
+  $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
+function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
+  $('#me').innerHTML=`<h3>My week</h3><div class="prog"><i style="width:${Math.round(n/7*100)}%"></i></div><p style="margin:0"><b>${n} of 7</b> days done${n>=5?' · 🏅 Week badge earned!':''}</p><p class="hint">Missed a day? No problem. Never miss twice.</p><div class="row"><button class="btn ghost" id="print">🖨 Print this week's worksheet</button><a class="btn ghost" href="/book/${esc(W.post)}">Full summary</a></div>`;
+  $('#print').onclick=()=>window.print()}
+const bar=()=>`<div class="bar"><span class="clock" id="clock">${fmt(left)}</span><button class="btn" id="tgo">▶ Start my 15 minutes</button><span class="hint" id="tdone" style="margin:0"></span></div>`;
+const share=(d,q,st)=>`<div class="step"><h3><span class="n">${d.kind==='lesson'?5:3}</span>Speak and share<span class="t">4 min</span></h3>
+  ${q}<div class="st">${st.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+  <p class="hint" style="margin-top:0">Say your answer out loud first (30–60 seconds), then write one or two sentences here. Kind words only, and no correcting others unless they ask.</p>
+  <form class="post" id="pf"><input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" required><textarea name="text" placeholder="Write in English. Simple is perfect." required maxlength="1500"></textarea><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Share</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
+  <ul class="cm" id="cm"><li class="hint">Loading…</li></ul></div>`;
+function lessonView(d){
+  const words=[];let html='';d.text.replace(/\S+|\s+/g,(m,o)=>{if(/\S/.test(m)){words.push(o);html+=`<span class="w" data-o="${o}">${esc(m)}</span>`}else html+=m;return m});
+  const qs=d.questions;
+  return `<article class="card"><p class="meta">Day ${d.n} of 5 · ${esc(W.title)}</p><h2>${esc(d.title)}</h2><p class="meta">Reading along? Today's chapters: ${esc(d.chapters)} (optional)</p>${bar()}
+  <div class="step"><h3><span class="n">1</span>Listen<span class="t">3 min</span></h3><p class="hint" style="margin:0 0 8px">Press play and follow the highlighted words.</p>
+   <div class="read" id="read">${html}</div>
+   <div class="row"><button class="btn" id="play">▶ Listen</button><button class="btn ghost" id="slow">🐢 Listen slowly</button><button class="btn ghost" id="stop">■ Stop</button><span class="hint" id="nosp" style="margin:0"></span></div></div>
+  <div class="step"><h3><span class="n">2</span>Words of the day<span class="t">2 min</span></h3><div class="vocab">${d.vocab.map((v,i)=>`<div class="v"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></div>
+  <div class="step"><h3><span class="n">3</span>Read it aloud<span class="t">3 min</span></h3><p style="margin:0">Read the lesson above out loud, one sentence at a time, copying the voice (this is called <b>shadowing</b>). Then read the whole lesson once and record yourself.</p>
+   <div class="row"><button class="btn" id="rec">🎙 Record myself</button><audio id="aud" controls hidden></audio></div><p class="hint">Your recording stays on your device. Nobody else hears it.</p></div>
+  <div class="step"><h3><span class="n">4</span>Try it today<span class="t">3 min</span></h3><label class="try"><input type="checkbox" id="tr" ${S.tried[d.day]?'checked':''}><span>${bold(d.try)}</span></label></div>
+  ${share(d,`<div class="lvl">${[['new','I haven\'t read it'],['reading','I\'m reading it'],['read','I\'ve read it']].map(([k,t])=>`<button type="button" data-l="${k}" class="${level===k?'on':''}">${t}</button>`).join('')}</div><p class="q" id="qq">${esc(qs[level])}</p>`,d.starters)}
+  <div class="row" style="margin-top:16px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I did my 15 minutes ✓'}</button></div></article>`}
+function practiceView(d){return `<article class="card"><p class="meta">Saturday · No new lesson today</p><h2>Practice day</h2><p class="meta">Reading along? ${esc(d.chapters)}</p>${bar()}
+  <div class="step"><h3><span class="n">1</span>Pick two challenges<span class="t">8 min</span></h3><ul class="list">${d.tries.map((t,i)=>`<li><label class="try"><input type="checkbox" data-t="${i}" ${S.tried['Sat'+i]?'checked':''}><span>${bold(t)}</span></label></li>`).join('')}</ul></div>
+  <div class="step"><h3><span class="n">2</span>Review this week's words<span class="t">3 min</span></h3><div class="vocab" id="fc"></div><p class="hint">Tap a card to see its meaning. Tap 🔊 to hear it.</p></div>
+  ${share(d,`<p class="q">${esc(d.question)}</p>`,d.starters)}
+  <div class="row" style="margin-top:16px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I did my 15 minutes ✓'}</button></div></article>`}
+function circleView(d){const slot=s=>{const t=new Date(s.utc);return `<div class="slot"><b>${esc(s.label)}</b>${t.toLocaleString(undefined,{weekday:'long',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}<br><small class="hint">your local time · 30 minutes, online</small></div>`};
+  return `<article class="card"><p class="meta">Sunday · Optional, 30 minutes</p><h2>Sunday circle: let's talk in English</h2><p class="meta">Reading along? ${esc(d.chapters)}</p>
+  <div class="step"><h3><span class="n">1</span>Choose a time</h3><div class="slots">${d.slots.map(slot).join('')}</div><p class="hint">The meeting link is sent by email to club members. Small rooms are grouped by English level, so beginners feel at home.</p></div>
+  <div class="step"><h3><span class="n">2</span>How it works</h3><table class="ag">${d.agenda.map(a=>`<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td></tr>`).join('')}</table></div>
+  <div class="step"><h3><span class="n">3</span>Prepare one prompt</h3><p style="margin:0 0 8px">Pick one card and practise saying your answer for 2 minutes.</p><div class="vocab">${d.prompts.map(p=>`<div class="v"><div class="hd"><b style="font-size:15.5px">${esc(p)}</b><button data-p="${esc(p)}">🔊</button></div></div>`).join('')}</div>
+   <label class="try" style="margin-top:12px"><input type="checkbox" id="tr" ${S.tried.Sun?'checked':''}><span>${bold(d.try)}</span></label></div>
+  <div class="step"><h3><span class="n">4</span>Vote for next week's book</h3><div class="vote" id="vote">${d.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></div>
+  <div class="row" style="margin-top:16px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Week complete':'Finish my week ✓'}</button></div></article>`}
+
+function wire(d){
+  const tg=$('#tgo');if(tg)tg.onclick=timer;
+  $('#done').onclick=()=>{S.done[d.day]=true;save();tabs();meCard();$('#done').textContent=d.kind==='circle'?'✓ Week complete':'✓ Done for today';const n=W.days.filter(x=>S.done[x.day]).length;if(cur<6)$('#done').insertAdjacentHTML('afterend',`<span class="ok">Great job! ${n} of 7 days. Come back tomorrow for ${esc(W.days[cur+1].kind==='lesson'?'Lesson '+W.days[cur+1].n:W.days[cur+1].title)}.</span>`)};
+  const tr=$('#tr');if(tr)tr.onchange=()=>{S.tried[d.day]=tr.checked;save()};
+  document.querySelectorAll('[data-t]').forEach(c=>c.onchange=()=>{S.tried['Sat'+c.dataset.t]=c.checked;save()});
+  if(d.kind==='lesson'){
+    const spans=[...document.querySelectorAll('#read .w')];
+    const hl=o=>{spans.forEach(s=>s.classList.remove('hl'));let best=null;for(const s of spans){if(+s.dataset.o<=o)best=s;else break}if(best)best.classList.add('hl')};
+    const clear=()=>spans.forEach(s=>s.classList.remove('hl'));
+    $('#play').onclick=()=>say(d.text,1,hl,clear);
+    $('#slow').onclick=()=>say(d.text,.75,hl,clear);
+    $('#stop').onclick=()=>{synth&&synth.cancel();clear()};
+    document.querySelectorAll('.v [data-v]').forEach(b=>b.onclick=()=>{const v=d.vocab[+b.dataset.v];say(v.word+'. '+v.example,.85)});
+    const a=$('#aud');$('#rec').onclick=e=>record(e.currentTarget,a);
+    document.querySelectorAll('.lvl button').forEach(b=>b.onclick=()=>{level=b.dataset.l;localStorage.setItem('club-level',level);document.querySelectorAll('.lvl button').forEach(x=>x.classList.toggle('on',x===b));$('#qq').textContent=d.questions[level]});
+  }
+  if(d.kind==='practice'){const all=W.days.filter(x=>x.vocab).flatMap(x=>x.vocab);
+    $('#fc').innerHTML=all.map((v,i)=>`<div class="v" data-f="${i}" style="cursor:pointer"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-sv="${i}">🔊</button></div><p class="mn" hidden>${esc(v.meaning)}</p></div>`).join('');
+    document.querySelectorAll('[data-f]').forEach(c=>c.onclick=e=>{const i=+c.dataset.f;if(e.target.dataset.sv!==undefined){say(all[i].word,.85);return}c.querySelector('.mn').hidden=!c.querySelector('.mn').hidden})}
+  if(d.kind==='circle'){document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>say(b.dataset.p,.9));votes(d)}
+  if(d.kind!=='circle'){
+    const f=$('#pf'),box=$('#cm');const nm=localStorage.getItem('club-name');if(nm)f.name.value=nm;
+    document.querySelectorAll('.st button').forEach(b=>b.onclick=()=>{f.text.value=(f.text.value?f.text.value+' ':'')+b.dataset.s.replace(/…$/,' ');f.text.focus()});
+    loadComments(cid(d),box);
+    f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
+      try{await postComment(cid(d),f.name.value.trim(),f.text.value.trim());localStorage.setItem('club-name',f.name.value.trim());f.text.value='';$('#pmsg').innerHTML='<span class="ok">Shared. Thank you!</span>';loadComments(cid(d),box)}catch(err){$('#pmsg').textContent=err.message}b.disabled=false}}
+}
+async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[];try{const r=await fetch('/api/comments/'+id);if(r.ok)list=await r.json()}catch(e){}
+  const mine=localStorage.getItem(id);
+  const paint=()=>box.querySelectorAll('button').forEach(b=>{const n=list.filter(c=>c.text==='Vote: '+b.dataset.v).length;b.querySelector('.c').textContent=n+(n===1?' vote':' votes');b.classList.toggle('me',localStorage.getItem(id)===b.dataset.v)});paint();
+  box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{if(localStorage.getItem(id)){$('#vmsg').textContent='You have already voted this week.';return}
+    try{await postComment(id,localStorage.getItem('club-name')||'Reader','Vote: '+b.dataset.v);localStorage.setItem(id,b.dataset.v);list.push({text:'Vote: '+b.dataset.v});paint();$('#vmsg').textContent='Thanks for voting!'}catch(e){$('#vmsg').textContent=e.message}})}
+
+function sheet(){const L=W.days.filter(d=>d.kind==='lesson'),P=W.days[5];
+  $('#sheet').innerHTML=`<h1 style="font-size:22px;margin:0">5 Lessons Book Club · ${esc(W.title)} by ${esc(W.author)}</h1><p style="margin:4px 0 0">15 minutes a day: listen, learn the words, read aloud, try, speak. 5booklessons.com/club</p>`+
+  L.map(d=>`<div class="day"><h2>${d.day} · Lesson ${d.n}: ${esc(d.title)}</h2><p style="font-size:12.5px;margin:4px 0">${esc(d.text)}</p><table><tr><th>Word</th><th>Sound</th><th>Meaning</th><th>Example</th></tr>${d.vocab.map(v=>`<tr><td><b>${esc(v.word)}</b></td><td>${esc(v.ipa)}</td><td>${esc(v.meaning)}</td><td><i>${esc(v.example)}</i></td></tr>`).join('')}</table><p style="font-size:12.5px;margin:6px 0 2px"><b>Try:</b> ${esc(strip(d.try))} ☐ &nbsp; <b>Speak:</b> ${esc(d.questions.new)}</p><div class="lines"></div></div>`).join('')+
+  `<div class="day"><h2>Sat · Practice day</h2><p style="font-size:12.5px">${P.tries.map(t=>'☐ '+esc(strip(t))).join('<br>')}</p><p style="font-size:12.5px"><b>Speak:</b> ${esc(P.question)}</p><div class="lines"></div><div class="lines"></div></div>`}
+
+function render(){synth&&synth.cancel();const d=W.days[cur];tabs();
+  $('#app').innerHTML=d.kind==='lesson'?lessonView(d):d.kind==='practice'?practiceView(d):circleView(d);wire(d)}
+
+$('#jf').onsubmit=async e=>{e.preventDefault();const f=e.target;if(f.website.value)return;const b=f.querySelector('button');b.disabled=true;
+  try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:f.email.value,post:'club-'+WEEK,website:''})});if(!r.ok)throw 0;f.outerHTML='<p class="ok">You\'re in! See you in the club.</p>'}catch(err){b.disabled=false;b.textContent='Try again'}};
+
+fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(w=>{W=w;
+  const start=new Date(W.start+'T00:00:00'),now=new Date(),i=Math.floor((now-start)/864e5);
+  const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
+  cur=hi>=0?hi:Math.min(6,Math.max(0,i));
+  hero();meCard();sheet();render()}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
+})();
+</script>
+</body>
+</html>

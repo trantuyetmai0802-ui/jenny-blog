@@ -675,7 +675,7 @@ const excerpt=(t,n=170)=>{const p=plain(t);return p.length>n?p.slice(0,n).replac
 function note(t){const n=$('#note');n.textContent=t||'';n.hidden=!t}
 function nav(){
   $('#siteName').textContent=st.site.name||'5 Book Lessons';$('#siteTag').textContent=st.site.tag||'';document.title=st.site.name||'5 Book Lessons';
-  let h='<a class="btn" href="#home">Home</a><a class="btn" href="/best">⭐ Top picks</a>';
+  let h='<a class="btn" href="#home">Home</a><a class="btn" href="/best">⭐ Top picks</a><a class="btn" href="/club/">📚 Book Club</a>';
   if(st.edit)h+='<a class="btn" href="#dashboard">Dashboard</a><button class="btn" id="setB">Settings</button><a class="btn pri" href="#write">✎ Write</a>';
   if(st.api)h+=st.user?`<a class="avb" href="#me" title="My progress · ${esc(st.user.email)}" style="background:${avCol(st.user.name||st.user.email)}">${esc((st.user.name||st.user.email).trim()[0]||'?').toUpperCase()}</a>`:'<button class="btn" id="signB">Sign in</button>';
   if(!(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))h+='<button class="btn getapp" id="appB" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get app</button>';

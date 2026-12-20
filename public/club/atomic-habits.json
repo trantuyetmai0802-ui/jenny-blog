@@ -1,0 +1,358 @@
+{
+ "slug": "atomic-habits",
+ "post": "book-20261209-atomic-habits",
+ "title": "Atomic Habits",
+ "author": "James Clear",
+ "isbn10": "0735211299",
+ "start": "2027-01-04",
+ "oneLine": "Big results don't come from big moves; they come from small, repeatable behaviours that compound quietly until they become who you are.",
+ "days": [
+  {
+   "day": "Mon",
+   "kind": "lesson",
+   "n": 1,
+   "title": "Get 1% better, then let time do the work",
+   "text": "Clear's starting point is the math of compounding. Improving by just one percent each day looks meaningless on any single day, which is exactly why most people give up. But stacked over a year, tiny gains add up to a remarkable difference. The same works in reverse: small bad habits, like skipping exercise or overspending a little, quietly compound into big problems. Clear describes a \"plateau of latent potential\": results often lag behind effort, so the work seems wasted until progress suddenly becomes visible. The takeaway is to stop judging yourself by today's results and start paying attention to your trajectory, the direction your daily habits are taking you.",
+   "chapters": "Ch. 1 (first half)",
+   "try": "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
+   "vocab": [
+    {
+     "word": "compound",
+     "ipa": "/kəmˈpaʊnd/",
+     "meaning": "to grow bigger and bigger because each gain adds to the gains before it",
+     "example": "Tiny gains compound into a remarkable difference."
+    },
+    {
+     "word": "trajectory",
+     "ipa": "/trəˈdʒek.tər.i/",
+     "meaning": "the direction something is moving in over time",
+     "example": "Pay attention to your trajectory, not today's result."
+    },
+    {
+     "word": "plateau",
+     "ipa": "/plæˈtoʊ/",
+     "meaning": "a stage where nothing seems to change for a while",
+     "example": "The plateau of latent potential feels like wasted work."
+    },
+    {
+     "word": "latent",
+     "ipa": "/ˈleɪ.tənt/",
+     "meaning": "present but hidden, not visible yet",
+     "example": "Your progress is latent until it suddenly shows."
+    },
+    {
+     "word": "lag behind",
+     "ipa": "/læɡ bɪˈhaɪnd/",
+     "meaning": "to come later than something else",
+     "example": "Results often lag behind effort."
+    },
+    {
+     "word": "remarkable",
+     "ipa": "/rɪˈmɑːr.kə.bəl/",
+     "meaning": "unusual and worth noticing",
+     "example": "Over a year, 1% a day makes a remarkable difference."
+    }
+   ],
+   "questions": {
+    "new": "Which small habit would you like to get 1% better at?",
+    "reading": "Why do small gains feel meaningless at first?",
+    "read": "Where have you seen the plateau of latent potential in your own life?"
+   },
+   "starters": [
+    "Today I tried…",
+    "The idea that stayed with me is…",
+    "One thing I'll change is…"
+   ]
+  },
+  {
+   "day": "Tue",
+   "kind": "lesson",
+   "n": 2,
+   "title": "Fix the system, not the goal",
+   "text": "Clear points out that winners and losers often have the same goals. Every athlete wants to win and every job applicant wants the job, so goals alone can't explain who succeeds. What differs is the system, the daily processes that produce results. Goals also have hidden problems: reaching one is only a momentary change, and many people feel lost or slide back once they hit it. A system keeps working long after a single goal is achieved. Clear's advice is to set goals for direction but put your energy into the routines. If your results disappoint you, fix the process that creates them rather than raising the target.",
+   "chapters": "Ch. 1 (second half)",
+   "try": "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
+   "vocab": [
+    {
+     "word": "system",
+     "ipa": "/ˈsɪs.təm/",
+     "meaning": "a set of daily steps that work together to produce a result",
+     "example": "Fix the system, not the goal."
+    },
+    {
+     "word": "process",
+     "ipa": "/ˈprɑː.ses/",
+     "meaning": "the series of actions you take to reach a result",
+     "example": "If results disappoint you, fix the process."
+    },
+    {
+     "word": "momentary",
+     "ipa": "/ˈmoʊ.mən.ter.i/",
+     "meaning": "lasting only a very short time",
+     "example": "Reaching a goal is only a momentary change."
+    },
+    {
+     "word": "routine",
+     "ipa": "/ruːˈtiːn/",
+     "meaning": "the things you do regularly, in the same way",
+     "example": "Put your energy into the routines."
+    },
+    {
+     "word": "achieve",
+     "ipa": "/əˈtʃiːv/",
+     "meaning": "to succeed in reaching something",
+     "example": "A system keeps working after a goal is achieved."
+    },
+    {
+     "word": "slide back",
+     "ipa": "/slaɪd bæk/",
+     "meaning": "to slowly return to an old, worse state",
+     "example": "Many people slide back once they hit a goal."
+    }
+   ],
+   "questions": {
+    "new": "Which of your goals really needs a system?",
+    "reading": "What is one goal in the chapter that a system would fix?",
+    "read": "Systems vs goals: did this change how you plan your year?"
+   },
+   "starters": [
+    "My goal is… and my system is…",
+    "Every day I will…",
+    "I used to focus on…, now I…"
+   ]
+  },
+  {
+   "day": "Wed",
+   "kind": "lesson",
+   "n": 3,
+   "title": "Change your identity, and behaviour follows",
+   "text": "The deepest idea in the book is that lasting change is identity change. Many people focus on outcomes, such as losing weight, or processes, such as going to the gym. Clear suggests going deeper and deciding who you want to become. Instead of \"I want to run a marathon,\" think \"I am a runner.\" Each small action becomes a vote for that identity. You don't need a unanimous vote, just a majority, so a missed day doesn't erase your progress. This makes habits stick because you're no longer forcing yourself to act against your self-image; you're simply acting in character, proving to yourself who you are.",
+   "chapters": "Ch. 2",
+   "try": "**Write one identity sentence**: \"I am the kind of person who…\"",
+   "vocab": [
+    {
+     "word": "identity",
+     "ipa": "/aɪˈden.tə.ti/",
+     "meaning": "who you believe you are",
+     "example": "Lasting change is identity change."
+    },
+    {
+     "word": "outcome",
+     "ipa": "/ˈaʊt.kʌm/",
+     "meaning": "the result of an action",
+     "example": "Losing weight is an outcome."
+    },
+    {
+     "word": "cast a vote",
+     "ipa": "/kæst ə voʊt/",
+     "meaning": "to choose or support something",
+     "example": "Each small action casts a vote for who you want to become."
+    },
+    {
+     "word": "majority",
+     "ipa": "/məˈdʒɔːr.ə.ti/",
+     "meaning": "more than half",
+     "example": "You don't need every vote, just a majority."
+    },
+    {
+     "word": "self-image",
+     "ipa": "/ˌselfˈɪm.ɪdʒ/",
+     "meaning": "the picture you have of yourself in your mind",
+     "example": "Don't act against your self-image."
+    },
+    {
+     "word": "in character",
+     "ipa": "/ɪn ˈker.ək.tɚ/",
+     "meaning": "in the way that is typical of you",
+     "example": "You're simply acting in character."
+    }
+   ],
+   "questions": {
+    "new": "What kind of person do you want to become?",
+    "reading": "Which identity example in the chapter felt closest to you?",
+    "read": "How has an identity shift changed one of your habits?"
+   },
+   "starters": [
+    "I am the kind of person who…",
+    "Today I cast a vote for…",
+    "I want to become someone who…"
+   ]
+  },
+  {
+   "day": "Thu",
+   "kind": "lesson",
+   "n": 4,
+   "title": "The Four Laws of Behaviour Change",
+   "text": "Clear organizes his practical advice into four laws. First, make it obvious: design clear cues in your environment, such as placing a book on your pillow or your running shoes by the door. Second, make it attractive: pair the habit with something you enjoy, a technique he calls temptation bundling. Third, make it easy: reduce friction and shrink the habit to a version that takes less than two minutes to start. Fourth, make it satisfying: reward yourself immediately, for example by ticking a box on a habit tracker. To break a bad habit, invert each law: make it invisible, unattractive, difficult and unsatisfying.",
+   "chapters": "Ch. 3",
+   "try": "**Tick a box** on a habit tracker each day you do it.",
+   "vocab": [
+    {
+     "word": "cue",
+     "ipa": "/kjuː/",
+     "meaning": "a signal that tells you to do something",
+     "example": "Put your running shoes by the door as a cue."
+    },
+    {
+     "word": "attractive",
+     "ipa": "/əˈtræk.tɪv/",
+     "meaning": "pleasant, making you want it",
+     "example": "Make the habit attractive."
+    },
+    {
+     "word": "temptation bundling",
+     "ipa": "/tempˈteɪ.ʃən ˈbʌn.dlɪŋ/",
+     "meaning": "pairing a habit you need with something you enjoy",
+     "example": "Listening to a podcast while cleaning is temptation bundling."
+    },
+    {
+     "word": "friction",
+     "ipa": "/ˈfrɪk.ʃən/",
+     "meaning": "anything that makes an action harder to do",
+     "example": "Reduce friction for good habits."
+    },
+    {
+     "word": "habit tracker",
+     "ipa": "/ˈhæb.ɪt ˈtræk.ɚ/",
+     "meaning": "a simple chart where you tick each day you do a habit",
+     "example": "Tick a box on your habit tracker."
+    },
+    {
+     "word": "invert",
+     "ipa": "/ɪnˈvɝːt/",
+     "meaning": "to turn something the other way round",
+     "example": "To break a bad habit, invert each law."
+    }
+   ],
+   "questions": {
+    "new": "Which of the four laws do you forget most often?",
+    "reading": "Which law does the chapter make easiest to use today?",
+    "read": "Which law works best for you in real life, and why?"
+   },
+   "starters": [
+    "The law I forget most is…",
+    "To make it easier, I will…",
+    "My habit tracker today shows…"
+   ]
+  },
+  {
+   "day": "Fri",
+   "kind": "lesson",
+   "n": 5,
+   "title": "Environment beats willpower",
+   "text": "People who seem to have iron willpower, Clear argues, often just spend less time in tempting situations. Self-control works better as a short-term tactic than a long-term strategy. Instead of relying on motivation, redesign your surroundings so the right choice becomes the easy one. Keep fruit on the counter and snacks out of sight; leave your phone in another room while you work; set out your gym clothes the night before. Clear also notes that habits are tied to context, so a new space can make it easier to build a new routine. Small changes to your environment often outperform heroic efforts to resist temptation.",
+   "chapters": "Ch. 6–7",
+   "try": "**Put one good cue in sight** and hide one bad one.",
+   "vocab": [
+    {
+     "word": "willpower",
+     "ipa": "/ˈwɪlˌpaʊ.ɚ/",
+     "meaning": "the strength to make yourself do or not do something",
+     "example": "Environment beats willpower."
+    },
+    {
+     "word": "self-control",
+     "ipa": "/ˌself.kənˈtroʊl/",
+     "meaning": "the ability to control what you do and feel",
+     "example": "Self-control is a short-term tactic."
+    },
+    {
+     "word": "tempting",
+     "ipa": "/ˈtemp.tɪŋ/",
+     "meaning": "making you want something you should avoid",
+     "example": "They spend less time in tempting situations."
+    },
+    {
+     "word": "surroundings",
+     "ipa": "/səˈraʊn.dɪŋz/",
+     "meaning": "the place and things around you",
+     "example": "Redesign your surroundings."
+    },
+    {
+     "word": "context",
+     "ipa": "/ˈkɑːn.tekst/",
+     "meaning": "the situation in which something happens",
+     "example": "Habits are tied to context."
+    },
+    {
+     "word": "outperform",
+     "ipa": "/ˌaʊt.pɚˈfɔːrm/",
+     "meaning": "to do better than something else",
+     "example": "Small changes outperform heroic efforts."
+    }
+   ],
+   "questions": {
+    "new": "What did you change in your home today?",
+    "reading": "Which environment example surprised you?",
+    "read": "What is one space you redesigned, and what happened?"
+   },
+   "starters": [
+    "In my home, I moved…",
+    "My new cue is…",
+    "Without willpower, I…"
+   ]
+  },
+  {
+   "day": "Sat",
+   "kind": "practice",
+   "title": "Practice day",
+   "chapters": "Ch. 11–17 (optional)",
+   "tries": [
+    "**Move your phone** to another room for your next hour of focus.",
+    "**Pair a habit you need** with something you enjoy, like a podcast during chores.",
+    "**Add one step of friction** to a bad habit, like logging out of an app.",
+    "**Set out tomorrow's tools** tonight, such as gym clothes or a notebook.",
+    "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice."
+   ],
+   "question": "What is one thing you will keep from this week?",
+   "starters": [
+    "This week I learned…",
+    "The habit I'll keep is…",
+    "My favourite word this week was…"
+   ]
+  },
+  {
+   "day": "Sun",
+   "kind": "circle",
+   "title": "Sunday circle",
+   "chapters": "Ch. 18–20 (optional)",
+   "slots": [
+    {
+     "utc": "2027-01-10T13:00:00Z",
+     "label": "Circle A"
+    },
+    {
+     "utc": "2027-01-11T01:00:00Z",
+     "label": "Circle B"
+    }
+   ],
+   "agenda": [
+    [
+     "0–5 min",
+     "The host sums up the 5 lessons in slow, clear English."
+    ],
+    [
+     "5–25 min",
+     "Small rooms of 4–5 by English level. Each person speaks for 2 minutes using a prompt card, then the group asks one question."
+    ],
+    [
+     "25–30 min",
+     "Vote for next week's book and cheer for the most improved speaker."
+    ]
+   ],
+   "prompts": [
+    "Tell us about one habit you tried this week.",
+    "Which lesson was the hardest for you, and why?",
+    "Describe your environment before and after this week.",
+    "Who do you want to become? Say it as \"I am…\"."
+   ],
+   "try": "Plan your comeback: if you miss a day, decide how you'll avoid missing twice.",
+   "vote": [
+    "The Power of Habit",
+    "The 7 Habits of Highly Effective People",
+    "Deep Work"
+   ]
+  }
+ ],
+ "cover": "https://covers.openlibrary.org/b/id/12886417-L.jpg"
+}
