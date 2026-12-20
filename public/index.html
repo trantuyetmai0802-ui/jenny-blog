@@ -189,6 +189,7 @@ details.dc summary{cursor:pointer}
 .hstep{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;font-family:"Be Vietnam Pro",sans-serif}
 .hstep li{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:2px solid rgba(239,197,90,.35)}
 .hstep b{font-size:34px;font-weight:800;line-height:1;color:#efc55a}.hstep strong{font-size:18px;color:#f6efdc}.hstep span{font-size:14.5px;line-height:1.5;color:#c9c4b8}
+.hgo{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:26px;font-family:"Be Vietnam Pro",sans-serif}.hgo .btn{font-size:16px;padding:0 26px;min-height:48px}.hgo span{font-size:14.5px;color:#c9c4b8}
 @media(max-width:820px){.hstep{grid-template-columns:1fr 1fr;gap:22px 18px}}
 .hcf{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:32px;align-items:center;margin-top:34px;padding:30px 34px;border-radius:18px;background:linear-gradient(135deg,#1f5a43,#17443a);color:#d6e3da;font-family:"Be Vietnam Pro",sans-serif;box-shadow:0 18px 40px rgba(5,12,20,.35)}
 .hcl small{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f0c75e}
@@ -818,13 +819,13 @@ function demoLoop(){const d=$('.demo');if(!d||matchMedia('(prefers-reduced-motio
   clearInterval(demoLoop.t);const run=()=>{d.classList.remove('run');void d.offsetWidth;d.classList.add('run')};run();demoLoop.t=setInterval(()=>{if(!document.body.contains(d))return clearInterval(demoLoop.t);run()},11000)}
 function howIt(){
   const S=[['Pick a book','Famous non-fiction, sorted by shelf.'],['Read 5 key lessons','About a minute each, 5 minutes in total.'],['Try today\'s challenge','3 small actions to use what you learned.'],['Read with others','Join the free Book Club: one book a week.']];
-  return`<section class="how" id="how"><h3 class="h3">How it works</h3><ol class="hstep">${S.map(([t,d],i)=>`<li><b>${i+1}</b><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol><div id="hcf">${clubFeature()}</div></section>`}
+  return`<section class="how" id="how"><h3 class="h3">How it works</h3><ol class="hstep">${S.map(([t,d],i)=>`<li><b>${i+1}</b><strong>${t}</strong><span>${d}</span></li>`).join('')}</ol><div class="hgo"><a class="btn pri" href="#" id="startGo">Start reading ↓</a><span>Pick any book below. It's free, no sign-up needed.</span></div><div id="hcf">${clubFeature()}</div></section>`}
 function clubFeature(){const c=clubNow();const w=c&&c.w,d=w&&new Date(w.start+'T00:00:00');
   const when=!w?'':c.now?'This week':'Starts '+d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
   return`<div class="hcf"><div class="hcl"><small>📚 The Book Club · free · online</small><h4>Read one book a week, together</h4><p>One short lesson a day with readers around the world. You don't need to have read the book, and it's great English practice.</p>
 <ul><li>▶ Watch a short talk</li><li>🗣 Read out loud</li><li>✓ Do today's challenge</li><li>💬 Share your answer</li></ul><a class="btn hjoin" href="/club/${w?esc(w.slug):''}">Join the Book Club →</a></div>
 ${w?`<a class="hcb" href="/club/${esc(w.slug)}"><img src="${esc(w.cover)}" alt="" loading="lazy"><span><small>${when}</small><b>${esc(w.title)}</b><em>by ${esc(w.author)}</em></span></a>`:''}</div>`}
-function howWire(){const go=(b,t)=>$(b)?.addEventListener('click',e=>{e.preventDefault();$(t)?.scrollIntoView({behavior:'smooth',block:'start'})});go('#howGo','#how');go('#brGo','#stories');
+function howWire(){const go=(b,t)=>$(b)?.addEventListener('click',e=>{e.preventDefault();$(t)?.scrollIntoView({behavior:'smooth',block:'start'})});go('#howGo','#how');go('#brGo','#stories');go('#startGo','#stories');
   $('#bq')?.addEventListener('input',e=>{const v=e.target.value,pos=e.target.selectionStart;st.q=v;$('#hq').value=v;lastView='';refresh();const n=$('#bq');if(n){n.focus();n.setSelectionRange(pos,pos);const t=$('#stories');if(t&&v.trim())scrollTo({top:t.getBoundingClientRect().top+scrollY-20})}});
   if(!clubWeeks)fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#hcf');if(el)el.innerHTML=clubFeature()}).catch(()=>{})}
 function weekBand(){return'';const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
