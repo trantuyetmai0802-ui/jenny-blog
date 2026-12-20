@@ -150,13 +150,24 @@ details.dc summary{cursor:pointer}
 .feat h2 a{text-decoration:none}
 .feat p{font:16px/1.65 "Be Vietnam Pro",sans-serif;margin:0 0 18px;color:#3a3a4a}
 .covl{align-self:center;min-width:0}
-.wtis{margin-top:22px;max-width:560px;padding:18px 20px;border-radius:10px;background:rgba(16,22,40,.72);color:#f3efe4;font-family:"Be Vietnam Pro",sans-serif;backdrop-filter:blur(2px)}
-.wtl{margin:0 0 12px;font-size:17px;line-height:1.55}.wtl b{color:#efc55a;font-weight:600}
-.wts{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.wts li{display:flex;align-items:center;gap:7px;font-size:14px;padding:5px 11px 5px 5px;border-radius:99px;background:rgba(255,255,255,.1)}
-.wts li b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#efc55a;color:#1c2240;font-size:12px}
-.wtb{display:flex;flex-wrap:wrap;gap:10px}.wtn{display:block;margin-top:10px;font-size:13px;color:#c9c4b8}
-@media(max-width:820px){.wtis{margin-top:16px;padding:14px 15px}.wtl{font-size:15.5px}.wts li{font-size:13px}}
+.hsub{margin-top:20px;max-width:540px;font-family:"Be Vietnam Pro",sans-serif}
+.hsub p{margin:0 0 16px;font-size:18px;line-height:1.55;color:#f3efe4;text-shadow:0 1px 8px rgba(10,14,30,.8)}
+.wtb{display:flex;flex-wrap:wrap;gap:10px}.hsub .btn:not(.pri){background:rgba(20,28,48,.6);color:#f3efe4}
+.how{margin:10px 0 34px;font-family:"Be Vietnam Pro",sans-serif}
+.hwg{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.hwc{position:relative;padding:24px 24px 22px;border-radius:8px;display:flex;flex-direction:column;align-items:flex-start}
+.hwi{font-size:28px;line-height:1}.hwc h4{margin:8px 0 6px;font-size:22px;font-weight:700;color:#1c2240}.hwc h4 i{font-style:normal;font-size:13px;font-weight:600;color:#2f7d4f;margin-left:6px;vertical-align:middle}
+.hwd{margin:0 0 14px;font-size:15px;line-height:1.6;color:#3a3a4a}
+.hws{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px;width:100%}
+.hws li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.5;color:#3a3a4a}
+.hws li>b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#1c2240;color:#efc55a;font-size:13px}
+.hws strong{color:#1c2240;margin-right:5px}.hws li span{padding-top:3px}
+.hwc>.btn{margin-top:auto}
+#hwk:not(:empty){width:100%;margin-bottom:14px}
+.hwk{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:8px;background:rgba(47,125,79,.1);border:1px solid rgba(47,125,79,.3);text-decoration:none;color:inherit}
+.hwk img{width:42px;height:62px;object-fit:cover;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.hwk span{display:flex;flex-direction:column;font-size:14px}.hwk small{font-size:12px;font-weight:600;color:#2f7d4f;text-transform:uppercase;letter-spacing:.04em}.hwk b{color:#1c2240}.hwk em{color:#666;font-size:13px}
+@media(max-width:820px){.hsub p{font-size:16px}.hwg{grid-template-columns:1fr}.hwc{padding:20px 18px}}
 .tb1{display:block}.tsub{display:block;margin-top:.35em;font-size:.56em;font-weight:600;line-height:1.3;color:var(--red);letter-spacing:0}
 .card h2 .tb1,.feat h2 .tb1{font-size:1.08em;letter-spacing:-.01em}.post h1 .tb1{letter-spacing:-.015em}.post h1 .tsub{font-size:.46em;color:#3d5a95}
 .stroke{display:block;width:100%;height:22px;margin:-6px 0 8px}
@@ -721,6 +732,24 @@ st.weekly=[];
 async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:'no-cache'});if(r.ok){const w=await r.json();const t=new Date(),today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');st.weekly=(Array.isArray(w)?w:[]).filter(x=>x&&x.week&&x.week<=today).sort((a,b)=>a.week<b.week?1:-1);lastView='';refresh()}}catch(e){}}
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
+// First-visit explainer: what the site is + how the Book Club works.
+const heroSub=()=>`<div class="hsub"><p>Big ideas from famous books, explained in 5 short lessons. Then practise them with readers around the world in our free Book Club.</p><div class="wtb"><a class="btn pri" href="#" id="howGo">See how it works ↓</a><a class="btn" href="/club/">📚 Book Club</a></div></div>`;
+let clubWeeks=null;
+function clubNow(){if(!clubWeeks)return null;const t=new Date().toISOString().slice(0,10),ok=clubWeeks.filter(w=>w.ready!==false);
+  const cur=ok.filter(w=>w.start<=t).pop(),nx=ok.find(w=>w.start>t);
+  return cur&&new Date(cur.start)>Date.now()-7*864e5?{w:cur,now:1}:nx?{w:nx,now:0}:cur?{w:cur,now:1}:null}
+function clubCard(){const c=clubNow();if(!c)return'';const w=c.w,d=new Date(w.start+'T00:00:00');
+  return`<a class="hwk" href="/club/${esc(w.slug)}"><img src="${esc(w.cover)}" alt="" loading="lazy"><span><small>${c.now?'This week':'Starts '+d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</small><b>${esc(w.title)}</b><em>by ${esc(w.author)}</em></span></a>`}
+function howIt(first){const n=st.posts.filter(p=>!p.scheduled&&p.book).length;
+  return`<section class="how" id="how"><h3 class="h3">New here? Here's how it works</h3><div class="hwg">
+<div class="hwc paper"><span class="hwi">📖</span><h4>Book summaries</h4><p class="hwd">${n||'Dozens of'} famous non-fiction books, each turned into 5 lessons you can read in about 5 minutes. Free, no sign-up.</p>
+<ol class="hws"><li><b>1</b><span><strong>Pick a book</strong>Browse by shelf: habits, money, psychology, business…</span></li><li><b>2</b><span><strong>Read the 5 key lessons</strong>Each lesson has one key idea, a short explanation and a takeaway.</span></li><li><b>3</b><span><strong>Try today's challenge</strong>3 small actions to use the ideas today. Tick them off as you go.</span></li></ol>
+${first?`<a class="btn pri" href="/book/${esc(first.id)}">Start with ${esc(first.book.title)} →</a>`:''}</div>
+<div class="hwc paper"><span class="hwi">📚</span><h4>The Book Club <i>free · online</i></h4><p class="hwd">One book a week, one lesson a day, with readers around the world. You don't need to have read the book, and it's great English practice.</p>
+<ol class="hws"><li><b>▶</b><span><strong>Watch</strong>a short talk about today's lesson.</span></li><li><b>🗣</b><span><strong>Read out loud</strong>Listen, repeat and learn new words.</span></li><li><b>✓</b><span><strong>Do today's challenge</strong>a few small actions from the lesson.</span></li><li><b>💬</b><span><strong>Share your answer</strong>and read what other members wrote.</span></li></ol>
+<div id="hwk">${clubCard()}</div><a class="btn pri" href="/club/">Join the Book Club →</a></div></div></section>`}
+function howWire(){$('#howGo')?.addEventListener('click',e=>{e.preventDefault();$('#how')?.scrollIntoView({behavior:'smooth'})});
+  if(!clubWeeks)fetch('/club/weeks.json').then(r=>r.json()).then(j=>{clubWeeks=j;const el=$('#hwk');if(el)el.innerHTML=clubCard()}).catch(()=>{})}
 function weekBand(){return'';const w=st.weekly[0];if(!w)return'';const b=wkBook(w),post=st.posts.find(p=>p.id===w.postId),g=post?gOf(post):(w.genre||'self-improvement');
   return`<section class="wk" id="botw"><div class="in">${cw(b,'',g)}<div><span class="lbl">★ Book of the week · ${esc(wkRange(w.week))}</span><h2>${esc(w.headline||w.title)}</h2><p class="by">${esc(w.title)} — by ${esc(w.author)}</p><div class="pitch">${md(w.pitch||'')}</div><div class="row">${buy(b)}${post?`<a class="btn" href="/book/${esc(post.id)}">Read the summary</a>`:''}${st.weekly.length>1?'<a class="past" href="#weekly">Past picks →</a>':''}</div></div></div></section>`}
 function weekly(){
@@ -739,16 +768,14 @@ function home(){
   const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
   const pub=st.posts.filter(p=>!p.scheduled&&p.book),first=pub.slice().sort(byFame)[0];
-  // Short "what is this site" intro so first-time visitors understand it at a glance.
-  const intro=`<div class="wtis"><p class="wtl">Free summaries of the world's best non-fiction books. Each one gives you <b>5 key lessons in about 5 minutes</b>, plus small actions to try today.</p><ol class="wts"><li><b>1</b>Read 5 lessons</li><li><b>2</b>Try today's challenge</li><li><b>3</b>Get the full book if you love it</li></ol><div class="wtb">${first?`<a class="btn pri" href="/book/${esc(first.id)}">Start with ${esc(first.book.title)} →</a>`:''}<a class="btn" href="/best">⭐ Top picks</a></div><small class="wtn">${pub.length?pub.length+' books · ':''}free · no sign-up needed</small></div>`;
-  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><div class="covl"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${intro}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand());
+  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><div class="covl"><h1>${esc(st.site.tag||st.site.name).split(/,\s*|\n/).map(l=>`<span>${l}</span>`).join('')}</h1>${heroSub()}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand()+howIt(first));
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
     const tabs=[['','All',st.posts.filter(hit).length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
     h+=`<h3 class="h3" id="stories">${q?`Results for “${esc(st.q.trim())}”`:g?esc(gName(g)):'Browse by shelf'}</h3><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav>`;
     h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
   }
-  h+='</div>';$('#view').innerHTML=h;mountCanvas();
+  h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();
 }
 
 let sbuyOn=false;
