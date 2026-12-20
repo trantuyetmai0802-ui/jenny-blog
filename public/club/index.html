@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 Lessons Book Club: one book a week, one lesson a day | 5 Book Lessons</title>
+<meta name="description" content="A free online book club for women around the world. One book a week, one lesson a day: watch a short talk, read aloud, learn new words, discuss and practise in English.">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="5 Lessons Book Club: one lesson a day">
+<meta property="og:description" content="One book a week, one lesson a day. Read, speak and practise English with women around the world.">
+<meta property="og:image" content="https://5booklessons.com/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Lora:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1a2440;--night2:#253256;--sky:#3d5a95;--gold:#dcb64e;--olive:#5b7458;--red:#b8553f;--paper:#f6f0e0;--ink:#1c2240;--soft:#5c5a6e;--line:rgba(28,34,64,.14);--green:#3f7a52}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--night);color:var(--ink);line-height:1.6;font-size:16px}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:12px;max-width:980px;margin:0 auto;padding:14px 18px;color:#f3ead2}
+.top a{text-decoration:none}
+.logo{font-weight:800;font-size:18px}.logo span{color:var(--gold)}
+.top nav{margin-left:auto;display:flex;gap:8px}
+.top nav a{font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 40px}
+.hero{color:#f3ead2;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;padding:10px 0 22px}
+.hero img{width:120px;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:5px 6px 0 rgba(0,0,0,.3);background:#d9cfb4}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{margin:4px 0 2px;font-size:30px;line-height:1.2}
+.hero .by{opacity:.85;margin:0 0 8px}
+.hero .one{margin:0;opacity:.9;max-width:640px}
+.pill{display:inline-block;margin-top:10px;font-size:13px;background:rgba(220,182,78,.16);color:var(--gold);padding:4px 12px;border-radius:99px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:16px}
+.days button{font:inherit;border:0;border-radius:10px;padding:8px 4px;background:var(--night2);color:#f3ead2;cursor:pointer;line-height:1.25}
+.days button b{display:block;font-size:14px}.days button small{font-size:11.5px;opacity:.75}
+.days button.on{background:var(--gold);color:var(--ink)}
+.days button.done small::before{content:'✓ ';color:#7fd197}
+.days button.on.done small::before{color:var(--green)}
+.card{background:var(--paper);border-radius:14px;padding:22px 24px;margin-bottom:14px}
+.card h2{margin:0 0 4px;font-size:23px;line-height:1.3}
+.meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff8e6;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0 4px}
+.clock{font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
+.btn{font:inherit;font-size:14.5px;font-weight:600;border:0;border-radius:99px;padding:8px 16px;background:var(--sky);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.green{background:var(--green)}
+.btn:disabled{opacity:.55;cursor:default}
+.step{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.step h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:10px}
+.step h3 .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:grid;place-items:center}
+.step h3 .t{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--soft)}
+.read{font-size:17px;line-height:1.75;background:#fff;border-radius:10px;padding:14px 16px;border-left:4px solid var(--gold)}
+.intro{font-size:17px;margin:0 0 6px}
+.vid{display:flex;justify-content:center;background:#10172d;border-radius:12px;padding:10px}.vid video{max-height:70vh;max-width:100%;border-radius:8px}
+.read{white-space:pre-line}
+details.nw summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;flex-wrap:wrap}details.nw summary::-webkit-details-marker{display:none}details.nw summary .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:grid;place-items:center}details.nw summary .cnt{font-weight:500;font-size:13px;color:var(--sky);border:1px solid var(--sky);border-radius:99px;padding:1px 10px}details.nw summary .cnt::after{content:' · tap to open'}details.nw[open] summary .cnt::after{content:' · tap to close'}details.nw[open] summary .cnt{color:var(--soft);border-color:var(--line)}details.nw .vocab{margin-top:12px}
+.buy{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px;padding:16px 18px;border-radius:12px;background:#fff3e0;border:1px solid #f0d3a8}.buy p{margin:2px 0 0;font-size:14.5px;color:var(--soft)}.btn.orange{background:#e8792b}
+.ql{margin:0;padding-left:22px;display:grid;gap:8px;font-size:16.5px}.ql li{padding-left:4px}.ql li::marker{font-weight:700;color:var(--sky)}
+.read .vw,.hint .vw{text-decoration:underline dotted var(--sky) 2px;text-underline-offset:4px;cursor:pointer}
+details.nw{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}details.nw .vocab{margin:12px 0 4px}details.nw .v{background:#fbf8f0}.v.fl{outline:3px solid var(--gold)}
+.prac{margin-top:22px;padding:22px 22px 20px;border-radius:16px;background:linear-gradient(135deg,#2f6b45,#3f8a57);color:#fff;box-shadow:0 10px 26px rgba(47,107,69,.35);scroll-margin:80px}
+.prac .pk{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#d9f5df}.prac .pt{font-size:21px;line-height:1.45;margin:8px 0 14px}.prac .pt b{color:#ffe08a}
+.btn.big{background:#ffd34d;color:var(--ink);font-size:17px;padding:12px 22px;box-shadow:0 4px 0 #c89c1e}.prac .ph{font-size:14px;color:#d9f5df}
+.talk{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;scroll-margin:60px}.talk h3{margin:0 0 8px;font-size:18px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:9;background:#2f6b45;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:99px;box-shadow:0 8px 22px rgba(0,0,0,.35)}.fab[hidden]{display:none}
+.vid{padding:0;overflow:hidden}.vid iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.read .w.hl{background:rgba(220,182,78,.45);border-radius:3px}
+.ra{background:#fff;border-radius:16px;box-shadow:0 6px 22px rgba(28,34,64,.10);overflow:hidden;border:1px solid var(--line)}
+.ra-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;background:linear-gradient(135deg,#1c2a55,#3d5a95);color:#fff}
+.ra-ti{display:flex;align-items:center;gap:12px}.ra-ti .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:13.5px;font-weight:800;display:grid;place-items:center}
+.ra-ti b{display:block;font-size:18px}.ra-ti small{font-size:13px;opacity:.85}
+.ra-ctl{display:flex;gap:6px;flex-wrap:wrap}.rb{font:inherit;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:99px;padding:7px 14px;cursor:pointer}.rb.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}.rb:hover{background:rgba(255,255,255,.22)}.rb.on:hover{background:#e8c460}
+.ra-prog{height:4px;background:#e9e3d2}.ra-prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+.read{font-size:18.5px;line-height:1.9;padding:22px 26px 8px 58px;border:0;border-radius:0;background:#fffdf7;white-space:normal;color:#1f2540}
+.read .pg{position:relative;margin:0 0 16px}.read .pn{position:absolute;left:-38px;top:5px;width:24px;height:24px;border-radius:50%;background:#f3ecd9;color:#9a7a2c;font-size:12px;font-weight:700;display:grid;place-items:center}
+.read .s{cursor:pointer;border-radius:6px;padding:2px 0;transition:background .15s}.read .s:hover{background:#f6efd8}.read .s.cur{background:rgba(220,182,78,.22)}
+.read .w.hl{background:var(--gold);color:var(--ink);border-radius:4px;box-shadow:0 0 0 2px var(--gold)}
+.ra-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 26px 14px;font-size:13.5px;color:var(--soft);background:#fffdf7}
+.ra details.nw{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 18px;background:#fbf8ef}
+@media (max-width:700px){.read{font-size:17px;padding:16px 16px 4px 40px}.read .pn{left:-30px;width:20px;height:20px;font-size:11px}.ra-top{padding:12px 14px}.ra-foot{padding:8px 16px 12px}}
+.circle{margin-top:18px;padding:18px 20px;border-radius:14px;background:#eef2fb;border:1px solid #d6def2}.circle h3{margin:0 0 6px;font-size:18px}.circle .slots{margin:8px 0 12px}
+
+/* read-aloud: how-to simulation */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px 18px;background:#f4f1e8;border-bottom:1px solid var(--line)}
+.hs{position:relative;background:#fff;border:2px solid transparent;border-radius:14px;padding:10px 12px 12px;opacity:.55;transition:all .35s}
+.hs.on{opacity:1;border-color:var(--gold);box-shadow:0 6px 16px rgba(154,122,44,.18);transform:translateY(-2px)}
+.hs .hh{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}.hs .hh i{font-style:normal;font-size:22px}
+.hs .hh small{margin-left:auto;font-size:11px;font-weight:800;color:#9a7a2c;background:#f3ecd9;border-radius:99px;padding:1px 8px}
+.hs .sc{height:58px;margin-top:8px;border-radius:10px;background:#fbf8ef;display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden;font-size:13.5px}
+.hs p{margin:6px 0 0;font-size:12.5px;color:var(--soft);line-height:1.4}
+.dw{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;font-weight:600;color:#1f2540}.dw span{border-radius:3px;padding:0 2px}
+.on .dw span{animation:wd 2.8s infinite}.on .dw span:nth-child(2){animation-delay:.45s}.on .dw span:nth-child(3){animation-delay:.9s}.on .dw span:nth-child(4){animation-delay:1.35s}
+@keyframes wd{0%,14%{background:var(--gold)}16%,100%{background:transparent}}
+.wv{display:flex;align-items:center;gap:3px;height:34px}.wv b{display:block;width:4px;border-radius:2px;background:#3d5a95;height:6px}
+.on .wv b{animation:wv 1s ease-in-out infinite}.wv b:nth-child(2n){animation-delay:.2s}.wv b:nth-child(3n){animation-delay:.4s}.wv b:nth-child(5n){animation-delay:.1s}
+.wv.me b{background:#3f8a57}@keyframes wv{0%,100%{height:6px}50%{height:30px}}
+.bub{position:relative;background:#1c2a55;color:#fff;border-radius:12px;padding:5px 10px;font-weight:600;font-size:13px}
+.on .bub{animation:bub 2.8s infinite}@keyframes bub{0%{transform:scale(.6);opacity:0}15%,85%{transform:scale(1);opacity:1}100%{opacity:0}}
+.ring{width:34px;height:34px;flex:none}.ring circle{fill:none;stroke-width:4}.ring .bg{stroke:#e9e3d2}.ring .fg{stroke:#3f8a57;stroke-dasharray:88;stroke-dashoffset:0;transform:rotate(-90deg);transform-origin:center}
+.on .ring .fg{animation:rg 2.8s linear infinite}@keyframes rg{from{stroke-dashoffset:0}to{stroke-dashoffset:88}}
+.cmp{display:grid;gap:2px;font-size:11px;color:var(--soft)}.cmp div{display:flex;align-items:center;gap:6px}.cmp .wv{height:22px}.on .cmp .wv b{animation-name:wv2}@keyframes wv2{0%,100%{height:4px}50%{height:18px}}
+.coach{display:none;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px;background:#e9f5ec;border-bottom:1px solid #cfe6d5}
+.coach.show{display:flex}.coach .cs{font-weight:700;font-size:16px}.coach .cs small{display:block;font-weight:500;font-size:13px;color:var(--soft)}
+.coach .ring{width:44px;height:44px}.coach .ring .fg{transition:stroke-dashoffset .2s linear}
+.coach .cb{margin-left:auto;display:flex;gap:6px}.coach button{font:inherit;font-size:14px;font-weight:600;border:1px solid #9cc8a8;background:#fff;border-radius:99px;padding:6px 12px;cursor:pointer}
+.read .s.you{background:rgba(63,138,87,.16);box-shadow:inset 0 -2px 0 #3f8a57}
+.rb.coachb{background:#ffd34d;color:var(--ink);border-color:#ffd34d}
+@media (max-width:700px){.how{grid-template-columns:1fr;gap:6px;padding:10px 12px}.hs{display:grid;grid-template-columns:1fr 150px;align-items:center;gap:0 10px;padding:8px 10px}.hs .sc{grid-row:1/3;grid-column:2;height:50px;margin:0}.hs p{margin:2px 0 0}.coach .cb{margin-left:0}}
+@media (max-width:700px){.hs .sc{gap:5px;padding:0 6px}.bub{font-size:11px;white-space:nowrap;padding:4px 7px}.hs .ring{width:24px;height:24px}.dw{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.how *{animation:none!important}}
+/* discuss */
+.disc{margin-top:26px;border-top:1px solid var(--line);padding-top:18px;scroll-margin:60px}.disc>h3{margin:0;font-size:21px}
+.dql{display:grid;gap:10px;margin-top:12px}
+.dq{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;transition:box-shadow .2s}
+.dq.open{border-color:var(--sky);box-shadow:0 6px 18px rgba(61,90,149,.15)}
+.dq>button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer}
+.dq>button:focus-visible{outline:3px solid var(--gold)}
+.dq .qn{flex:none;width:30px;height:30px;border-radius:50%;background:#eef1f8;color:var(--sky);font-weight:800;font-size:13px;display:grid;place-items:center}
+.dq.open .qn{background:var(--sky);color:#fff}.dq .qt{flex:1;font-size:16.5px;font-weight:600;line-height:1.45}
+.dq .rc{flex:none;font-size:12.5px;color:var(--soft);white-space:nowrap;margin-top:5px}.dq .rc b{color:var(--sky)}
+.dq .go{flex:none;font-size:13px;font-weight:700;color:var(--sky);margin-top:5px}.dq.open .go{display:none}
+.dq .body{display:none;padding:0 14px 14px 56px}.dq.open .body{display:block}
+.dq .cm{margin:0 0 12px}.dq .cm li{background:#f6f7fb}
+@media (max-width:700px){.dq .body{padding:0 12px 12px}.dq .rc{display:none}}
+
+/* type scale: calmer sizes, more variety */
+body{font-size:15.5px}
+.hero h1{font-size:28px;letter-spacing:-.01em}.hero .by{font-family:Lora,serif;font-style:italic;font-size:16px}.hero .one{font-size:15px;font-weight:300}
+.card h2{font-size:24px;letter-spacing:-.01em;font-weight:800}
+.step h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:#2b3357}
+.step h3 .n{width:24px;height:24px;font-size:12px;letter-spacing:0}
+.intro{font-family:Lora,serif;font-style:italic;font-size:17.5px;line-height:1.6;color:#2b2f45}
+.read{font-size:16.5px;line-height:1.85}
+.ra-ti b{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800}.ra-ti small{font-size:12.5px}
+.v b{font-size:15.5px}.v p{font-size:13.5px}.v .ex{font-family:Lora,serif;font-size:14px}
+.hint{font-size:13px}
+@media (max-width:700px){.read{font-size:16px;line-height:1.8}.card h2{font-size:21px}.intro{font-size:16.5px}.hero h1{font-size:24px}}
+/* subtle buy link in the hero */
+.hbuy{display:inline-flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px;font-weight:500;color:#f3ead2;text-decoration:none;border-bottom:1px solid rgba(220,182,78,.55);padding-bottom:1px;opacity:.9}
+.hbuy:hover{opacity:1;color:var(--gold)}.hbuy svg{width:14px;height:14px}
+/* today's challenge */
+.prac .pk{font-size:12px}.prac h4{margin:4px 0 2px;font-size:21px;font-weight:800;color:#fff}
+.prac .ps{margin:0 0 12px;font-size:14px;color:#d9f5df}.prac .tip{font-family:Lora,serif;font-style:italic;font-size:15px;color:#eafbe9;margin:0 0 12px;border-left:3px solid #ffd34d;padding-left:10px}
+.tl{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.tl li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.96);color:var(--ink);border-radius:12px;padding:11px 14px;cursor:pointer;font-size:15px;line-height:1.5;transition:background .15s}
+.tl li::before{content:'';flex:none;width:22px;height:22px;margin-top:1px;border-radius:7px;border:2px solid #3f8a57;background:#fff}
+.tl li.done{background:#d9f0de}.tl li.done span{text-decoration:line-through;text-decoration-color:rgba(63,138,87,.6);color:#4a5a4d}
+.tl li.done::before{background:#3f8a57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.tl li:focus-visible{outline:3px solid #ffd34d}
+.tbar2{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:13.5px;color:#eafbe9}.tbar2 i{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden}.tbar2 i b{display:block;height:100%;background:#ffd34d;transition:width .3s}
+.tsync{font-size:12.5px;color:#d9f5df}.tsync button{font:inherit;background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;padding:0}
+.tdone{background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:14.5px}
+.prac .btn.big{font-size:15px;padding:10px 18px}
+/* discuss, one shared box */
+.disc>h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:#2b3357}
+.dqs{list-style:none;margin:12px 0 16px;padding:0;display:grid;gap:6px;counter-reset:q}
+.dqs li{counter-increment:q;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.5;padding:9px 12px;border-radius:10px;background:#fff;border:1px solid var(--line);cursor:pointer}
+.dqs li::before{content:'Q' counter(q);flex:none;font-size:11.5px;font-weight:800;color:var(--sky);background:#eef1f8;border-radius:99px;padding:2px 7px;margin-top:2px}
+.dqs li:hover{border-color:var(--sky)}.dqs li.on{border-color:var(--sky);background:#f2f5fc;box-shadow:inset 3px 0 0 var(--sky)}
+.dbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.dbox .who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:var(--soft)}
+.dbox .who input{flex:1 1 220px}.dbox .who img{width:26px;height:26px;border-radius:50%}
+.dbox .who .or{font-size:12.5px}.dbox .who button.lk{font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px;cursor:pointer;color:var(--ink);display:inline-flex;gap:6px;align-items:center}
+.qsel{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--soft)}
+.qsel button{font:inherit;font-size:12.5px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:99px;padding:2px 10px;cursor:pointer;color:var(--sky)}.qsel button.on{background:var(--sky);color:#fff;border-color:var(--sky)}
+.ans{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.ans li{display:flex;gap:10px;background:#fff;border-radius:12px;padding:11px 14px;border:1px solid var(--line)}
+.ans .av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;object-fit:cover}
+.ans .hd{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.ans .hd b{font-size:14px}.ans .hd small{font-size:11.5px;color:var(--soft)}
+.ans .qt{font-size:12px;font-weight:600;color:var(--sky);margin-top:1px}.ans .qt em{font-family:Lora,serif;font-weight:400;color:var(--soft)}
+.ans p{margin:4px 0 0;font-size:15px;line-height:1.55;white-space:pre-wrap}
+.acount{font-size:12.5px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin-top:18px}
+.top nav button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px;background:none;color:#f3ead2;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.top nav button img{width:20px;height:20px;border-radius:50%}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.6);display:grid;place-items:center;z-index:30;padding:18px}.modal>div{background:var(--paper);border-radius:16px;padding:22px;max-width:420px;width:100%}.modal h3{margin:0 0 8px}
+
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.hint{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.v{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.v .hd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.v b{font-size:16.5px}.v .ipa{color:var(--soft);font-size:13.5px}
+.v button{margin-left:auto;border:0;background:#eef1f8;border-radius:99px;cursor:pointer;font-size:14px;padding:2px 9px}
+.v p{margin:4px 0 0;font-size:14.5px}.v .ex{font-style:italic;color:#3a3f5c}
+.try{display:flex;gap:10px;align-items:flex-start;background:#eef6ef;border-radius:10px;padding:12px 14px;font-size:16px}
+.try input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:none}
+.q{font-size:18px;font-weight:600;margin:0 0 6px}
+.lvl{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.lvl button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 11px;cursor:pointer}
+.lvl button.on{background:var(--ink);color:#fff}
+.st{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.st button{font:inherit;font-size:13.5px;border:1px dashed var(--sky);background:transparent;color:var(--sky);border-radius:8px;padding:3px 10px;cursor:pointer}
+form.post{display:grid;gap:8px}
+form.post input,form.post textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;width:100%}
+form.post textarea{min-height:84px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+.cm{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.cm li{background:#fff;border-radius:10px;padding:9px 12px;font-size:15px}
+.cm li b{font-size:14px}.cm li small{color:var(--soft);font-size:12px;margin-left:6px}
+.cm li p{margin:2px 0 0;white-space:pre-wrap}
+.ok{color:var(--green);font-weight:600}
+.list{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+table.ag{width:100%;border-collapse:collapse;font-size:15px}
+table.ag td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+table.ag td:first-child{white-space:nowrap;font-weight:600;width:90px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.slot{background:#fff;border-radius:10px;padding:10px 14px;border:1px solid var(--line)}
+.slot b{display:block}
+.vote{display:grid;gap:8px}
+.vote button{font:inherit;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;display:flex;justify-content:space-between}
+.vote button.me{border-color:var(--green);background:#eef6ef}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.side .card{margin:0}
+.side h3{margin:0 0 6px;font-size:17px}
+.prog{height:8px;background:#e6dec8;border-radius:99px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--green);border-radius:99px}
+footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;padding:0 18px 30px}
+#sheet{display:none}
+@media (max-width:700px){details.nw summary .t,.step h3 .t{display:none}.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button b{font-size:12.5px}.days button small{display:none}.top nav a.hm{display:none}}
+@media print{body{background:#fff}.top,.days,#app,.side,footer,.hero .pill{display:none!important}.hero{color:var(--ink)}#sheet{display:block}
+ #sheet h2{font-size:18px;margin:18px 0 4px;page-break-after:avoid}#sheet table{width:100%;border-collapse:collapse;font-size:12.5px}#sheet td,#sheet th{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}#sheet .day{page-break-inside:avoid}#sheet .lines{border-bottom:1px solid #999;height:26px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a><button type="button" id="authB">Sign in</button></nav></header>
+<div class="wrap">
+  <section class="hero" id="hero"></section>
+  <div class="days" id="days" role="tablist" aria-label="Days of the week"></div>
+  <main id="app"><div class="card">Loading this week's book…</div></main>
+  <div class="side">
+    <section class="card" id="me"></section>
+    <section class="card" id="join">
+      <h3>Join the Book Club</h3>
+      <p class="hint" style="margin-top:0">Free. One short email each morning with the day's lesson, plus the Sunday circle link.</p>
+      <form class="post" id="jf"><input type="email" name="email" placeholder="Your email" required autocomplete="email"><input class="hp" name="website" tabindex="-1" autocomplete="off"><button class="btn gold" type="submit">Join the club</button></form>
+      <p class="hint">Haven't read the book? That's fine. Each day's lesson is all you need.</p>
+    </section>
+  </div>
+</div>
+<div class="wrap" id="sheet"></div>
+<div id="modal"></div>
+<footer>5 Lessons Book Club · <a href="/">5booklessons.com</a> · <a href="/privacy">Privacy</a><br>As an Amazon Associate I earn from qualifying purchases.</footer>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strip=s=>String(s).replace(/\*\*/g,'');
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const WEEK='atomic-habits', KEY='club-'+WEEK;
+const amz=()=>'https://www.amazon.com/dp/'+W.isbn10+(tag?'?tag='+encodeURIComponent(tag):'');
+let W, cur=0, level=localStorage.getItem('club-level')||'new', tag='';
+let S={}; try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+S.done=S.done||{}; S.tried=S.tried||{};
+const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
+const cid=d=>'club-'+WEEK+'-'+d.day.toLowerCase();
+
+/* ---------- speech: listen and pronounce ---------- */
+const synth=window.speechSynthesis;
+let voice=null;
+const pickVoice=()=>{if(!synth)return;const vs=synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang));voice=vs.find(v=>/Samantha|Google US English|Aria|Jenny|Zira/i.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs[0]||null};
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice}
+function say(text,rate,onWord,onEnd){if(!synth){alertNo();return}synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';if(voice)u.voice=voice;u.rate=rate||1;if(onWord)u.onboundary=e=>{if(e.name==='word'||e.name===undefined)onWord(e.charIndex)};u.onend=u.onerror=()=>onEnd&&onEnd();synth.speak(u)}
+function alertNo(){const h=$('#nosp');if(h)h.textContent='Your browser cannot read aloud. Try Chrome, Edge or Safari.'}
+
+/* ---------- discussion (uses the site's comment API) ---------- */
+async function postComment(id,name,text){const r=await fetch('/api/comments/'+encodeURIComponent(id),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({name,text,website:''})});if(r.status===429)throw new Error('Please wait a few seconds and try again.');if(!r.ok)throw new Error('Could not post. Please try again.');return r.json()}
+
+/* ---------- recording yourself (stays on the device) ---------- */
+let rec=null, chunks=[];
+async function record(btn,audio,done){
+  if(rec&&rec.state==='recording'){rec.stop();return}
+  try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);chunks=[];
+    rec.ondataavailable=e=>chunks.push(e.data);
+    rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());audio.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));audio.hidden=false;btn.textContent='🎙 Record again';done&&done()};
+    rec.start();btn.textContent='■ Stop recording'}catch(e){btn.textContent='🎙 Microphone not available';done&&done()}}
+
+
+/* ---------- account (same sign-in as the main site) ---------- */
+let ME=null,PROG={},CLIENT=null,POST=null;
+async function loadMe(){try{const r=await fetch('/api/me',{credentials:'same-origin'});if(r.ok){const j=await r.json();ME=j.user||null;PROG=j.progress||{}}}catch(e){}paintAuth()}
+function paintAuth(){const b=$('#authB');if(!b)return;b.innerHTML=ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}${esc((ME.name||'').split(' ')[0]||'Me')}`:'Sign in';b.title=ME?'Signed in as '+(ME.name||ME.email):'Sign in with Google'}
+function loadGIS(){return new Promise((ok,no)=>{if(window.google?.accounts?.id)return ok();const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+async function signIn(){const m=$('#modal');
+  m.innerHTML=`<div class="modal"><div><h3>Sign in</h3><p class="hint" style="font-size:14px">Use your Google account. Your name shows on your answers, and the actions you tick are saved on every device. <a href="/privacy">Privacy</a></p><div id="gbtn" style="min-height:44px;margin:12px 0"></div><p id="le" class="hint" style="color:var(--red)"></p><button class="btn ghost" type="button" id="cn">Cancel</button></div></div>`;
+  $('#cn').onclick=()=>m.innerHTML='';
+  if(!CLIENT){$('#le').textContent='Sign-in works on 5booklessons.com.';return}
+  try{await loadGIS()}catch(e){$('#le').textContent='Could not load Google sign-in.';return}
+  google.accounts.id.initialize({client_id:CLIENT,callback:async r=>{try{const res=await fetch('/api/login',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({credential:r.credential,progress:localProg()})});
+    if(!res.ok){$('#le').textContent='Sign-in failed, please try again.';return}const j=await res.json();ME=j.user;PROG=j.progress||{};try{localStorage.removeItem(PK)}catch(x){}m.innerHTML='';paintAuth();render()}catch(x){$('#le').textContent='Cannot reach the server.'}}});
+  google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'signin_with'})}
+async function signOut(){try{await fetch('/api/logout',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:'{}'})}catch(e){}ME=null;PROG={};paintAuth();render()}
+document.addEventListener('click',e=>{if(e.target.closest('#authB')){ME?(confirm('Sign out?')&&signOut()):signIn()}if(e.target.closest('.sgn')){e.preventDefault();signIn()}});
+
+/* ---------- today's challenge: the same ticks as the book page ---------- */
+const PK='blog-try-v2';
+const today=()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const localProg=()=>{try{return JSON.parse(localStorage.getItem(PK)||'{}')||{}}catch(e){return{}}};
+const getProg=id=>{const o=(ME?PROG:localProg())[id];return o&&typeof o==='object'?{r:o.r|0,done:Array.isArray(o.done)?o.done:[],at:o.at||'',past:o.past|0}:{r:0,done:[],at:'',past:0}};
+function setProg(id,v){if(ME){PROG[id]=v;fetch('/api/progress/'+encodeURIComponent(id),{method:'PUT',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify(v)}).catch(()=>{})}
+  else{const o=localProg();o[id]=v;try{localStorage.setItem(PK,JSON.stringify(o))}catch(e){}}}
+const curProg=id=>{let o=getProg(id);if(o.at&&o.at<today()){o={r:o.r+1,done:[],at:'',past:o.past+o.done.length};setProg(id,o)}return o};
+const tryItems=b=>{const m=String(b||'').match(/(?:^|\n)## Try this today[^\n]*\n([\s\S]*?)(?=\n## |(?![\s\S]))/);return m?m[1].split('\n').filter(l=>/^[-*]\s/.test(l)).map(l=>l.slice(2)):[]};
+const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+async function loadPost(){if(POST)return POST;for(const u of ['/api/posts','/books/posts.json']){try{const r=await fetch(u,{credentials:'same-origin'});if(!r.ok)continue;const a=await r.json();const p=(Array.isArray(a)?a:a.posts||[]).find(x=>x.id===W.post);if(p)return POST=p}catch(e){}}return null}
+async function setItemsFor(p,r){const R=[tryItems(p.body),...(Array.isArray(p.tryMore)?p.tryMore.filter(x=>Array.isArray(x)&&x.length):[])];if(r<R.length)return R[r];
+  try{const x=await (await fetch('/api/tryset/'+encodeURIComponent(p.id)+'/'+r)).json();if(x&&Array.isArray(x.items)&&x.items.length)return x.items}catch(e){}return R[r%R.length]}
+async function challenge(){const box=$('#chal');if(!box)return;const p=await loadPost();if(!$('#chal'))return;
+  if(!p){box.innerHTML='<p class="ps">Open the book page to see today\'s actions.</p>';return}
+  let o=curProg(p.id);const items=await setItemsFor(p,o.r);if(!$('#chal'))return;
+  const draw=()=>{const n=Math.min(o.done.length,items.length),all=n>=items.length&&items.length;
+    box.innerHTML=`<div class="tbar2"><span><b>${n} of ${items.length}</b> done${o.r?` · Set ${o.r+1}`:''}</span><i><b style="width:${items.length?n/items.length*100:0}%"></b></i></div>
+    ${all?'<div class="tdone">🎉 <b>All done for today!</b> A new set of actions unlocks tomorrow.</div>':''}
+    <ul class="tl">${items.map((t,k)=>`<li role="checkbox" tabindex="0" aria-checked="${o.done.includes(k)}" class="${o.done.includes(k)?'done':''}" data-k="${k}"><span>${inl(t)}</span></li>`).join('')}</ul>`;
+    box.querySelectorAll('.tl li').forEach(li=>{const tg=()=>{const k=+li.dataset.k,v=!o.done.includes(k);o.done=v?[...new Set([...o.done,k])]:o.done.filter(x=>x!==k);o.at=o.done.length>=items.length?today():'';setProg(p.id,o);draw()};
+      li.onclick=tg;li.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tg()}}});
+    const sy=$('#tsync');if(sy)sy.innerHTML=ME?'✓ Saved to your account':'Saved on this device. <button type="button" class="sgn">Sign in</button> to keep it everywhere.'};
+  draw()}
+// coming back from the book page: show its ticks here
+addEventListener('focus',async()=>{if(!W||!$('#chal'))return;if(ME)await loadMe();challenge()});
+addEventListener('storage',e=>{if(e.key===PK&&$('#chal'))challenge()});
+
+/* ---------- discuss: question list, one shared answer box, all answers together ---------- */
+const COLS=['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a4f9a','#2f7f86','#a0566f'];
+const avc=n=>COLS[[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%COLS.length];
+function discuss(d){const f=$('#pf');let qi=-1,all=[];
+  const who=()=>{$('#who').innerHTML=ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>Posting as <b>${esc(ME.name||ME.email.split('@')[0])}</b></span>`
+    :`<input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" value="${esc(localStorage.getItem('club-name')||'')}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`};who();
+  const pick=i=>{qi=i;document.querySelectorAll('.qsel button').forEach(b=>b.classList.toggle('on',+b.dataset.q===i));document.querySelectorAll('.dqs li').forEach(l=>l.classList.toggle('on',+l.dataset.q===i));f.text.placeholder=i<0?'Write your answer in English.':'Your answer to Q'+(i+1)+', in English.'};
+  document.querySelectorAll('.qsel button').forEach(b=>b.onclick=()=>pick(+b.dataset.q));
+  document.querySelectorAll('.dqs li').forEach(l=>{const go=()=>{pick(+l.dataset.q);f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.text.focus({preventScroll:true}),400)};l.onclick=go;l.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}}});
+  document.querySelectorAll('.st button').forEach(b=>b.onclick=()=>{f.text.value=(f.text.value?f.text.value+' ':'')+b.dataset.s.replace(/…$/,' ');f.text.focus()});
+  const qOf=t=>{const m=/^\[Q([1-9])\]\s*/.exec(t);return m?{q:+m[1]-1,t:t.slice(m[0].length)}:{q:-1,t}};
+  const seed=(d.seed||[]).map(c=>({name:c.name,date:Date.parse(c.date+'T09:00:00'),q:c.q-1,t:c.text,ex:1}));
+  const paint=()=>{const L=[...all.map(c=>({...c,...qOf(c.text)})).sort((a,b)=>b.date-a.date),...seed];
+    $('#acount').textContent=L.length?L.length+' answers':'';
+    $('#ans').innerHTML=L.length?L.map(c=>`<li>${c.pic?`<img class="av" src="${esc(c.pic)}" alt="" referrerpolicy="no-referrer">`:`<span class="av" style="background:${avc(c.name)}">${esc((c.name.trim()[0]||'?').toUpperCase())}</span>`}<div><div class="hd"><b>${esc(c.name)}</b><small>${c.ex?'example answer':new Date(c.date).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</small></div>${c.q>=0&&d.questions[c.q]?`<div class="qt">Q${c.q+1} · <em>${esc(d.questions[c.q])}</em></div>`:''}<p>${esc(c.t)}</p></div></li>`).join(''):'<li class="hint">Be the first to share today.</li>'};
+  const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=(await r.json()).filter(c=>!c.parent)}catch(e){all=[]}paint()};load();
+  f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const nm=ME?'':(f.name?.value||'').trim(),t=f.text.value.trim();
+    if(!ME&&!nm){$('#pmsg').textContent='Please add your name and country, or sign in.';f.name.focus();return}
+    const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
+    try{await postComment(cid(d),nm||'Reader',(qi>=0?'[Q'+(qi+1)+'] ':'')+t);if(nm)localStorage.setItem('club-name',nm);f.text.value='';$('#pmsg').innerHTML='<span class="ok">Shared. Thank you!</span>';await load()}catch(err){$('#pmsg').textContent=err.message}b.disabled=false}}
+
+/* ---------- views ---------- */
+function hero(){const d0=new Date(W.start+'T00:00:00');const before=new Date()<d0;
+  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><a class="hbuy" href="${esc(amz())}" target="_blank" rel="sponsored noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>Get the full book</a><br><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}One lesson a day · watch, read aloud, learn new words, practise, discuss</span></div>`}
+function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.label||'Lesson '+d.n}</small></button>`).join('');
+  $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
+function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
+  $('#me').innerHTML=`<h3>My week</h3><div class="prog"><i style="width:${Math.round(n/7*100)}%"></i></div><p style="margin:0"><b>${n} of 7</b> days done${n>=7?' · 🏅 Week badge earned!':''}</p><p class="hint">Missed a day? No problem. Never miss twice.</p><div class="row"><button class="btn ghost" id="print">🖨 Print this week's worksheet</button><a class="btn ghost" href="/book/${esc(W.post)}">Full summary</a></div>`;
+  $('#print').onclick=()=>window.print()}
+function readBox(d){
+  const keys=d.vocab.map(v=>v.word.toLowerCase().split(' ').sort((a,b)=>b.length-a.length)[0]);
+  const vi=w=>{const n=w.toLowerCase().replace(/[^a-z-]/g,'');if(!n)return -1;return keys.findIndex(k=>k.length<5?n===k||n===k+'s':n.startsWith(k.slice(0,Math.max(5,k.length-2))))};
+  const word=(m,o)=>{const k=vi(m);return `<span class="w${k>=0?' vw':''}" data-o="${o}"${k>=0?` data-k="${k}" title="${esc(d.vocab[k].meaning)}"`:''}>${esc(m)}</span>`};
+  let si=0;const paras=[];const re=/[^\n]+/g;let pm;
+  while((pm=re.exec(d.text))){const ptxt=pm[0],p0=pm.index;let h='';const sr=/[^.!?]+[.!?]+["”’]?\s*|[^.!?]+$/g;let sm;
+    while((sm=sr.exec(ptxt))){const st=sm[0],a=p0+sm.index;let inner='';st.replace(/\S+|\s+/g,(m,o)=>{inner+=/\S/.test(m)?word(m,a+o):' ';return m});
+      h+=`<span class="s" data-a="${a}" data-b="${a+st.trimEnd().length}" title="Tap to hear this sentence">${inner}</span>`;si++}
+    paras.push(h)}
+  const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
+  const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">3</span><div><b>Read it out loud</b><small>Listen, repeat, record. Tap any sentence to hear it.</small></div></div>
+   <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
+   <div class="how" id="how" aria-label="How to practise reading aloud">
+    <div class="hs on" data-h="1"><div class="hh"><i>🎧</i>Listen<small>1</small></div><div class="sc"><div class="dw">${demo}</div></div><p>The voice reads one sentence. Follow the gold word.</p></div>
+    <div class="hs" data-h="2"><div class="hh"><i>🗣</i>Repeat<small>2</small></div><div class="sc"><div class="bub">Small habits add up.</div><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" cx="17" cy="17" r="14"/></svg></div><p>Your turn! Say the same sentence out loud before the circle ends.</p></div>
+    <div class="hs" data-h="3"><div class="hh"><i>🎙</i>Record &amp; compare<small>3</small></div><div class="sc"><div class="cmp"><div>Voice ${bars(0)}</div><div>You&nbsp;&nbsp;&nbsp; ${bars(1)}</div></div></div><p>Record the whole text, play it back, and hear how close you are.</p></div>
+   </div>
+   <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
+   <div class="ra-prog"><i id="rp"></i></div>
+   <div class="read" id="read">${paras.map((h,i)=>`<p class="pg"><span class="pn">${i+1}</span>${h}</p>`).join('')}</div>
+   <div class="ra-foot"><span><span class="vw">Underlined words</span> are today's new words. Tap one to see its meaning.</span><audio id="aud" controls hidden></audio><span class="hint" id="nosp" style="margin:0"></span></div>
+   <details class="nw" id="nw"><summary>📖 New words in this lesson <span class="cnt">${d.vocab.length} words</span></summary><div class="vocab">${d.vocab.map((v,i)=>`<div class="v" id="v${i}"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></details></div>`}
+function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class="slot"><b>${esc(s.label)}</b>${t.toLocaleString(undefined,{weekday:'long',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}<br><small class="hint">your local time · 30 minutes, online</small></div>`};
+  return `<section class="circle"><h3>🗣 Sunday circle: let's talk in English</h3><p class="hint" style="margin-top:0">Optional. Join a live 30-minute call and practise speaking in small groups by English level. The link is sent by email to club members.</p><div class="slots">${c.slots.map(slot).join('')}</div>
+  <table class="ag">${c.agenda.map(a=>`<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td></tr>`).join('')}</table>
+  <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
+function lessonView(d){
+  return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
+  <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="meta" style="margin:0">Reading the book too? Today's chapters: ${esc(d.chapters)}</p></div>
+  <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">${d.video?esc(d.video.len):''}</span></h3>${d.video?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(d.video.yt)}?rel=0" title="${esc(d.video.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="hint">${esc(d.video.title)} · ${esc(d.video.by)}. Turn on English subtitles (CC) if it helps.</p>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
+  <div class="step">${readBox(d)}</div>
+  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it. Your ticks are the same as on the book page.</p>
+   <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
+   <div id="chal"><p class="ps">Loading today's actions…</p></div>
+   <div class="row" style="margin:0"><a class="btn big" href="/book/${esc(W.post)}?try=1">Open the book page →</a><span class="tsync" id="tsync"></span></div></section>
+  ${d.circle?circleBox(d.circle):''}
+  <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
+  <div class="buy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">📖 Get the full book →</a></div>
+  <section class="disc" id="talk"><h3>💬 Step 5 · Discuss</h3><p class="hint" style="font-size:14px;margin-top:4px">Pick a question, say your answer out loud first (30–60 seconds), then write it in English. Simple is perfect.</p>
+  <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
+  <form class="dbox post" id="pf"><div class="who" id="who"></div>
+   <div class="qsel">Answering: ${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1" class="on">Any</button></div>
+   <textarea name="text" placeholder="Write your answer in English." required maxlength="1400"></textarea>
+   <div class="st">${d.starters.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Share my answer</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
+  <div class="acount" id="acount"></div><ul class="ans" id="ans"><li class="hint">Loading…</li></ul>
+  <p class="hint">Kind words only, and no correcting others unless they ask.</p></section></article>
+  <a class="fab" id="fab" href="#prac" hidden>✅ Today's challenge</a>`}
+
+function wire(d){
+  $('#done').onclick=()=>{S.done[d.day]=true;save();tabs();meCard();$('#done').textContent='✓ Done for today';const n=W.days.filter(x=>S.done[x.day]).length;const nx=W.days[cur+1];$('#done').insertAdjacentHTML('afterend',`<span class="ok">Great job! ${n} of 7 days.${nx?' Come back tomorrow for '+esc(nx.title)+'.':' You finished the week!'}</span>`)};
+  const words=[...document.querySelectorAll('#read .w')],sents=[...document.querySelectorAll('#read .s')],L=d.text.length;
+  const hl=o=>{let best=null;for(const s of words){if(+s.dataset.o<=o)best=s;else break}words.forEach(s=>s.classList.toggle('hl',s===best));sents.forEach(s=>s.classList.toggle('cur',o>=+s.dataset.a&&o<=+s.dataset.b));$('#rp').style.width=Math.round(o/L*100)+'%'};
+  /* how-to strip: loops as a demo until the reader starts */
+  const how=$('#how'),hs=[...how.querySelectorAll('.hs')];let demoStep=1;
+  const showStep=n=>hs.forEach(h=>h.classList.toggle('on',+h.dataset.h===n));
+  const demo=()=>{clearInterval(window.__dT);window.__dT=setInterval(()=>{demoStep=demoStep%3+1;showStep(demoStep)},2800)};demo();
+  const busy=n=>{clearInterval(window.__dT);showStep(n)};
+  const clear=()=>{words.forEach(s=>s.classList.remove('hl'));sents.forEach(s=>s.classList.remove('cur','you'));$('#rp').style.width='0'};
+  const idle=()=>{clear();demo()};
+  $('#play').onclick=()=>{stopCoach();busy(1);say(d.text,1,hl,idle)};
+  $('#slow').onclick=()=>{stopCoach();busy(1);say(d.text,.75,hl,idle)};
+  $('#stop').onclick=()=>{stopCoach();synth&&synth.cancel();idle()};
+  /* coach: listen to one sentence, then your turn with a countdown, then the next */
+  const cbar=$('#cbar'),cst=$('#cst'),ring=$('#cring');let ci=-1;
+  function stopCoach(){clearInterval(window.__cT);ci=-1;cbar.classList.remove('show')}
+  function coachSay(i){clearInterval(window.__cT);ci=i;if(i>=sents.length){stopCoach();synth&&synth.cancel();idle();cst.innerHTML='';return}
+    const s=sents[i],a=+s.dataset.a,b=+s.dataset.b;cbar.classList.add('show');busy(1);clear();ring.style.strokeDashoffset=0;
+    cst.innerHTML=`🎧 Listen… <small>Sentence ${i+1} of ${sents.length}</small>`;s.scrollIntoView({behavior:'smooth',block:'center'});
+    say(d.text.slice(a,b),.85,c=>hl(a+c),()=>{if(ci!==i)return;yourTurn(i)})}
+  function yourTurn(i){const s=sents[i];words.forEach(w=>w.classList.remove('hl'));s.classList.remove('cur');s.classList.add('you');busy(2);
+    const n=s.textContent.trim().split(/\s+/).length,T=Math.max(3,Math.round(n*.6+1))*1000,t0=Date.now();
+    cst.innerHTML=`🗣 Your turn! Say it out loud. <small>Sentence ${i+1} of ${sents.length}</small>`;
+    window.__cT=setInterval(()=>{const f=Math.min(1,(Date.now()-t0)/T);ring.style.strokeDashoffset=88*f;if(f>=1){clearInterval(window.__cT);coachSay(i+1)}},100)}
+  $('#coach').onclick=()=>coachSay(0);
+  $('#cagain').onclick=()=>coachSay(Math.max(0,ci));
+  $('#cnext').onclick=()=>coachSay(ci+1);
+  $('#cend').onclick=()=>{stopCoach();synth&&synth.cancel();idle()};
+  sents.forEach((s,i)=>s.onclick=e=>{if(e.target.classList.contains('vw'))return;if(ci>=0){coachSay(i);return}const a=+s.dataset.a,b=+s.dataset.b;busy(1);clear();say(d.text.slice(a,b),.85,c=>hl(a+c),idle)});
+  document.querySelectorAll('.v [data-v]').forEach(b=>b.onclick=()=>{const v=d.vocab[+b.dataset.v];say(v.word+'. '+v.example,.85)});
+  const au=$('#aud');$('#rec').onclick=e=>{stopCoach();synth&&synth.cancel();busy(3);record(e.currentTarget,au,idle)};
+  document.querySelectorAll('#read .vw').forEach(w=>w.onclick=()=>{const nw=$('#nw');nw.open=true;const c=$('#v'+w.dataset.k);c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('fl');setTimeout(()=>c.classList.remove('fl'),1600)});
+  const fab=$('#fab'),pr=$('#prac');if(fab&&pr&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{fab.hidden=e.isIntersecting||e.boundingClientRect.top<0}),{threshold:.2});io.observe(pr);fab.onclick=e=>{e.preventDefault();pr.scrollIntoView({behavior:'smooth',block:'center'})}}
+  if(d.circle)votes(d);
+  challenge();discuss(d);
+}
+async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[];try{const r=await fetch('/api/comments/'+id);if(r.ok)list=await r.json()}catch(e){}
+  const mine=localStorage.getItem(id);
+  const paint=()=>box.querySelectorAll('button').forEach(b=>{const n=list.filter(c=>c.text==='Vote: '+b.dataset.v).length;b.querySelector('.c').textContent=n+(n===1?' vote':' votes');b.classList.toggle('me',localStorage.getItem(id)===b.dataset.v)});paint();
+  box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{if(localStorage.getItem(id)){$('#vmsg').textContent='You have already voted this week.';return}
+    try{await postComment(id,localStorage.getItem('club-name')||'Reader','Vote: '+b.dataset.v);localStorage.setItem(id,b.dataset.v);list.push({text:'Vote: '+b.dataset.v});paint();$('#vmsg').textContent='Thanks for voting!'}catch(e){$('#vmsg').textContent=e.message}})}
+
+function sheet(){
+  $('#sheet').innerHTML=`<h1 style="font-size:22px;margin:0">5 Lessons Book Club · ${esc(W.title)} by ${esc(W.author)}</h1><p style="margin:4px 0 0">Watch, read aloud, learn the words, discuss, practise. 5booklessons.com/club</p>`+
+  W.days.map(d=>`<div class="day"><h2>${d.day} · ${esc(d.label||'Lesson '+d.n)}: ${esc(d.title)}</h2><p style="font-size:12.5px;margin:4px 0;white-space:pre-line">${esc(d.text)}</p><table><tr><th>Word</th><th>Sound</th><th>Meaning</th><th>Example</th></tr>${d.vocab.map(v=>`<tr><td><b>${esc(v.word)}</b></td><td>${esc(v.ipa)}</td><td>${esc(v.meaning)}</td><td><i>${esc(v.example)}</i></td></tr>`).join('')}</table><p style="font-size:12.5px;margin:6px 0 2px"><b>Discuss:</b></p><ol style="font-size:12.5px;margin:0">${d.questions.map(q=>`<li>${esc(q)}</li>`).join('')}</ol><p style="font-size:12.5px;margin:6px 0 2px"><b>Practise:</b> ☐ ${esc(strip(d.try))}</p><div class="lines"></div></div>`).join('')}
+function render(){synth&&synth.cancel();clearInterval(window.__cT);const d=W.days[cur];tabs();
+  $('#app').innerHTML=lessonView(d);wire(d)}
+
+$('#jf').onsubmit=async e=>{e.preventDefault();const f=e.target;if(f.website.value)return;const b=f.querySelector('button');b.disabled=true;
+  try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:f.email.value,post:'club-'+WEEK,website:''})});if(!r.ok)throw 0;f.outerHTML='<p class="ok">You\'re in! See you in the club.</p>'}catch(err){b.disabled=false;b.textContent='Try again'}};
+
+fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(w=>{W=w;
+  const start=new Date(W.start+'T00:00:00'),now=new Date(),i=Math.floor((now-start)/864e5);
+  const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
+  cur=hi>=0?hi:Math.min(6,Math.max(0,i));
+  hero();meCard();sheet();loadMe().then(render);fetch('/api/config').then(r=>r.json()).then(c=>{CLIENT=c&&c.clientId||null;if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a,.hbuy').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
+})();
+</script>
+</body>
+</html>

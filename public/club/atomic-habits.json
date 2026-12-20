@@ -1,0 +1,749 @@
+{
+ "slug": "atomic-habits",
+ "post": "book-20261209-atomic-habits",
+ "title": "Atomic Habits",
+ "author": "James Clear",
+ "isbn10": "0735211299",
+ "cover": "https://covers.openlibrary.org/b/id/12886417-L.jpg",
+ "start": "2027-01-04",
+ "oneLine": "Big results don't come from big moves; they come from small, repeatable behaviours that compound quietly until they become who you are.",
+ "days": [
+  {
+   "day": "Mon",
+   "kind": "lesson",
+   "n": 1,
+   "title": "Get 1% better, then let time do the work",
+   "intro": "Today is about patience. You'll see why a change of just 1% a day looks like nothing at first, and why it becomes huge with time. Watch the video, then read the lesson aloud.",
+   "text": "Imagine you get just one percent better every day. On a single day, nobody would notice. That is exactly why most people give up. But small gains don't add, they multiply. After a year of tiny improvements, you are not a little better. You are many times better. James Clear calls this the power of compounding, and it works for money, knowledge and habits.\n\nIt also works in the other direction. One fast-food lunch or one late night seems harmless. Repeated every day, small bad choices quietly compound into big problems.\n\nHere is the hard part. Results often lag behind effort. You can work for weeks and see nothing, as if the work were wasted. Clear calls this the plateau of latent potential. Think of an ice cube in a cold room. You warm the room one degree at a time, and nothing happens, until one more degree makes it melt. The earlier work was not wasted. It was being stored.\n\nSo don't judge yourself by today's results. Look at your trajectory, the direction your daily habits are taking you.",
+   "video": {
+    "yt": "U_nzqnXWvSo",
+    "title": "Atomic Habits: How to Get 1% Better Every Day",
+    "by": "James Clear · APB Speakers",
+    "len": "8:04"
+   },
+   "chapters": "Ch. 1 (first half)",
+   "try": "**Pick one two-minute habit**, like reading one page or doing two push-ups.",
+   "vocab": [
+    {
+     "word": "compound",
+     "ipa": "/kəmˈpaʊnd/",
+     "meaning": "to grow bigger and bigger because each gain adds to the gains before it",
+     "example": "Small gains don't add, they multiply and compound."
+    },
+    {
+     "word": "trajectory",
+     "ipa": "/trəˈdʒek.tər.i/",
+     "meaning": "the direction something is moving in over time",
+     "example": "Look at your trajectory, the direction your habits are taking you."
+    },
+    {
+     "word": "plateau",
+     "ipa": "/plæˈtoʊ/",
+     "meaning": "a stage where nothing seems to change for a while",
+     "example": "Clear calls it the plateau of latent potential."
+    },
+    {
+     "word": "latent",
+     "ipa": "/ˈleɪ.tənt/",
+     "meaning": "present but hidden, not visible yet",
+     "example": "The earlier work was latent, stored like heat in the room."
+    },
+    {
+     "word": "lag behind",
+     "ipa": "/læɡ bɪˈhaɪnd/",
+     "meaning": "to come later than something else",
+     "example": "Results often lag behind effort."
+    },
+    {
+     "word": "harmless",
+     "ipa": "/ˈhɑːrm.ləs/",
+     "meaning": "not able to cause any damage or problems",
+     "example": "One fast-food lunch seems harmless."
+    }
+   ],
+   "questions": [
+    "Which small habit would you like to get 1% better at, starting today?",
+    "Have you ever given up on something because you couldn't see results? What happened?",
+    "What is one small bad habit that could quietly compound in your life?",
+    "The ice cube melts at one more degree. Where in your life might you be close to that point?",
+    "If you keep living exactly like today, where will you be in one year?"
+   ],
+   "starters": [
+    "Today I tried…",
+    "The idea that stayed with me is…",
+    "One thing I'll change is…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "Reading English. I will read just one page every night before bed. One page is so small that I can't say no.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 1,
+     "name": "Maria, Brazil",
+     "text": "Walking. Today I walked 10 minutes after lunch. Tomorrow I will try 11 minutes!",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 2,
+     "name": "Aisha, Nigeria",
+     "text": "Yes, the gym. I went for three weeks and my body looked the same, so I stopped. Now I understand I was on the plateau.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 3,
+     "name": "Yuki, Japan",
+     "text": "Checking my phone in bed. Five minutes every night feels harmless, but it is more than 30 hours a year.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 4,
+     "name": "Sofia, Italy",
+     "text": "My English speaking. I study a lot but I still feel shy. Maybe I am close to the melting point.",
+     "date": "2027-01-04"
+    },
+    {
+     "q": 5,
+     "name": "Priya, India",
+     "text": "Honestly, a little tired and a little bored. This question made me want to change one small thing this week.",
+     "date": "2027-01-04"
+    }
+   ]
+  },
+  {
+   "day": "Tue",
+   "kind": "lesson",
+   "n": 2,
+   "title": "Fix the system, not the goal",
+   "intro": "Today we look at goals. Everyone has them, so why do some people succeed and others don't? James Clear says the answer is the system behind the goal.",
+   "text": "Think of any competition. Every athlete wants to win. Every person in a job interview wants the job. If winners and losers have the same goals, then goals can't be what makes the difference. The difference is the system: the small, daily processes that lead to results.\n\nGoals have other hidden problems. Reaching a goal only changes your life for a moment. You clean a messy room once, but if the habits that made it messy stay the same, the mess comes back. Goals can also make you unhappy, because you tell yourself, \"I'll be happy when I reach it.\" And when you finally reach it, many people stop, and slowly slide back.\n\nA system keeps working after the finish line. Clear's advice is simple. Use goals to choose a direction, but put your energy into your routines. Instead of \"I want to read twenty books this year,\" build a system: \"I read ten pages after dinner every night.\"\n\nIf your results disappoint you, don't raise the target. Look at the process that creates the results, and fix that.",
+   "video": {
+    "yt": "QXd6jeDElWM",
+    "title": "Forget About Setting Goals. Focus on This Instead",
+    "by": "James Clear · EntreLeadership",
+    "len": "4:17"
+   },
+   "chapters": "Ch. 1 (second half)",
+   "try": "**Stack it** onto something you already do: \"After I pour my coffee, I will…\"",
+   "vocab": [
+    {
+     "word": "system",
+     "ipa": "/ˈsɪs.təm/",
+     "meaning": "a set of daily steps that work together to produce a result",
+     "example": "The difference is the system, not the goal."
+    },
+    {
+     "word": "process",
+     "ipa": "/ˈprɑː.ses/",
+     "meaning": "the series of actions you take to reach a result",
+     "example": "Look at the process that creates the results."
+    },
+    {
+     "word": "momentary",
+     "ipa": "/ˈmoʊ.mən.ter.i/",
+     "meaning": "lasting only a very short time",
+     "example": "Reaching a goal only changes your life for a moment; it is momentary."
+    },
+    {
+     "word": "routine",
+     "ipa": "/ruːˈtiːn/",
+     "meaning": "the things you do regularly, in the same way",
+     "example": "Put your energy into your routines."
+    },
+    {
+     "word": "disappoint",
+     "ipa": "/ˌdɪs.əˈpɔɪnt/",
+     "meaning": "to make you sad because something is not as good as you hoped",
+     "example": "If your results disappoint you, fix the process."
+    },
+    {
+     "word": "slide back",
+     "ipa": "/slaɪd bæk/",
+     "meaning": "to slowly return to an old, worse state",
+     "example": "Some people slowly slide back to old habits."
+    }
+   ],
+   "questions": [
+    "What is one goal you have right now? What system could support it?",
+    "Have you ever reached a goal and then slid back? Why do you think it happened?",
+    "\"I'll be happy when…\" Do you ever think like this? Give an example.",
+    "Describe one routine you already have that works well for you.",
+    "Change one of your goals into a daily system, like \"I read ten pages after dinner\"."
+   ],
+   "starters": [
+    "My goal is… and my system is…",
+    "Every day I will…",
+    "I used to focus on…, now I…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Hana, South Korea",
+     "text": "My goal is to pass IELTS. My system: 20 minutes of listening every morning on the bus.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "I lost 5 kilos for my wedding, then I gained them back. I had a goal, but no system after the day.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 3,
+     "name": "Fatima, Morocco",
+     "text": "Yes! I'll be happy when I have a bigger house. But my small house is already full of good people.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 4,
+     "name": "Linh, Vietnam",
+     "text": "I make tea at 6 a.m. and write three lines in my journal. It works because it is so easy.",
+     "date": "2027-01-05"
+    },
+    {
+     "q": 5,
+     "name": "Carmen, Mexico",
+     "text": "Goal: speak better English. System: I read today's lesson out loud after I wash the dishes.",
+     "date": "2027-01-05"
+    }
+   ]
+  },
+  {
+   "day": "Wed",
+   "kind": "lesson",
+   "n": 3,
+   "title": "Change your identity, and behaviour follows",
+   "intro": "Today goes deeper: who do you believe you are? You'll learn why habits stick best when they match your identity, and how every small action is a vote for the person you want to be.",
+   "text": "Most people try to change their habits by focusing on what they want to achieve, like losing ten kilos. Some focus on what they want to do, like going to the gym. James Clear suggests a deeper layer: who you want to become.\n\nCompare two people who are offered a cigarette. The first says, \"No thanks, I'm trying to quit.\" The second says, \"No thanks, I'm not a smoker.\" The second person has changed something deeper. She is not fighting herself. She is simply acting in character.\n\nEvery action you take is like casting a vote for the type of person you want to be. Read one page, and you cast a vote for \"I am a reader.\" Do one push-up, and you vote for \"I am someone who exercises.\" You don't need every vote. You only need a majority. So a missed day doesn't erase your progress.\n\nThis is why identity makes habits last. When a habit matches your self-image, you don't need much motivation. You are just proving to yourself who you already are.\n\nStart with one question: who is the type of person who would get the result I want?",
+   "video": {
+    "yt": "9tOjN8qp3R8",
+    "title": "How to Become Your Ideal Self",
+    "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
+    "len": "9:41"
+   },
+   "chapters": "Ch. 2",
+   "try": "**Write one identity sentence**: \"I am the kind of person who…\"",
+   "vocab": [
+    {
+     "word": "identity",
+     "ipa": "/aɪˈden.tə.ti/",
+     "meaning": "who you believe you are",
+     "example": "Lasting change starts with identity."
+    },
+    {
+     "word": "erase",
+     "ipa": "/ɪˈreɪs/",
+     "meaning": "to remove something completely",
+     "example": "A missed day doesn't erase your progress."
+    },
+    {
+     "word": "cast a vote",
+     "ipa": "/kæst ə voʊt/",
+     "meaning": "to choose or support something",
+     "example": "Every action is like casting a vote for who you want to be."
+    },
+    {
+     "word": "majority",
+     "ipa": "/məˈdʒɔːr.ə.ti/",
+     "meaning": "more than half",
+     "example": "You only need a majority of votes."
+    },
+    {
+     "word": "self-image",
+     "ipa": "/ˌselfˈɪm.ɪdʒ/",
+     "meaning": "the picture you have of yourself in your mind",
+     "example": "When a habit matches your self-image, it lasts."
+    },
+    {
+     "word": "in character",
+     "ipa": "/ɪn ˈker.ək.tɚ/",
+     "meaning": "in the way that is typical of you",
+     "example": "She is not fighting herself; she is acting in character."
+    }
+   ],
+   "questions": [
+    "Who do you want to become? Start with \"I am the kind of person who…\".",
+    "Think of the two people offered a cigarette. Which answer sounds more like you, and why?",
+    "What small action today could be a vote for your new identity?",
+    "Is there an old identity you would like to let go of?",
+    "Why do you think a missed day doesn't erase your progress?"
+   ],
+   "starters": [
+    "I am the kind of person who…",
+    "Today I cast a vote for…",
+    "I want to become someone who…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Grace, Philippines",
+     "text": "I am the kind of person who finishes what she starts.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 1,
+     "name": "Nadia, Ukraine",
+     "text": "I am the kind of person who speaks English every day, even with mistakes.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 2,
+     "name": "Mei, China",
+     "text": "\"I'm not a smoker\" sounds like me. When it is part of who you are, you don't need to fight every day.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 3,
+     "name": "Ana, Spain",
+     "text": "I put on my running shoes and walked around the block. Small, but it was a vote for \"I am an active person\".",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 4,
+     "name": "Thu, Vietnam",
+     "text": "\"I am bad at English.\" I said this for ten years. I want to let it go.",
+     "date": "2027-01-06"
+    },
+    {
+     "q": 5,
+     "name": "Olivia, Canada",
+     "text": "Because one vote doesn't decide the election. You only need more good votes than bad ones.",
+     "date": "2027-01-06"
+    }
+   ]
+  },
+  {
+   "day": "Thu",
+   "kind": "lesson",
+   "n": 4,
+   "title": "The Four Laws of Behaviour Change",
+   "intro": "Today is the most practical lesson of the book: four simple laws that make any good habit easier to start, and any bad habit easier to stop.",
+   "text": "James Clear turns his advice into four simple laws.\n\nThe first law is: make it obvious. A habit starts with a cue, something you see or notice. If you want to read more, put a book on your pillow. If you want to run, put your running shoes by the door.\n\nThe second law is: make it attractive. We do more of what we look forward to. Clear suggests temptation bundling: pair a habit you need with something you enjoy. For example, only listen to your favourite podcast while you clean the house.\n\nThe third law is: make it easy. Reduce the friction between you and the habit. Make the first step so small it takes less than two minutes. Don't plan to \"do yoga\". Plan to \"roll out the yoga mat\".\n\nThe fourth law is: make it satisfying. We repeat what feels good right away. A simple habit tracker works well: tick a box every day you do it, and enjoy watching the chain grow.\n\nTo break a bad habit, invert the laws. Make it invisible, unattractive, difficult and unsatisfying.",
+   "video": {
+    "yt": "zCkHtvu8Fs4",
+    "title": "How to make or break a habit with the 4 Laws of Behavior Change",
+    "by": "James Clear with Peter Attia, M.D.",
+    "len": "7:33"
+   },
+   "chapters": "Ch. 3",
+   "try": "**Tick a box** on a habit tracker each day you do it.",
+   "vocab": [
+    {
+     "word": "cue",
+     "ipa": "/kjuː/",
+     "meaning": "a signal that tells you to do something",
+     "example": "A habit starts with a cue, like a book on your pillow."
+    },
+    {
+     "word": "attractive",
+     "ipa": "/əˈtræk.tɪv/",
+     "meaning": "pleasant, making you want it",
+     "example": "Make the habit attractive."
+    },
+    {
+     "word": "temptation bundling",
+     "ipa": "/tempˈteɪ.ʃən ˈbʌn.dlɪŋ/",
+     "meaning": "pairing a habit you need with something you enjoy",
+     "example": "Listen to a podcast while you clean: that's temptation bundling."
+    },
+    {
+     "word": "friction",
+     "ipa": "/ˈfrɪk.ʃən/",
+     "meaning": "anything that makes an action harder to do",
+     "example": "Reduce the friction between you and the habit."
+    },
+    {
+     "word": "habit tracker",
+     "ipa": "/ˈhæb.ɪt ˈtræk.ɚ/",
+     "meaning": "a simple chart where you tick each day you do a habit",
+     "example": "Tick a box on your habit tracker every day."
+    },
+    {
+     "word": "invert",
+     "ipa": "/ɪnˈvɝːt/",
+     "meaning": "to turn something the other way round",
+     "example": "To break a bad habit, invert the four laws."
+    }
+   ],
+   "questions": [
+    "Which of the four laws do you forget most often?",
+    "What cue could you place in your home to start a good habit?",
+    "Try temptation bundling: what habit could you pair with something you enjoy?",
+    "What is the two-minute version of a habit you want to build?",
+    "Pick one bad habit. How could you make it invisible or difficult?"
+   ],
+   "starters": [
+    "The law I forget most is…",
+    "To make it easier, I will…",
+    "My habit tracker today shows…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Sara, Egypt",
+     "text": "Make it attractive. I always choose habits I don't enjoy, then I quit.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 2,
+     "name": "Huong, Vietnam",
+     "text": "I left my English notebook open on the kitchen table. I see it every morning with my coffee.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 3,
+     "name": "Julia, Poland",
+     "text": "I only listen to my favourite podcast while I clean the house. Now I almost want to clean!",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 4,
+     "name": "Rina, Indonesia",
+     "text": "Yoga for 30 minutes becomes: roll out the mat and do one stretch.",
+     "date": "2027-01-07"
+    },
+    {
+     "q": 5,
+     "name": "Chloe, France",
+     "text": "Online shopping. I deleted the app and logged out on my laptop. Now it takes too many steps.",
+     "date": "2027-01-07"
+    }
+   ]
+  },
+  {
+   "day": "Fri",
+   "kind": "lesson",
+   "n": 5,
+   "title": "Environment beats willpower",
+   "intro": "Today we finish the book's five lessons with a surprise: people with great self-control are often not stronger. They just live in a smarter environment.",
+   "text": "We often admire people with strong willpower. They never seem to eat junk food or waste time on their phones. But James Clear points out something surprising. These people usually don't resist temptation better than the rest of us. They simply spend less time in tempting situations.\n\nSelf-control is a short-term tactic. It works for an afternoon, not for a lifetime. A better strategy is to design your surroundings so that the good choice is the easy one.\n\nSmall changes make a big difference. Keep fruit on the kitchen counter and put the snacks out of sight. Leave your phone in another room while you work. Lay out your gym clothes the night before. Each change removes a decision you would otherwise have to win with willpower.\n\nClear also notes that habits are tied to context. Your sofa may already mean \"television\", and your bed may mean \"scrolling\". That's why a new space, or even a new corner of a room, can make it easier to start a new routine. One chair for reading, one desk for work.\n\nYou don't need to be stronger. You need a smarter environment.",
+   "video": {
+    "yt": "uGWELW82Eoc",
+    "title": "How Your Environment Quietly Controls Your Habits",
+    "by": "James Clear with Peter Attia, M.D.",
+    "len": "10:02"
+   },
+   "chapters": "Ch. 6–7",
+   "try": "**Put one good cue in sight** and hide one bad one.",
+   "vocab": [
+    {
+     "word": "willpower",
+     "ipa": "/ˈwɪlˌpaʊ.ɚ/",
+     "meaning": "the strength to make yourself do or not do something",
+     "example": "People with strong willpower often just avoid temptation."
+    },
+    {
+     "word": "self-control",
+     "ipa": "/ˌself.kənˈtroʊl/",
+     "meaning": "the ability to control what you do and feel",
+     "example": "Self-control is a short-term tactic."
+    },
+    {
+     "word": "tempting",
+     "ipa": "/ˈtemp.tɪŋ/",
+     "meaning": "making you want something you should avoid",
+     "example": "They spend less time in tempting situations."
+    },
+    {
+     "word": "surroundings",
+     "ipa": "/səˈraʊn.dɪŋz/",
+     "meaning": "the place and things around you",
+     "example": "Design your surroundings so the good choice is easy."
+    },
+    {
+     "word": "context",
+     "ipa": "/ˈkɑːn.tekst/",
+     "meaning": "the situation in which something happens",
+     "example": "Habits are tied to context, like your sofa and the TV."
+    },
+    {
+     "word": "admire",
+     "ipa": "/ədˈmaɪɚ/",
+     "meaning": "to respect and like someone for what they do",
+     "example": "We often admire people with strong willpower."
+    }
+   ],
+   "questions": [
+    "Where in your home do you lose the most willpower?",
+    "What could you move, hide or put in sight to make a good choice easier?",
+    "Do you agree that people with self-control just avoid temptation? Why or why not?",
+    "Which place in your home is tied to a bad habit, like the sofa and the TV?",
+    "Describe a small change to your environment you made this week."
+   ],
+   "starters": [
+    "In my home, I moved…",
+    "My new cue is…",
+    "Without willpower, I…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Leila, Iran",
+     "text": "The kitchen at night. The snacks are right in front of me.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 2,
+     "name": "Mai, Vietnam",
+     "text": "I moved the fruit bowl to the middle of the table and put the cookies in a high cupboard.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 3,
+     "name": "Elena, Romania",
+     "text": "I agree. My friend who never eats sweets simply doesn't keep any at home. It's not magic.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 4,
+     "name": "Amara, Kenya",
+     "text": "The bed and my phone. I go to bed early but then I scroll for an hour.",
+     "date": "2027-01-08"
+    },
+    {
+     "q": 5,
+     "name": "Nora, Turkey",
+     "text": "I charge my phone in the living room now, not next to my bed. I slept better two nights in a row.",
+     "date": "2027-01-08"
+    }
+   ]
+  },
+  {
+   "day": "Sat",
+   "kind": "lesson",
+   "n": 6,
+   "label": "Bonus",
+   "title": "Make it easy: the two-minute rule",
+   "intro": "Today is a bonus lesson from the third law, make it easy. You'll learn a tiny trick for days when you have no energy: shrink the habit until it takes less than two minutes.",
+   "text": "Most people make the same mistake when they start a new habit. They try to do too much, too soon. They plan to run five kilometres, read a whole chapter or study English for an hour. After a few days, life gets busy and the plan falls apart.\n\nJames Clear suggests a simple fix called the two-minute rule. When you start a new habit, it should take less than two minutes to do. In other words, shrink the habit until it feels almost too easy. \"Read before bed each night\" becomes \"read one page\". \"Do thirty minutes of yoga\" becomes \"take out my yoga mat\". \"Study English\" becomes \"open my English notebook\".\n\nThis sounds too easy, and that is the point. The goal is not to finish the task. The goal is to show up. A habit must be established before it can be improved. You cannot improve a habit that doesn't exist.\n\nThe first two minutes act like a doorway. Once you open the book or put on your running shoes, it is much easier to continue. And on hard days, two minutes is still a win.\n\nMaster the art of showing up. Then make it bigger, one small step at a time.",
+   "video": {
+    "yt": "GECcjrYHH8w",
+    "title": "How small habits and a two-minute rule can help your productivity",
+    "by": "James Clear · CBS Mornings",
+    "len": "4:47"
+   },
+   "chapters": "Ch. 11–13 (optional)",
+   "try": "**Set out tomorrow's tools** tonight, such as gym clothes, a book or your English notebook.",
+   "vocab": [
+    {
+     "word": "established",
+     "ipa": "/ɪˈstæb.lɪʃt/",
+     "meaning": "firmly in place and working",
+     "example": "A habit must be established before it can be improved."
+    },
+    {
+     "word": "fall apart",
+     "ipa": "/fɔːl əˈpɑːrt/",
+     "meaning": "to fail or stop working",
+     "example": "After a few days, the plan falls apart."
+    },
+    {
+     "word": "shrink",
+     "ipa": "/ʃrɪŋk/",
+     "meaning": "to make something smaller",
+     "example": "Shrink the habit until it takes two minutes."
+    },
+    {
+     "word": "show up",
+     "ipa": "/ʃoʊ ʌp/",
+     "meaning": "to arrive and be present, even when it's hard",
+     "example": "The goal is to show up."
+    },
+    {
+     "word": "doorway",
+     "ipa": "/ˈdɔːr.weɪ/",
+     "meaning": "an opening that leads you into something",
+     "example": "The first two minutes act like a doorway."
+    },
+    {
+     "word": "master",
+     "ipa": "/ˈmæs.tɚ/",
+     "meaning": "to learn to do something very well",
+     "example": "Master the art of showing up."
+    }
+   ],
+   "questions": [
+    "What habit have you tried before that was too big to keep?",
+    "What is the two-minute version of a habit you want to build?",
+    "\"The goal is to show up.\" Do you agree? Why or why not?",
+    "What would be your \"doorway\" action for studying English every day?",
+    "On a hard day, what is the smallest thing you could still do?"
+   ],
+   "starters": [
+    "The two-minute version of my habit is…",
+    "Tonight I will set out…",
+    "On hard days I can still…"
+   ],
+   "seed": [
+    {
+     "q": 1,
+     "name": "Isabel, Argentina",
+     "text": "\"Write every day for one hour.\" I lasted four days.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 2,
+     "name": "Kim, Vietnam",
+     "text": "Learn English becomes: read one sentence out loud. Today I read the whole paragraph!",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 3,
+     "name": "Zara, Pakistan",
+     "text": "Yes. On bad days showing up is the win. Being good comes later.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 4,
+     "name": "Ngoc, Vietnam",
+     "text": "Open this club page and press Listen. After that, it is easy to continue.",
+     "date": "2027-01-09"
+    },
+    {
+     "q": 5,
+     "name": "Hannah, USA",
+     "text": "Put on my walking shoes. Most days I end up walking anyway.",
+     "date": "2027-01-09"
+    }
+   ]
+  },
+  {
+   "day": "Sun",
+   "kind": "lesson",
+   "n": 7,
+   "label": "Bonus",
+   "title": "Habit stacking and never missing twice",
+   "intro": "Today is the last lesson of the week: two simple tools to keep your new habits alive. Link a new habit to an old one, and when you slip, get back on track fast. After that, join the Sunday circle if you can.",
+   "text": "You already have dozens of habits. You brush your teeth, make coffee and check your phone, often without thinking. James Clear suggests using these old habits as anchors for new ones. He calls it habit stacking.\n\nThe formula is simple: \"After I do my current habit, I will do my new habit.\" After I pour my morning coffee, I will write one sentence in English. After I sit down for dinner, I will say one thing I am grateful for. The old habit becomes the cue for the new one, so you don't need to remember it.\n\nBut even with a good plan, you will miss a day. Everyone does. Life gets in the way. Clear's rule for this moment is short: never miss twice.\n\nMissing once is an accident. Missing twice is the start of a new habit, the wrong one. The first mistake is never the one that ruins you. It is the spiral of mistakes that follows.\n\nSo be kind to yourself when you slip, and get back on track the very next day. Even doing a little is better than doing nothing. Progress is not about being perfect. It is about coming back.",
+   "video": {
+    "yt": "5g2Kyc8Ra5U",
+    "title": "Habit Stacking: Structure Your Day for Peak Focus",
+    "by": "James Clear & Dr. Andrew Huberman · Huberman Lab Clips",
+    "len": "9:14"
+   },
+   "chapters": "Ch. 5 and 16 (optional)",
+   "try": "**Plan your comeback**: if you miss today, decide how you'll avoid missing twice.",
+   "vocab": [
+    {
+     "word": "anchor",
+     "ipa": "/ˈæŋ.kɚ/",
+     "meaning": "something that holds another thing firmly in place",
+     "example": "Use old habits as anchors for new ones."
+    },
+    {
+     "word": "formula",
+     "ipa": "/ˈfɔːr.mjə.lə/",
+     "meaning": "a fixed pattern or rule you can follow",
+     "example": "The formula is simple."
+    },
+    {
+     "word": "grateful",
+     "ipa": "/ˈɡreɪt.fəl/",
+     "meaning": "feeling thankful",
+     "example": "I will say one thing I am grateful for."
+    },
+    {
+     "word": "slip",
+     "ipa": "/slɪp/",
+     "meaning": "to make a small mistake or fall back",
+     "example": "Be kind to yourself when you slip."
+    },
+    {
+     "word": "spiral",
+     "ipa": "/ˈspaɪ.rəl/",
+     "meaning": "a situation that gets worse and worse",
+     "example": "It is the spiral of mistakes that follows."
+    },
+    {
+     "word": "get back on track",
+     "ipa": "/ɡet bæk ɑːn træk/",
+     "meaning": "to return to the right plan after a problem",
+     "example": "Get back on track the very next day."
+    }
+   ],
+   "questions": [
+    "Which daily habit could be an anchor for a new one?",
+    "Finish this sentence: \"After I ___, I will ___.\"",
+    "When did you last miss a habit? What happened next?",
+    "Why do you think missing twice is more dangerous than missing once?",
+    "Looking back at this week, which lesson will you keep?"
+   ],
+   "starters": [
+    "After I…, I will…",
+    "When I slip, I will…",
+    "This week I learned…"
+   ],
+   "circle": {
+    "slots": [
+     {
+      "utc": "2027-01-10T13:00:00Z",
+      "label": "Circle A"
+     },
+     {
+      "utc": "2027-01-11T01:00:00Z",
+      "label": "Circle B"
+     }
+    ],
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
+    ],
+    "vote": [
+     "The Power of Habit",
+     "The 7 Habits of Highly Effective People",
+     "Deep Work"
+    ]
+   },
+   "seed": [
+    {
+     "q": 1,
+     "name": "Lucia, Peru",
+     "text": "Making coffee. I do it every single morning without thinking.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 2,
+     "name": "Trang, Vietnam",
+     "text": "After I pour my morning coffee, I will read one new English word out loud.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 3,
+     "name": "Ines, Portugal",
+     "text": "I missed my run on Wednesday because of the rain. On Thursday I ran anyway, slowly.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 4,
+     "name": "Ayumi, Japan",
+     "text": "Missing twice is the start of a new habit, the habit of not doing it.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 5,
+     "name": "Bich, Vietnam",
+     "text": "Environment beats willpower. I already moved my phone out of the bedroom.",
+     "date": "2027-01-10"
+    },
+    {
+     "q": 5,
+     "name": "Rosa, Colombia",
+     "text": "1% better every day. I will keep reading out loud with this club.",
+     "date": "2027-01-10"
+    }
+   ]
+  }
+ ]
+}
