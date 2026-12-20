@@ -51,6 +51,11 @@ a{color:inherit}
 .step h3 .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:grid;place-items:center}
 .step h3 .t{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--soft)}
 .read{font-size:17px;line-height:1.75;background:#fff;border-radius:10px;padding:14px 16px;border-left:4px solid var(--gold)}
+.intro{font-size:17px;margin:0 0 6px}
+.vid{display:flex;justify-content:center;background:#10172d;border-radius:12px;padding:10px}.vid video{max-height:70vh;max-width:100%;border-radius:8px}
+.read{white-space:pre-line}
+details.nw summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}details.nw summary::-webkit-details-marker{display:none}details.nw summary .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:grid;place-items:center}details.nw summary .cnt{font-weight:500;font-size:13px;color:var(--sky);border:1px solid var(--sky);border-radius:99px;padding:1px 10px}details.nw summary .cnt::after{content:' · tap to open'}details.nw[open] summary .cnt::after{content:' · tap to close'}details.nw[open] summary .cnt{color:var(--soft);border-color:var(--line)}details.nw summary .t{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--soft)}details.nw .vocab{margin-top:12px}
+.buy{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px;padding:16px 18px;border-radius:12px;background:#fff3e0;border:1px solid #f0d3a8}.buy p{margin:2px 0 0;font-size:14.5px;color:var(--soft)}.btn.orange{background:#e8792b}
 .read .w.hl{background:rgba(220,182,78,.45);border-radius:3px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
 .hint{font-size:13.5px;color:var(--soft);margin:6px 0 0}
@@ -94,7 +99,7 @@ table.ag td:first-child{white-space:nowrap;font-weight:600;width:90px}
 .prog i{display:block;height:100%;background:var(--green);border-radius:99px}
 footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;padding:0 18px 30px}
 #sheet{display:none}
-@media (max-width:700px){.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button b{font-size:12.5px}.days button small{display:none}.top nav a.hm{display:none}}
+@media (max-width:700px){details.nw summary .t,.step h3 .t{display:none}details.nw summary{white-space:nowrap}.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button b{font-size:12.5px}.days button small{display:none}.top nav a.hm{display:none}}
 @media print{body{background:#fff}.top,.days,#app,.side,footer,.hero .pill{display:none!important}.hero{color:var(--ink)}#sheet{display:block}
  #sheet h2{font-size:18px;margin:18px 0 4px;page-break-after:avoid}#sheet table{width:100%;border-collapse:collapse;font-size:12.5px}#sheet td,#sheet th{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}#sheet .day{page-break-inside:avoid}#sheet .lines{border-bottom:1px solid #999;height:26px}}
 </style>
@@ -124,6 +129,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const strip=s=>String(s).replace(/\*\*/g,'');
 const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const WEEK='atomic-habits', KEY='club-'+WEEK;
+const amz=()=>'https://www.amazon.com/dp/'+W.isbn10+(tag?'?tag='+encodeURIComponent(tag):'');
 let W, cur=0, level=localStorage.getItem('club-level')||'new', tag='';
 let S={}; try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 S.done=S.done||{}; S.tried=S.tried||{};
@@ -159,31 +165,32 @@ async function record(btn,audio){
 
 /* ---------- views ---------- */
 function hero(){const d0=new Date(W.start+'T00:00:00');const before=new Date()<d0;
-  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}15 minutes a day · listen, read aloud, learn words, try, share</span></div>`}
+  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}15 minutes a day · watch, read aloud, learn new words, discuss, practise</span></div>`}
 function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.kind==='lesson'?'Lesson '+d.n:d.kind==='practice'?'Practice':'Circle'}</small></button>`).join('');
   $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
 function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
   $('#me').innerHTML=`<h3>My week</h3><div class="prog"><i style="width:${Math.round(n/7*100)}%"></i></div><p style="margin:0"><b>${n} of 7</b> days done${n>=5?' · 🏅 Week badge earned!':''}</p><p class="hint">Missed a day? No problem. Never miss twice.</p><div class="row"><button class="btn ghost" id="print">🖨 Print this week's worksheet</button><a class="btn ghost" href="/book/${esc(W.post)}">Full summary</a></div>`;
   $('#print').onclick=()=>window.print()}
 const bar=()=>`<div class="bar"><span class="clock" id="clock">${fmt(left)}</span><button class="btn" id="tgo">▶ Start my 15 minutes</button><span class="hint" id="tdone" style="margin:0"></span></div>`;
-const share=(d,q,st)=>`<div class="step"><h3><span class="n">${d.kind==='lesson'?5:3}</span>Speak and share<span class="t">4 min</span></h3>
+const share=(d,q,st)=>`<div class="step"><h3><span class="n">${d.kind==='lesson'?5:3}</span>${d.kind==='lesson'?'Discussion question':'Speak and share'}<span class="t">4 min</span></h3>
   ${q}<div class="st">${st.map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
   <p class="hint" style="margin-top:0">Say your answer out loud first (30–60 seconds), then write one or two sentences here. Kind words only, and no correcting others unless they ask.</p>
   <form class="post" id="pf"><input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" required><textarea name="text" placeholder="Write in English. Simple is perfect." required maxlength="1500"></textarea><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row" style="margin:0"><button class="btn green" type="submit">Share</button><span class="hint" id="pmsg" style="margin:0"></span></div></form>
   <ul class="cm" id="cm"><li class="hint">Loading…</li></ul></div>`;
 function lessonView(d){
-  const words=[];let html='';d.text.replace(/\S+|\s+/g,(m,o)=>{if(/\S/.test(m)){words.push(o);html+=`<span class="w" data-o="${o}">${esc(m)}</span>`}else html+=m;return m});
+  let html='';d.text.replace(/\S+|\s+/g,(m,o)=>{html+=/\S/.test(m)?`<span class="w" data-o="${o}">${esc(m)}</span>`:m;return m});
   const qs=d.questions;
-  return `<article class="card"><p class="meta">Day ${d.n} of 5 · ${esc(W.title)}</p><h2>${esc(d.title)}</h2><p class="meta">Reading along? Today's chapters: ${esc(d.chapters)} (optional)</p>${bar()}
-  <div class="step"><h3><span class="n">1</span>Listen<span class="t">3 min</span></h3><p class="hint" style="margin:0 0 8px">Press play and follow the highlighted words.</p>
+  return `<article class="card"><p class="meta">Day ${d.n} of 5 · ${esc(W.title)}</p><h2>${esc(d.title)}</h2>${bar()}
+  <div class="step"><h3><span class="n">1</span>Today's lesson<span class="t">1 min</span></h3><p class="intro">${esc(d.intro)}</p><p class="meta" style="margin:0">Reading the book too? Today's chapters: ${esc(d.chapters)} (optional)</p></div>
+  <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">2 min</span></h3>${d.video?`<div class="vid"><video controls playsinline preload="metadata" src="${esc(d.video)}"></video></div>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
+  <div class="step"><h3><span class="n">3</span>Read it out loud<span class="t">4 min</span></h3><p class="hint" style="margin:0 0 8px">Read the lesson aloud, one sentence at a time. Want to hear it first? Press Listen and follow the highlighted words.</p>
    <div class="read" id="read">${html}</div>
-   <div class="row"><button class="btn" id="play">▶ Listen</button><button class="btn ghost" id="slow">🐢 Listen slowly</button><button class="btn ghost" id="stop">■ Stop</button><span class="hint" id="nosp" style="margin:0"></span></div></div>
-  <div class="step"><h3><span class="n">2</span>Words of the day<span class="t">2 min</span></h3><div class="vocab">${d.vocab.map((v,i)=>`<div class="v"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></div>
-  <div class="step"><h3><span class="n">3</span>Read it aloud<span class="t">3 min</span></h3><p style="margin:0">Read the lesson above out loud, one sentence at a time, copying the voice (this is called <b>shadowing</b>). Then read the whole lesson once and record yourself.</p>
-   <div class="row"><button class="btn" id="rec">🎙 Record myself</button><audio id="aud" controls hidden></audio></div><p class="hint">Your recording stays on your device. Nobody else hears it.</p></div>
-  <div class="step"><h3><span class="n">4</span>Try it today<span class="t">3 min</span></h3><label class="try"><input type="checkbox" id="tr" ${S.tried[d.day]?'checked':''}><span>${bold(d.try)}</span></label></div>
+   <div class="row"><button class="btn" id="play">▶ Listen</button><button class="btn ghost" id="slow">🐢 Listen slowly</button><button class="btn ghost" id="stop">■ Stop</button><button class="btn ghost" id="rec">🎙 Record myself</button><audio id="aud" controls hidden></audio><span class="hint" id="nosp" style="margin:0"></span></div></div>
+  <div class="step"><details class="nw"><summary><span class="n">4</span>New words <span class="cnt">${d.vocab.length} words</span><span class="t">2 min</span></summary><div class="vocab">${d.vocab.map((v,i)=>`<div class="v"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></details></div>
   ${share(d,`<div class="lvl">${[['new','I haven\'t read it'],['reading','I\'m reading it'],['read','I\'ve read it']].map(([k,t])=>`<button type="button" data-l="${k}" class="${level===k?'on':''}">${t}</button>`).join('')}</div><p class="q" id="qq">${esc(qs[level])}</p>`,d.starters)}
-  <div class="row" style="margin-top:16px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I did my 15 minutes ✓'}</button></div></article>`}
+  <div class="step"><h3><span class="n">6</span>Practise today<span class="t">2 min</span></h3><div class="try"><span>${bold(d.try)}</span></div><div class="row"><a class="btn green" href="/book/${esc(W.post)}?try=1">Open today's challenge →</a><span class="hint" style="margin:0">Tick it off on the book page and keep your streak.</span></div></div>
+  <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I did my 15 minutes ✓'}</button></div>
+  <div class="buy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than we can fit in 15 minutes.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">📖 Get the full book →</a></div></article>`}
 function practiceView(d){return `<article class="card"><p class="meta">Saturday · No new lesson today</p><h2>Practice day</h2><p class="meta">Reading along? ${esc(d.chapters)}</p>${bar()}
   <div class="step"><h3><span class="n">1</span>Pick two challenges<span class="t">8 min</span></h3><ul class="list">${d.tries.map((t,i)=>`<li><label class="try"><input type="checkbox" data-t="${i}" ${S.tried['Sat'+i]?'checked':''}><span>${bold(t)}</span></label></li>`).join('')}</ul></div>
   <div class="step"><h3><span class="n">2</span>Review this week's words<span class="t">3 min</span></h3><div class="vocab" id="fc"></div><p class="hint">Tap a card to see its meaning. Tap 🔊 to hear it.</p></div>
@@ -246,7 +253,7 @@ fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(w=>{W=w;
   const start=new Date(W.start+'T00:00:00'),now=new Date(),i=Math.floor((now-start)/864e5);
   const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
   cur=hi>=0?hi:Math.min(6,Math.max(0,i));
-  hero();meCard();sheet();render()}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
+  hero();meCard();sheet();render();fetch('/api/config').then(r=>r.json()).then(c=>{if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});
 })();
 </script>
 </body>
