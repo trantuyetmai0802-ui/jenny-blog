@@ -494,7 +494,7 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">3</span><div><b>Read it out loud</b><small>The video's ideas, in simple words. Tap any sentence to hear it.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">3</span><div><b>Read it out loud</b><small>Today's lesson in simple English. Tap any sentence to hear it.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
