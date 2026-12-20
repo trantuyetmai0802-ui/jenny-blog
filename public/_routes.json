@@ -1,5 +1,17 @@
 {
   "version": 1,
-  "include": ["/", "/api/*", "/book/*", "/best", "/best/*", "/sitemap.xml", "/robots.txt"],
-  "exclude": []
+  "include": [
+    "/",
+    "/api/*",
+    "/book/*",
+    "/best",
+    "/best/*",
+    "/sitemap.xml",
+    "/robots.txt",
+    "/club/*"
+  ],
+  "exclude": [
+    "/club/*.json",
+    "/club/video/*"
+  ]
 }
