@@ -193,6 +193,7 @@ body{font-size:15.5px}
 .btn.sm{font-size:13px;padding:6px 14px}
 .seemore{display:block;width:100%;margin:12px 0 0;font:inherit;font-size:14px;font-weight:700;color:var(--sky);background:#fff;border:1px dashed var(--sky);border-radius:12px;padding:10px;cursor:pointer}.seemore:hover{background:#f2f5fc}
 @media (max-width:700px){.dhead{padding:18px 16px}.dhead h2{font-size:23px}.dhead::after{font-size:40px}}
+.avm{position:fixed;z-index:60;min-width:190px;background:#fff;color:#1d2238;border-radius:12px;box-shadow:0 12px 32px rgba(10,14,30,.28);padding:6px;font:500 14.5px "Be Vietnam Pro",sans-serif}.avm .avh{padding:8px 12px 6px;font-size:12.5px;color:#6b6f85;border-bottom:1px solid #eceef4;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}.avm .avh b{display:block;color:#1d2238;font-size:14px}.avm a,.avm button{display:flex;gap:10px;align-items:center;width:100%;box-sizing:border-box;padding:9px 12px;border:0;background:none;border-radius:8px;color:inherit;font:inherit;text-decoration:none;cursor:pointer;text-align:left}.avm a:hover,.avm button:hover{background:#f2f4f9}
 .top nav button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid rgba(243,234,210,.3);border-radius:99px;background:none;color:#f3ead2;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.top nav button img{width:20px;height:20px;border-radius:50%}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.6);display:grid;place-items:center;z-index:30;padding:18px}.modal>div{background:var(--paper);border-radius:16px;padding:22px;max-width:420px;width:100%}.modal h3{margin:0 0 8px}
 
@@ -311,7 +312,13 @@ async function signIn(){const m=$('#modal');
     if(!res.ok){$('#le').textContent='Sign-in failed, please try again.';return}const j=await res.json();ME=j.user;PROG=j.progress||{};try{localStorage.removeItem(PK)}catch(x){}m.innerHTML='';paintAuth();render()}catch(x){$('#le').textContent='Cannot reach the server.'}}});
   google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'signin_with'})}
 async function signOut(){try{await fetch('/api/logout',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:'{}'})}catch(e){}ME=null;PROG={};paintAuth();render()}
-document.addEventListener('click',e=>{if(e.target.closest('#authB')){ME?(confirm('Sign out?')&&signOut()):signIn()}if(e.target.closest('.sgn')){e.preventDefault();signIn()}});
+function avMenu(el,name,email,items){const old=document.querySelector('.avm');if(old){old.remove();if(old._for===el)return}
+  const m=document.createElement('div');m.className='avm';m._for=el;m.setAttribute('role','menu');
+  m.innerHTML=`<div class="avh"><b>${esc(name||'')}</b>${esc(email||'')}</div>`+items.map((it,i)=>it.href?`<a role="menuitem" href="${it.href}" data-i="${i}">${it.label}</a>`:`<button role="menuitem" type="button" data-i="${i}">${it.label}</button>`).join('');
+  document.body.appendChild(m);const r=el.getBoundingClientRect();m.style.top=(r.bottom+8)+'px';m.style.right=Math.max(8,innerWidth-r.right)+'px';
+  m.querySelectorAll('[data-i]').forEach(x=>x.addEventListener('click',()=>{m.remove();items[+x.dataset.i].run?.()}));
+  setTimeout(()=>{const off=e=>{if(!m.contains(e.target)&&!el.contains(e.target)){m.remove();document.removeEventListener('click',off,true);removeEventListener('scroll',sc)}},sc=()=>{m.remove();removeEventListener('scroll',sc)};document.addEventListener('click',off,true);addEventListener('scroll',sc,{passive:true})})}
+document.addEventListener('click',e=>{const ab=e.target.closest('#authB');if(ab){ME?avMenu(ab,ME.name,ME.email,[{label:'📈 My progress',href:'/#me'},{label:'↩ Sign out',run:signOut}]):signIn()}if(e.target.closest('.sgn')){e.preventDefault();signIn()}});
 
 /* ---------- today's challenge: the same ticks as the book page ---------- */
 const PK='blog-try-v2';
