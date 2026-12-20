@@ -136,9 +136,12 @@ body{font-size:15.5px}
 .v b{font-size:15.5px}.v p{font-size:13.5px}.v .ex{font-family:Lora,serif;font-size:14px}
 .hint{font-size:13px}
 @media (max-width:700px){.read{font-size:16px;line-height:1.8}.card h2{font-size:21px}.intro{font-size:16.5px}.hero h1{font-size:24px}}
+/* chapters line */
+.chap{margin:14px 0 0;text-align:right;font-family:Lora,serif;font-style:italic;font-size:13.5px;color:var(--soft)}.chap b{font-family:"Be Vietnam Pro",sans-serif;font-style:normal;font-weight:600;color:#3a3f5c}
+@media (max-width:700px){.chap{text-align:left}}
 /* subtle buy link in the hero */
-.hbuy{display:inline-flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px;font-weight:500;color:#f3ead2;text-decoration:none;border-bottom:1px solid rgba(220,182,78,.55);padding-bottom:1px;opacity:.9}
-.hbuy:hover{opacity:1;color:var(--gold)}.hbuy svg{width:14px;height:14px}
+.hbuy{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;font-size:13.5px;font-weight:600;color:#ffe9a8;text-decoration:none;background:rgba(220,182,78,.14);border:1px solid rgba(220,182,78,.6);border-radius:99px;padding:5px 14px;transition:background .2s}
+.hbuy:hover{background:rgba(220,182,78,.26);color:#fff}.hbuy svg{width:15px;height:15px}
 /* today's challenge */
 .prac .pk{font-size:12px}.prac h4{margin:4px 0 2px;font-size:21px;font-weight:800;color:#fff}
 .prac .ps{margin:0 0 12px;font-size:14px;color:#d9f5df}.prac .tip{font-family:Lora,serif;font-style:italic;font-size:15px;color:#eafbe9;margin:0 0 12px;border-left:3px solid #ffd34d;padding-left:10px}
@@ -438,7 +441,7 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
   <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
 function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
-  <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="meta" style="margin:0">Reading the book too? Today's chapters: ${esc(d.chapters)}</p></div>
+  <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <b>${esc(d.chapters)}</b></p></div>
   <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">${d.video?esc(d.video.len):''}</span></h3>${d.video?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(d.video.yt)}?rel=0" title="${esc(d.video.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="hint">${esc(d.video.title)} · ${esc(d.video.by)}. Turn on English subtitles (CC) if it helps.</p>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
   <div class="step">${readBox(d)}</div>
   <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it. Your ticks are the same as on the book page.</p>
