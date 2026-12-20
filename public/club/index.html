@@ -133,6 +133,7 @@ body{font-size:15.5px}
 .intro{font-family:Lora,serif;font-style:italic;font-size:17.5px;line-height:1.6;color:#2b2f45}
 .read{font-size:16.5px;line-height:1.85}
 .ra-ti b{font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:800}.ra-ti small{font-size:12.5px}
+.ra-ti small.solo{font-size:14px;opacity:.95}.ra-ti small.solo b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none}
 .v b{font-size:15.5px}.v p{font-size:13.5px}.v .ex{font-family:Lora,serif;font-size:14px}
 .hint{font-size:13px}
 @media (max-width:700px){.read{font-size:16px;line-height:1.8}.card h2{font-size:21px}.intro{font-size:16.5px}.hero h1{font-size:24px}}
@@ -549,7 +550,7 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><b>Read along &amp; speak</b><small>Press Listen, then read each sentence out loud. Tap any sentence to hear it again.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><small class="solo">Press <b>Listen</b>, then read each sentence out loud. Tap any sentence to hear it again.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
