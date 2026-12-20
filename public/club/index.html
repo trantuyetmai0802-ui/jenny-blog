@@ -318,6 +318,14 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
 .hsr{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:60;list-style:none;margin:0;padding:6px;background:#fffdf6;color:#1c2240;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.3);max-height:60vh;overflow:auto}
 .hsr a{display:flex;gap:10px;align-items:center;padding:7px 8px;border-radius:8px;color:inherit}.hsr a:hover,.hsr a.on{background:#f1ead6}.hsr img{width:30px;height:45px;object-fit:cover;border-radius:3px;background:#d9cfb4;flex:none}.hsr b{display:block;font-size:14px}.hsr small{font-size:12px;opacity:.7}.hsr .none{padding:8px;font-size:14px;opacity:.7}
 @media (max-width:700px){.top{flex-wrap:wrap}.qbox{order:3;flex-basis:100%;max-width:none;margin:4px 0 0}}
+.step .sk{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a8842c;margin:0 0 2px}
+.step h3{font-size:26px;font-weight:800;letter-spacing:-.01em;text-transform:none;color:#1c2a55;margin:0 0 10px;line-height:1.2}
+@media (max-width:700px){.step h3{font-size:22px}}
+.ra-top{background:#faf8f2;color:var(--ink);border-bottom:1px solid var(--line);padding:12px 18px}
+.ra-ti small.solo{color:var(--soft);opacity:1;font-size:13px}
+.rb,.rb.coachb{border:1px solid rgba(28,34,64,.2);background:#fff;color:var(--ink);font-weight:500;font-size:13.5px;padding:6px 13px}
+.rb:hover,.rb.coachb:hover{background:#f1ede2}
+.rb.on,.rb.on:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 </style>
 </head>
 <body>
@@ -551,7 +559,7 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><small class="solo">Press Listen, then read each sentence out loud. Tap any sentence to hear it again.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><div><small class="solo">Press Listen, then read each sentence out loud. Tap any sentence to hear it again.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
@@ -565,8 +573,8 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
   <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
 function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
-  <div class="step"><h3><span class="n">1</span>Lesson highlights</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
-  <div class="step"><h3><span class="n">2</span>Watch the video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
+  <div class="step"><div class="sk">Step 1 · Read</div><h3>Lesson highlights</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
+  <div class="step"><div class="sk">Step 2 · Watch</div><h3>Today's video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
   <section class="prac" id="prac"><div class="pk">✅ Step 3</div><h4>Today's practice challenge</h4><p class="ps">${d.tries&&d.tries.length?`${Math.min(4,d.tries.length)} small actions from today's lesson. Tick each one as you do it.`:`Small actions from ${esc(W.title)}. Tick each one as you do it.`}</p>
    ${d.tries&&d.tries.length?'':`<p class="tip">From today's lesson: ${esc(strip(d.try))}</p>`}
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
