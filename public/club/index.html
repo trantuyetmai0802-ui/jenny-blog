@@ -535,7 +535,7 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">3</span><div><b>Read it out loud</b><small>Today's lesson in simple English. Tap any sentence to hear it.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><b>Read it out loud</b><small>Today's lesson in simple English. Tap any sentence to hear it.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
@@ -549,15 +549,14 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
   <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
 function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
-  <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p></div>
+  <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
   <div class="step"><h3><span class="n">2</span>Watch the video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
-  <div class="step">${readBox(d)}</div>
-  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's practice challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it.</p>
+  <section class="prac" id="prac"><div class="pk">✅ Step 3</div><h4>Today's practice challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it.</p>
    <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
    <p class="tsync" id="tsync" style="margin:0"></p></section>
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
-  <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dtop"><div class="dhead"><div class="dk">Step 5 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div><div class="buy dbuy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">Get the full book →</a></div></div>
+  <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dtop"><div class="dhead"><div class="dk">Step 4 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div><div class="buy dbuy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">Get the full book →</a></div></div>
   <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
   <form class="dbox post simple" id="pf">
    <div class="qsel">${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}" class="${i?'':'on'}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1">Any</button></div>
