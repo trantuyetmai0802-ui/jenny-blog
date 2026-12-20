@@ -143,6 +143,12 @@ body{font-size:15.5px}
 .read .pq{position:relative;margin:4px 0 22px -32px;padding:16px 20px 16px 58px;border-radius:14px;background:linear-gradient(135deg,#fbf1d6,#f6e6b8);font-family:Lora,serif;font-style:italic;font-weight:500;font-size:20px;line-height:1.45;color:#2b3357}
 .read .pq span{position:absolute;left:16px;top:2px;font-size:60px;line-height:1;color:var(--gold)}
 @media (max-width:700px){.read .ill,.read .pq{margin-left:-24px}.read .pq{font-size:17.5px;padding:12px 14px 12px 46px}.read .pq span{font-size:46px;left:10px}}
+.dbox .who input[name=name],.rform .who input[name=name]{flex:1 1 140px}.dbox .who input[name=country],.rform .who input[name=country]{flex:0 1 130px;min-width:100px}
+.dbox .who input,.rform .who input{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fff;box-sizing:border-box}
+/* light monochrome illustrations */
+.read .ill{background:#f7f1e3;box-shadow:none;border:1px solid var(--line)}
+.read .ill svg{filter:grayscale(1) invert(1) sepia(.45) contrast(.62) brightness(1.12)}
+.read .ill.lt svg{filter:grayscale(1) sepia(.45) contrast(.55) brightness(1.22)}
 /* chapters line */
 .chap{margin:14px 0 0;text-align:right;font-family:Lora,serif;font-style:italic;font-size:13.5px;color:var(--soft)}.chap a{font-family:"Be Vietnam Pro",sans-serif;font-style:normal;font-weight:600;color:#3a3f5c;text-decoration:none;border-bottom:1px solid rgba(220,182,78,.8)}.chap a:hover{color:#3d5a95;border-bottom-color:#3d5a95}
 @media (max-width:700px){.chap{text-align:left}}
@@ -365,7 +371,8 @@ function discuss(d){const f=$('#pf');let qi=0,all=[],shown=5;
   let liked={};try{liked=JSON.parse(localStorage.getItem('blog-liked')||'{}')||{}}catch(e){}
   const meName=()=>ME?(ME.name||ME.email.split('@')[0]):'';
   const nameField=()=>ME?`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>Posting as <b>${esc(meName())}</b></span>`
-    :`<input name="name" placeholder="Your first name and country, e.g. Mai, Vietnam" maxlength="40" value="${esc(localStorage.getItem('club-name')||'')}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`;
+    :`<input name="name" placeholder="Your name" maxlength="24" value="${esc((localStorage.getItem('club-name')||'').split(',')[0].trim())}"><input name="country" placeholder="Country" maxlength="20" value="${esc(((localStorage.getItem('club-name')||'').split(',')[1]||'').trim())}"><span class="or">or</span><button type="button" class="lk sgn">Sign in with Google</button>`;
+  const nmOf=f=>{const n=(f.name?.value||'').trim(),c=(f.country?.value||'').trim();return n?(c?n+', '+c:n):''};
   $('#who').innerHTML=nameField();
   const pick=i=>{qi=i;document.querySelectorAll('.qsel button').forEach(b=>b.classList.toggle('on',+b.dataset.q===i));document.querySelectorAll('.dqs li').forEach(l=>l.classList.toggle('on',+l.dataset.q===i));f.text.placeholder=i<0?'Write your answer in English.':'Your answer to Q'+(i+1)+', in English.'};
   pick(0);
@@ -401,19 +408,19 @@ function discuss(d){const f=$('#pf');let qi=0,all=[],shown=5;
       const to=li.querySelector('.hd b').textContent.split(',')[0];
       rb.innerHTML=`<form class="rform"><div class="who">${nameField()}</div><textarea name="text" required maxlength="800" placeholder="Reply to ${esc(to)}…"></textarea><div class="row" style="margin:0"><button class="btn green sm" type="submit">Reply</button><button class="btn ghost sm" type="button" data-x>Cancel</button><span class="hint rmsg" style="margin:0"></span></div></form>`;
       const rf=rb.querySelector('form');rf.text.focus();rb.querySelector('[data-x]').onclick=()=>rb.innerHTML='';
-      rf.onsubmit=async e=>{e.preventDefault();const nm=ME?'':(rf.name?.value||'').trim(),t=rf.text.value.trim(),m=rf.querySelector('.rmsg');
-        if(!ME&&!nm){m.textContent='Please add your name and country, or sign in.';rf.name.focus();return}
+      rf.onsubmit=async e=>{e.preventDefault();const nm=ME?'':nmOf(rf),t=rf.text.value.trim(),m=rf.querySelector('.rmsg');
+        if(!ME&&!nm){m.textContent='Please add your name, or sign in.';rf.name.focus();return}
         const btn=rf.querySelector('button[type=submit]');btn.disabled=true;
         try{const id=b.dataset.reply;await postComment(cid(d),nm||'Reader',b.dataset.real?t:'[to:'+id+'] '+t,b.dataset.real?id:undefined);if(nm)localStorage.setItem('club-name',nm);await load()}catch(err){m.textContent=err.message;btn.disabled=false}}})};
   const load=async()=>{try{const r=await fetch('/api/comments/'+encodeURIComponent(cid(d)));if(!r.ok)throw 0;all=await r.json()}catch(e){all=[]}paint()};load();
-  f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const nm=ME?'':(f.name?.value||'').trim(),t=f.text.value.trim();
-    if(!ME&&!nm){$('#pmsg').textContent='Please add your name and country, or sign in.';f.name.focus();return}
+  f.onsubmit=async e=>{e.preventDefault();if(f.website.value)return;const nm=ME?'':nmOf(f),t=f.text.value.trim();
+    if(!ME&&!nm){$('#pmsg').textContent='Please add your name, or sign in.';f.name.focus();return}
     const b=f.querySelector('button[type=submit]');b.disabled=true;$('#pmsg').textContent='';
     try{await postComment(cid(d),nm||'Reader',(qi>=0?'[Q'+(qi+1)+'] ':'')+t);if(nm)localStorage.setItem('club-name',nm);f.text.value='';$('#pmsg').innerHTML='<span class="ok">Shared. Thank you!</span>';await load()}catch(err){$('#pmsg').textContent=err.message}b.disabled=false}}
 
 /* ---------- views ---------- */
 function hero(){const d0=new Date(W.start+'T00:00:00');const before=new Date()<d0;
-  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><a class="hbuy" href="${esc(amz())}" target="_blank" rel="sponsored noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>Get the full book</a><br><span class="pill">${before?'Starts Monday, '+d0.toLocaleDateString(undefined,{month:'long',day:'numeric'})+' · ':''}One lesson a day · watch, read aloud, learn new words, practise, discuss</span></div>`}
+  $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · This week</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><a class="hbuy" href="${esc(amz())}" target="_blank" rel="sponsored noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>Get the full book</a></div>`}
 function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.label||'Lesson '+d.n}</small></button>`).join('');
   $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
 function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
@@ -469,18 +476,13 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">3</span><div><b>Read it out loud</b><small>Listen, repeat, record. Tap any sentence to hear it.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">4</span><div><b>Read it out loud</b><small>Now read the lesson aloud and use your new words. Tap any sentence to hear it.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
-   <div class="how" id="how" aria-label="How to practise reading aloud">
-    <div class="hs on" data-h="1"><div class="hh"><i>🎧</i>Listen<small>1</small></div><div class="sc"><div class="dw">${demo}</div></div><p>The voice reads one sentence. Follow the gold word.</p></div>
-    <div class="hs" data-h="2"><div class="hh"><i>🗣</i>Repeat<small>2</small></div><div class="sc"><div class="bub">Small habits add up.</div><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" cx="17" cy="17" r="14"/></svg></div><p>Your turn! Say the same sentence out loud before the circle ends.</p></div>
-    <div class="hs" data-h="3"><div class="hh"><i>🎙</i>Record &amp; compare<small>3</small></div><div class="sc"><div class="cmp"><div>Voice ${bars(0)}</div><div>You&nbsp;&nbsp;&nbsp; ${bars(1)}</div></div></div><p>Record the whole text, play it back, and hear how close you are.</p></div>
-   </div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
-   <div class="read" id="read">${paras.map((h,i)=>`<p class="pg${i?'':' first'}"><span class="pn">${i+1}</span>${h}</p>`+(i===0&&ART[d.day]?`<figure class="ill"><svg viewBox="0 0 640 220" role="img" aria-label="${esc(ART[d.day].cap)}">${ART[d.day].svg}</svg><figcaption>${esc(ART[d.day].cap)}</figcaption></figure>`:'')+(i===Math.min(2,paras.length-1)&&QUOTE[d.day]&&paras.length>2?`<blockquote class="pq"><span>“</span>${esc(QUOTE[d.day])}</blockquote>`:'')).join('')}</div>
-   <div class="ra-foot"><span><span class="vw">Underlined words</span> are today's new words. Tap one to see its meaning.</span><audio id="aud" controls hidden></audio><span class="hint" id="nosp" style="margin:0"></span></div>
-   <details class="nw" id="nw"><summary>📖 New words in this lesson <span class="cnt">${d.vocab.length} words</span></summary><div class="vocab">${d.vocab.map((v,i)=>`<div class="v" id="v${i}"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></details></div>`}
+   <div class="read" id="read">${paras.map((h,i)=>`<p class="pg${i?'':' first'}"><span class="pn">${i+1}</span>${h}</p>`+(i===0&&ART[d.day]?`<figure class="ill${d.day==='Fri'?' lt':''}"><svg viewBox="0 0 640 220" role="img" aria-label="${esc(ART[d.day].cap)}">${ART[d.day].svg}</svg><figcaption>${esc(ART[d.day].cap)}</figcaption></figure>`:'')+(i===Math.min(2,paras.length-1)&&QUOTE[d.day]&&paras.length>2?`<blockquote class="pq"><span>“</span>${esc(QUOTE[d.day])}</blockquote>`:'')).join('')}</div>
+   <div class="ra-foot"><span><span class="vw">Underlined words</span> are the new words from step 3. Tap one to see its meaning.</span><audio id="aud" controls hidden></audio><span class="hint" id="nosp" style="margin:0"></span></div>
+</div>`}
 function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class="slot"><b>${esc(s.label)}</b>${t.toLocaleString(undefined,{weekday:'long',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}<br><small class="hint">your local time · 30 minutes, online</small></div>`};
   return `<section class="circle"><h3>🗣 Sunday circle: let's talk in English</h3><p class="hint" style="margin-top:0">Optional. Join a live 30-minute call and practise speaking in small groups by English level. The link is sent by email to club members.</p><div class="slots">${c.slots.map(slot).join('')}</div>
   <table class="ag">${c.agenda.map(a=>`<tr><td>${esc(a[0])}</td><td>${esc(a[1])}</td></tr>`).join('')}</table>
@@ -489,15 +491,16 @@ function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
   <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p></div>
   <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">${d.video?esc(d.video.len):''}</span></h3>${d.video?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(d.video.yt)}?rel=0" title="${esc(d.video.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="hint">${esc(d.video.title)} · ${esc(d.video.by)}. Turn on English subtitles (CC) if it helps.</p>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
+  <div class="step"><h3><span class="n">3</span>Learn the new words</h3><p class="hint" style="margin:0 0 8px">Tap 🔊 to hear each word, then use them when you read aloud.</p><details class="nw" id="nw" open><summary>📖 New words in this lesson <span class="cnt">${d.vocab.length} words</span></summary><div class="vocab">${d.vocab.map((v,i)=>`<div class="v" id="v${i}"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></details></div>
   <div class="step">${readBox(d)}</div>
-  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it. Your ticks are the same as on the book page.</p>
+  <section class="prac" id="prac"><div class="pk">✅ Step 5</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it. Your ticks are the same as on the book page.</p>
    <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
    <div class="row" style="margin:0"><a class="btn big" href="/book/${esc(W.post)}?try=1">Open the book page →</a><span class="tsync" id="tsync"></span></div></section>
   ${d.circle?circleBox(d.circle):''}
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
   <div class="buy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">📖 Get the full book →</a></div>
-  <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dhead"><div class="dk">Step 5 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div>
+  <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dhead"><div class="dk">Step 6 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div>
   <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
   <form class="dbox post" id="pf"><div class="who" id="who"></div>
    <div class="qsel">Answering: ${d.questions.map((q,i)=>`<button type="button" data-q="${i}" title="${esc(q)}" class="${i?'':'on'}">Q${i+1}</button>`).join('')}<button type="button" data-q="-1">Any</button></div>
@@ -513,9 +516,9 @@ function wire(d){
   const words=[...document.querySelectorAll('#read .w')],sents=[...document.querySelectorAll('#read .s')],L=d.text.length;
   const hl=o=>{let best=null;for(const s of words){if(+s.dataset.o<=o)best=s;else break}words.forEach(s=>s.classList.toggle('hl',s===best));sents.forEach(s=>s.classList.toggle('cur',o>=+s.dataset.a&&o<=+s.dataset.b));$('#rp').style.width=Math.round(o/L*100)+'%'};
   /* how-to strip: loops as a demo until the reader starts */
-  const how=$('#how'),hs=[...how.querySelectorAll('.hs')];let demoStep=1;
-  const showStep=n=>hs.forEach(h=>h.classList.toggle('on',+h.dataset.h===n));
-  const demo=()=>{clearInterval(window.__dT);window.__dT=setInterval(()=>{demoStep=demoStep%3+1;showStep(demoStep)},2800)};demo();
+  const hs=[];
+  const showStep=()=>{};
+  const demo=()=>{};
   const busy=n=>{clearInterval(window.__dT);showStep(n)};
   const clear=()=>{words.forEach(s=>s.classList.remove('hl'));sents.forEach(s=>s.classList.remove('cur','you'));$('#rp').style.width='0'};
   const idle=()=>{clear();demo()};
