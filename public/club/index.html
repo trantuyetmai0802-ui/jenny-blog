@@ -619,9 +619,10 @@ const dt=x=>new Date(x+'T00:00:00');
 const fmt=x=>dt(x).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 function nowWeek(){const now=new Date();let c=WEEKS[0];WEEKS.forEach(w=>{if(dt(w.start)<=now)c=w});return c}
 function weekWord(w){const now=new Date(),s0=dt(w.start),e0=new Date(+s0+7*864e5);return now<s0?(w.slug===WEEKS[0].slug?'Starts '+fmt(w.start):'Coming up'):now<e0?'This week':'Past week · '+fmt(w.start)}
-function nextLine(w){const k=WEEKS.findIndex(x=>x.slug===w.slug),n=WEEKS[k+1];return n?`<p class="nextw">${new Date()<dt(n.start)?'Next week':'Then'}: <a href="/club/${esc(n.slug)}">${esc(n.title)}</a> <span>· from ${esc(fmt(n.start))}</span></p>`:''}
+const wkHref=w=>w.ready?'/club/'+w.slug:'/book/'+w.post;
+function nextLine(w){const k=WEEKS.findIndex(x=>x.slug===w.slug),n=WEEKS[k+1];return n?`<p class="nextw">${new Date()<dt(n.start)?'Next week':'Then'}: <a href="${esc(wkHref(n))}">${esc(n.title)}</a> <span>· from ${esc(fmt(n.start))}</span></p>`:''}
 function shelf(){const k=WEEKS.findIndex(x=>x.slug===WEEK),past=WEEKS.slice(0,Math.max(0,k)).reverse(),next=WEEKS.slice(k+1);
-  const it=w=>`<a class="wk" href="/club/${esc(w.slug)}"><img src="${esc(w.cover)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><b>${esc(w.title)}</b><small>${esc(fmt(w.start))}${w.ready?'':' · soon'}</small></a>`;
+  const it=w=>`<a class="wk" href="${esc(wkHref(w))}"><img src="${esc(w.cover)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><b>${esc(w.title)}</b><small>${esc(fmt(w.start))}${w.ready?'':' · soon'}</small></a>`;
   $('#shelf').innerHTML=(past.length||next.length)?`<section class="card shelfc">${past.length?`<h3>Past weeks</h3><p class="hint">Every week keeps its lessons and answers. Catch up any time.</p><div class="wks">${past.map(it).join('')}</div>`:''}${next.length?`<h3>Coming next</h3><div class="wks">${next.map(it).join('')}</div>`:''}</section>`:''}
 function soon(w){W=w;document.title=w.title+' · 5 Lessons Book Club';
   $('#hero').innerHTML=`<img src="${esc(w.cover)}" alt="Cover of ${esc(w.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · ${esc(weekWord(w))}</div><h1>${esc(w.title)}</h1><p class="by">by ${esc(w.author)}</p><p class="one">Opens ${esc(dt(w.start).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}))}. One lesson a day, read aloud together, then talk about it.</p>${nextLine(w)}</div>`;
@@ -633,7 +634,7 @@ function openWeek(slug){const w=WEEKS.find(x=>x.slug===slug);if(!w){$('#app').in
   fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(x=>{W=x;document.title=W.title+' · 5 Lessons Book Club';shelf();
   const start=new Date(W.start+'T00:00:00'),now=new Date(),i=Math.floor((now-start)/864e5);
   const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
-  cur=hi>=0?hi:Math.min(6,Math.max(0,i));
+  cur=hi>=0?hi:i>6?0:Math.max(0,i);
   hero();meCard();sheet();loadMe().then(render);fetch('/api/config').then(r=>r.json()).then(c=>{CLIENT=c&&c.clientId||null;if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a,.hbuy,.chap a').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});}
 fetch('/club/weeks.json').then(r=>r.json()).then(ws=>{WEEKS=ws.sort((a,b)=>a.start<b.start?-1:1);openWeek(WEEK||nowWeek().slug)}).catch(()=>{WEEKS=[{slug:'atomic-habits',start:'2027-01-04',ready:true}];openWeek(WEEK||'atomic-habits')});
 })();

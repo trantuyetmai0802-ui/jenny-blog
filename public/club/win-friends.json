@@ -1,0 +1,937 @@
+{
+ "slug": "win-friends",
+ "post": "book-20261209-win-friends",
+ "title": "How to Win Friends and Influence People",
+ "author": "Dale Carnegie",
+ "isbn10": "0671027034",
+ "cover": "https://covers.openlibrary.org/b/isbn/0671027034-L.jpg",
+ "start": "2026-12-14",
+ "oneLine": "Make other people feel important, by listening, appreciating and understanding them, and they will want to work with you.",
+ "days": [
+  {
+   "day": "Mon",
+   "title": "Don't criticise, condemn or complain",
+   "chapters": "Part One, Chapter 1",
+   "video": {
+    "yt": "wMNJGKdNTH0",
+    "title": "How to Win Friends and Influence People: Summary in Simple English",
+    "by": "Book summary",
+    "len": ""
+   },
+   "intro": "This week we read a classic from 1936 that is still loved all over the world. Today's lesson is the first and maybe the hardest one: stop criticising people, and try to understand them instead.",
+   "text": "Think about the last time someone criticised you. Did you say, \"You're right, thank you\"? Probably not. Most of us feel hurt, defend ourselves and quietly feel angry. Dale Carnegie says this is how almost everyone reacts. Criticism makes people defensive. It hurts their pride, and they often remember it for years.\n\nCarnegie noticed something surprising. Even people who did terrible things usually believed they were right. If they don't blame themselves, why would a normal person accept our criticism?\n\nSo what can we do instead? Carnegie's answer is to try to understand. Before you complain about a colleague, a child or a partner, ask yourself: why did they do it? What does the situation look like from their side? Maybe they were tired, afraid or simply didn't know.\n\nUnderstanding doesn't mean that everything is fine. It means you begin with sympathy instead of attack. People change much more easily when they don't feel judged.\n\nAs Carnegie puts it, any fool can criticise, condemn and complain. It takes character to understand and forgive.",
+   "vocab": [
+    {
+     "word": "criticise",
+     "ipa": "/ˈkrɪt.ɪ.saɪz/",
+     "meaning": "to say what is bad or wrong about someone",
+     "example": "Think about the last time someone criticised you."
+    },
+    {
+     "word": "defensive",
+     "ipa": "/dɪˈfen.sɪv/",
+     "meaning": "quick to protect yourself when you feel attacked",
+     "example": "Criticism makes people defensive."
+    },
+    {
+     "word": "pride",
+     "ipa": "/praɪd/",
+     "meaning": "the feeling of respect you have for yourself",
+     "example": "It hurts their pride."
+    },
+    {
+     "word": "blame",
+     "ipa": "/bleɪm/",
+     "meaning": "to say that someone is responsible for something bad",
+     "example": "If they don't blame themselves, why would they accept it?"
+    },
+    {
+     "word": "sympathy",
+     "ipa": "/ˈsɪm.pə.θi/",
+     "meaning": "understanding and caring about someone's feelings",
+     "example": "Begin with sympathy instead of attack."
+    },
+    {
+     "word": "judged",
+     "ipa": "/dʒʌdʒd/",
+     "meaning": "seen and labelled as good or bad by others",
+     "example": "People change more easily when they don't feel judged."
+    }
+   ],
+   "questions": [
+    "How do you usually feel when someone criticises you?",
+    "Think of a person who annoyed you recently. Why might they have done it?",
+    "Is it ever right to criticise? When?",
+    "What could you say instead of a complaint at home or at work?",
+    "Do you agree that it takes character to understand and forgive?"
+   ],
+   "try": "**Before you complain** about someone today, stop and imagine the situation from their side.",
+   "starters": [
+    "When someone criticises me, I…",
+    "From their side, maybe…",
+    "Instead of complaining, I…"
+   ],
+   "kind": "lesson",
+   "n": 1,
+   "seed": [
+    {
+     "id": "s-mon-1",
+     "q": 2,
+     "name": "Maria, Brazil",
+     "text": "My neighbour plays loud music late at night. I was very angry. But today I learned she works night shifts in a hospital. Maybe music is how she relaxes after a hard night. I will talk to her kindly this weekend instead of complaining to the building manager.",
+     "date": "2026-12-14",
+     "likes": 15,
+     "replies": [
+      {
+       "name": "Aisha, Nigeria",
+       "text": "This is so kind. Tell us what happens!"
+      },
+      {
+       "name": "Maria, Brazil",
+       "text": "I will!"
+      }
+     ]
+    },
+    {
+     "id": "s-mon-3",
+     "q": 4,
+     "name": "Yuki, Japan",
+     "text": "Instead of \"You never wash the dishes\", I could say \"Could you help me with the dishes tonight? I am so tired.\"",
+     "date": "2026-12-14",
+     "likes": 11,
+     "replies": [
+      {
+       "name": "Linh, Vietnam",
+       "text": "I'm stealing this sentence for my husband 😄"
+      }
+     ]
+    },
+    {
+     "id": "s-mon-0",
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "I feel small and I want to explain myself immediately. Even when the person is right, I need one day before I can say thank you.",
+     "date": "2026-12-14",
+     "likes": 9,
+     "replies": [
+      {
+       "name": "Sofia, Italy",
+       "text": "Same for me. One day is still good!"
+      }
+     ]
+    },
+    {
+     "id": "s-mon-4",
+     "q": 5,
+     "name": "Priya, India",
+     "text": "I agree. Criticising is fast and easy. Understanding takes time and patience. My grandmother never criticised anyone, and everybody loved her.",
+     "date": "2026-12-14",
+     "likes": 8,
+     "replies": []
+    },
+    {
+     "id": "s-mon-2",
+     "q": 3,
+     "name": "Emma, Germany",
+     "text": "Yes, when someone is in danger or about to make a big mistake. But even then, the way we say it matters a lot.",
+     "date": "2026-12-14",
+     "likes": 6,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "day": "Tue",
+   "title": "Give honest, sincere appreciation",
+   "chapters": "Part One, Chapter 2",
+   "video": {
+    "yt": "rvgS9jTGbp4",
+    "title": "How to Win Friends and Influence People (Animated Book Summary)",
+    "by": "Animated book summary",
+    "len": ""
+   },
+   "intro": "Yesterday we learned what not to do. Today is the happy side: everybody wants to feel important, and honest appreciation is a gift you can give every day, for free.",
+   "text": "Carnegie believed that one of the deepest human needs is the need to feel important. Children want it, workers want it, and so do grandparents. When people feel valued, they try harder and they like being around us.\n\nBut there is a trap. Some people try to make others feel important with flattery. Flattery is praise that isn't true, or praise we give only because we want something. Most people can feel when it is fake, and it makes them trust us less.\n\nSincere appreciation is different. It is honest and specific. Instead of \"You're amazing,\" you say, \"Thank you for staying late to help me finish the report. It really saved my day.\" You notice something real that a person did, and you tell them.\n\nTo do this, we have to stop thinking about ourselves for a moment and pay attention to the good things other people do. This is harder than it sounds, because most of us notice mistakes faster than kind actions.\n\nTry it today. One honest, specific thank-you can make someone's whole day, and it often costs only ten seconds.",
+   "vocab": [
+    {
+     "word": "appreciation",
+     "ipa": "/əˌpriː.ʃiˈeɪ.ʃən/",
+     "meaning": "showing that you value someone or something",
+     "example": "Sincere appreciation is honest and specific."
+    },
+    {
+     "word": "valued",
+     "ipa": "/ˈvæl.juːd/",
+     "meaning": "feeling that others think you are important",
+     "example": "When people feel valued, they try harder."
+    },
+    {
+     "word": "flattery",
+     "ipa": "/ˈflæt.ər.i/",
+     "meaning": "praise that is not true or not sincere",
+     "example": "Flattery is praise that isn't true."
+    },
+    {
+     "word": "sincere",
+     "ipa": "/sɪnˈsɪr/",
+     "meaning": "honest, meaning what you say",
+     "example": "Sincere appreciation is different."
+    },
+    {
+     "word": "specific",
+     "ipa": "/spəˈsɪf.ɪk/",
+     "meaning": "clear and exact, about one particular thing",
+     "example": "It is honest and specific."
+    },
+    {
+     "word": "pay attention",
+     "ipa": "/peɪ əˈten.ʃən/",
+     "meaning": "to look, listen or think carefully",
+     "example": "Pay attention to the good things other people do."
+    }
+   ],
+   "questions": [
+    "When did someone last make you feel truly appreciated?",
+    "What is the difference between flattery and appreciation, in your own words?",
+    "Write one specific thank-you to someone in your life.",
+    "Why do you think we notice mistakes faster than kind actions?",
+    "Is it easy or hard for you to accept a compliment? Why?"
+   ],
+   "try": "**Give one specific, sincere compliment** today and notice how the person reacts.",
+   "starters": [
+    "Thank you for…",
+    "I really appreciated it when…",
+    "Flattery feels…, but appreciation…"
+   ],
+   "kind": "lesson",
+   "n": 2,
+   "seed": [
+    {
+     "id": "s-tue-1",
+     "q": 2,
+     "name": "Fatima, Morocco",
+     "text": "Flattery is about what I want from you. Appreciation is about what you did.",
+     "date": "2026-12-15",
+     "likes": 17,
+     "replies": [
+      {
+       "name": "Chloe, France",
+       "text": "Perfect summary!"
+      }
+     ]
+    },
+    {
+     "id": "s-tue-0",
+     "q": 1,
+     "name": "Hana, South Korea",
+     "text": "Last month my manager wrote me a short note: \"Your presentation was so clear. The client loved the charts.\" I kept the note on my desk. It was only two lines, but I still feel proud when I see it.",
+     "date": "2026-12-15",
+     "likes": 13,
+     "replies": [
+      {
+       "name": "Rosa, Peru",
+       "text": "Notes like this are treasure."
+      }
+     ]
+    },
+    {
+     "id": "s-tue-2",
+     "q": 3,
+     "name": "Ngoc, Vietnam",
+     "text": "Thank you, Mum, for cooking soup for me every time I was sick. I never said it, but I remember every bowl.",
+     "date": "2026-12-15",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-tue-4",
+     "q": 5,
+     "name": "Amira, Jordan",
+     "text": "Very hard! When someone says my English is good, I always answer \"No, no, it's bad.\" This week I will just say thank you.",
+     "date": "2026-12-15",
+     "likes": 10,
+     "replies": [
+      {
+       "name": "Lan, Vietnam",
+       "text": "Your English IS good. Say thank you 😊"
+      }
+     ]
+    },
+    {
+     "id": "s-tue-3",
+     "q": 4,
+     "name": "Emma, Germany",
+     "text": "I think mistakes feel dangerous, so our brain looks for them first. Kind actions feel normal, so we don't notice them.",
+     "date": "2026-12-15",
+     "likes": 7,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "day": "Wed",
+   "title": "Become genuinely interested in others",
+   "chapters": "Part Two, Chapters 1, 3 and 4",
+   "video": {
+    "yt": "ro9Cz8yci5Q",
+    "title": "Why You Should Remember People's Names",
+    "by": "Short talk on Dale Carnegie's advice",
+    "len": ""
+   },
+   "intro": "Today's lesson is perfect for English learners: you don't need to be a great speaker to be great company. Ask questions, listen well and remember names.",
+   "text": "Carnegie wrote that you can make more friends in two months by being interested in other people than in two years of trying to make other people interested in you.\n\nThe reason is simple. Most people are mostly interested in themselves: their work, their family, their worries and their dreams. When you ask about these things and really listen, people feel seen.\n\nBeing a good listener is a skill. Look at the person. Don't plan your next sentence while they are talking. Ask a follow-up question, like \"How did that feel?\" or \"What happened next?\" Carnegie tells of a man who said almost nothing at a dinner party, yet his partner called him a wonderful conversationalist, because he listened.\n\nNames matter too. Carnegie called a person's name the sweetest sound in any language. When you meet someone, repeat their name, use it once or twice, and try to remember it next time.\n\nThis is good news if you feel shy in English. You don't need perfect sentences. A warm question and a few minutes of real listening can make a new friend.",
+   "vocab": [
+    {
+     "word": "genuinely",
+     "ipa": "/ˈdʒen.ju.ɪn.li/",
+     "meaning": "really, truly, not pretending",
+     "example": "Become genuinely interested in others."
+    },
+    {
+     "word": "worries",
+     "ipa": "/ˈwɝː.iz/",
+     "meaning": "things that make you feel anxious",
+     "example": "Their work, their family, their worries and their dreams."
+    },
+    {
+     "word": "follow-up question",
+     "ipa": "/ˈfɑː.loʊ ʌp ˈkwes.tʃən/",
+     "meaning": "a question that continues what someone just said",
+     "example": "Ask a follow-up question, like \"What happened next?\""
+    },
+    {
+     "word": "conversationalist",
+     "ipa": "/ˌkɑːn.vɚˈseɪ.ʃən.əl.ɪst/",
+     "meaning": "a person who is good at talking with others",
+     "example": "His partner called him a wonderful conversationalist."
+    },
+    {
+     "word": "sweetest",
+     "ipa": "/ˈswiː.tɪst/",
+     "meaning": "the most pleasant",
+     "example": "A person's name is the sweetest sound in any language."
+    },
+    {
+     "word": "shy",
+     "ipa": "/ʃaɪ/",
+     "meaning": "nervous about talking to people you don't know",
+     "example": "This is good news if you feel shy in English."
+    }
+   ],
+   "questions": [
+    "Who is the best listener you know? What do they do?",
+    "What follow-up question could you ask a new friend?",
+    "Are you good at remembering names? What helps you?",
+    "Do you agree that you can be good company without talking much?",
+    "Ask someone in this group a question about their life."
+   ],
+   "try": "**Ask questions and listen** for most of your next conversation. Use the person's name at least once.",
+   "starters": [
+    "The best listener I know…",
+    "To remember names, I…",
+    "My follow-up question would be…"
+   ],
+   "kind": "lesson",
+   "n": 3,
+   "seed": [
+    {
+     "id": "s-wed-3",
+     "q": 4,
+     "name": "Chloe, France",
+     "text": "Yes. I am quiet, and I used to think people found me boring. But my friends say I'm the person they call when they need to talk. Listening is also a way to be good company.",
+     "date": "2026-12-16",
+     "likes": 16,
+     "replies": [
+      {
+       "name": "Priya, India",
+       "text": "Quiet people are often the best friends ❤️"
+      }
+     ]
+    },
+    {
+     "id": "s-wed-0",
+     "q": 1,
+     "name": "Sofia, Italy",
+     "text": "My best friend Giulia. She puts her phone away, looks at me and asks small questions like \"And then what did he say?\" After talking with her, I always feel lighter.",
+     "date": "2026-12-16",
+     "likes": 14,
+     "replies": []
+    },
+    {
+     "id": "s-wed-1",
+     "q": 2,
+     "name": "Maria, Brazil",
+     "text": "\"What do you love most about your job?\" People always smile when they answer this one.",
+     "date": "2026-12-16",
+     "likes": 9,
+     "replies": [
+      {
+       "name": "Yuki, Japan",
+       "text": "Great question, I will use it at my new job."
+      }
+     ]
+    },
+    {
+     "id": "s-wed-2",
+     "q": 3,
+     "name": "Linh, Vietnam",
+     "text": "I'm terrible with names! Now I repeat the name in my head three times and connect it with a picture. Rose is easy, I imagine a flower.",
+     "date": "2026-12-16",
+     "likes": 8,
+     "replies": []
+    },
+    {
+     "id": "s-wed-4",
+     "q": 5,
+     "name": "Aisha, Nigeria",
+     "text": "Hana, you are preparing for IELTS. Which part is the hardest for you, and how are you practising?",
+     "date": "2026-12-16",
+     "likes": 5,
+     "replies": [
+      {
+       "name": "Hana, South Korea",
+       "text": "Speaking part 2! I record myself every morning. Thank you for asking 😊"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "Thu",
+   "title": "Talk in terms of the other person's interests",
+   "chapters": "Part One, Chapter 3 and Part Two, Chapter 5",
+   "video": {
+    "yt": "jsEv4unrDQk",
+    "title": "How to Win Friends & Influence People in 5 Minutes",
+    "by": "Book summary",
+    "len": ""
+   },
+   "intro": "Today's idea makes requests and persuasion much easier: when you want something from someone, start with what they want.",
+   "text": "Carnegie loved fishing, and he loved strawberries and cream. But when he went fishing, he didn't put strawberries and cream on the hook. He used worms, because that is what the fish wanted.\n\nPeople are the same, he said. If you want someone to do something, don't talk about what you want. Talk about what they want, and show how your idea helps them get it.\n\nImagine you want your teenager to study more. \"I want you to get good grades\" is about you. \"You told me you want to travel. Good English will open so many doors for you\" is about them.\n\nCarnegie also suggests starting with things you agree on. Ask questions that get a \"yes\": \"You want this project to finish on time, right?\" Each yes makes the next yes easier, and the conversation feels like teamwork instead of a fight.\n\nFinally, let the other person feel the idea is partly theirs. People support plans they helped to build. So ask, \"What do you think we could do?\" and listen. Often they will suggest your idea, and they will care about it much more.",
+   "vocab": [
+    {
+     "word": "hook",
+     "ipa": "/hʊk/",
+     "meaning": "a curved piece of metal used to catch fish",
+     "example": "He didn't put strawberries and cream on the hook."
+    },
+    {
+     "word": "persuade",
+     "ipa": "/pɚˈsweɪd/",
+     "meaning": "to make someone agree to do something",
+     "example": "To persuade someone, start with what they want."
+    },
+    {
+     "word": "in terms of",
+     "ipa": "/ɪn tɝːmz əv/",
+     "meaning": "from the point of view of",
+     "example": "Talk in terms of the other person's interests."
+    },
+    {
+     "word": "open doors",
+     "ipa": "/ˈoʊ.pən dɔːrz/",
+     "meaning": "to create new chances or opportunities",
+     "example": "Good English will open so many doors for you."
+    },
+    {
+     "word": "teamwork",
+     "ipa": "/ˈtiːm.wɝːk/",
+     "meaning": "working well together with others",
+     "example": "The conversation feels like teamwork."
+    },
+    {
+     "word": "suggest",
+     "ipa": "/səˈdʒest/",
+     "meaning": "to offer an idea for others to think about",
+     "example": "Often they will suggest your idea."
+    }
+   ],
+   "questions": [
+    "What is one thing you want someone to do this week? What do they want?",
+    "Change a request into the other person's interests, like the teenager example.",
+    "Have you ever agreed to something because the other person spoke about your goals?",
+    "Why do people support plans they helped to build?",
+    "What \"yes\" question could you start a hard talk with?"
+   ],
+   "try": "**Start one request** by mentioning what the other person wants.",
+   "starters": [
+    "I want… but they want…",
+    "Instead of \"I want\", I could say…",
+    "My first yes question is…"
+   ],
+   "kind": "lesson",
+   "n": 4,
+   "seed": [
+    {
+     "id": "s-thu-3",
+     "q": 4,
+     "name": "Ngoc, Vietnam",
+     "text": "Because then the plan feels like their child. Nobody wants their own child to fail.",
+     "date": "2026-12-17",
+     "likes": 13,
+     "replies": [
+      {
+       "name": "Emma, Germany",
+       "text": "Beautiful way to say it."
+      }
+     ]
+    },
+    {
+     "id": "s-thu-0",
+     "q": 1,
+     "name": "Rosa, Peru",
+     "text": "I want my husband to walk with me in the evening. He wants to sleep better. So I will say: \"A short walk after dinner might help you sleep.\"",
+     "date": "2026-12-17",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Fatima, Morocco",
+       "text": "Clever! Tell us if it works."
+      }
+     ]
+    },
+    {
+     "id": "s-thu-1",
+     "q": 2,
+     "name": "Priya, India",
+     "text": "Instead of \"Clean your room\", I'll tell my son: \"If your room is tidy, it's easier to find your football boots before practice.\"",
+     "date": "2026-12-17",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-thu-2",
+     "q": 3,
+     "name": "Yuki, Japan",
+     "text": "Yes. A salesperson didn't talk about the phone at all. He asked about my photos of my cat, and showed me the camera. I bought it 😅",
+     "date": "2026-12-17",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-thu-4",
+     "q": 5,
+     "name": "Hana, South Korea",
+     "text": "\"We both want the kids to be happy, right?\" Then it's easier to talk about screen time.",
+     "date": "2026-12-17",
+     "likes": 7,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "day": "Fri",
+   "title": "Avoid arguments",
+   "chapters": "Part Three, Chapters 1–3",
+   "video": {
+    "yt": "Xo2Q4PQqqWU",
+    "title": "How To Win Friends & Influence People (in 20 Minutes)",
+    "by": "Book summary",
+    "len": ""
+   },
+   "intro": "Today's lesson might change your family dinners: the best way to win an argument is to avoid it. And when you're wrong, say so quickly.",
+   "text": "Carnegie once corrected a man at a dinner party about the source of a famous quote. He was right, but a friend kicked him under the table and later said, \"Why prove a man wrong? He didn't ask for your opinion.\" Carnegie never forgot it.\n\nHis conclusion: the only way to get the best of an argument is to avoid it. Even when you win on the facts, the other person feels small. They are now less likely to change their mind, and more likely to dislike you.\n\nSo what should we do when we disagree? First, show respect for the other person's opinion. Never say, \"You're wrong.\" Try, \"I may be wrong, but I see it a little differently. Let's look at the facts.\"\n\nSecond, when you are wrong, admit it quickly and clearly. It sounds weak, but it is surprisingly powerful. The other person often relaxes, becomes generous and even takes your side.\n\nThird, begin in a friendly way and look for common ground. Remember what matters more: being right for five minutes, or keeping a good relationship for years.",
+   "vocab": [
+    {
+     "word": "argument",
+     "ipa": "/ˈɑːr.ɡjə.mənt/",
+     "meaning": "an angry talk between people who disagree",
+     "example": "The only way to win an argument is to avoid it."
+    },
+    {
+     "word": "disagree",
+     "ipa": "/ˌdɪs.əˈɡriː/",
+     "meaning": "to have a different opinion",
+     "example": "What should we do when we disagree?"
+    },
+    {
+     "word": "admit",
+     "ipa": "/ədˈmɪt/",
+     "meaning": "to agree that something is true, often something bad",
+     "example": "When you are wrong, admit it quickly."
+    },
+    {
+     "word": "generous",
+     "ipa": "/ˈdʒen.ər.əs/",
+     "meaning": "kind and willing to give more than expected",
+     "example": "The other person becomes generous."
+    },
+    {
+     "word": "common ground",
+     "ipa": "/ˈkɑː.mən ɡraʊnd/",
+     "meaning": "ideas or interests that two people share",
+     "example": "Begin in a friendly way and look for common ground."
+    },
+    {
+     "word": "relationship",
+     "ipa": "/rɪˈleɪ.ʃən.ʃɪp/",
+     "meaning": "the way two or more people feel and behave towards each other",
+     "example": "Keep a good relationship for years."
+    }
+   ],
+   "questions": [
+    "Think of an argument you won. Did you really win anything?",
+    "What words could you use instead of \"You're wrong\"?",
+    "When did you last admit a mistake? What happened?",
+    "Is it hard for you to say \"I was wrong\"? Why?",
+    "What common ground do you share with someone you often disagree with?"
+   ],
+   "try": "**Skip one argument** today by asking a question instead.",
+   "starters": [
+    "I once won an argument, but…",
+    "Instead of \"You're wrong\", I'll say…",
+    "I admit that I…"
+   ],
+   "kind": "lesson",
+   "n": 5,
+   "seed": [
+    {
+     "id": "s-fri-0",
+     "q": 1,
+     "name": "Emma, Germany",
+     "text": "I won an argument with my sister about a restaurant bill. I was right about the numbers, but she didn't call me for two weeks. Being right cost me fourteen days with my sister. Not a good deal.",
+     "date": "2026-12-18",
+     "likes": 18,
+     "replies": [
+      {
+       "name": "Maria, Brazil",
+       "text": "Wow, \"not a good deal\" is exactly it."
+      },
+      {
+       "name": "Lan, Vietnam",
+       "text": "I hope you two are okay now ❤️"
+      }
+     ]
+    },
+    {
+     "id": "s-fri-3",
+     "q": 4,
+     "name": "Amira, Jordan",
+     "text": "Yes, very hard. In my family, saying \"I was wrong\" felt like losing. I want to teach my daughter that it is brave, not weak.",
+     "date": "2026-12-18",
+     "likes": 14,
+     "replies": [
+      {
+       "name": "Sofia, Italy",
+       "text": "This is a gift for your daughter."
+      }
+     ]
+    },
+    {
+     "id": "s-fri-2",
+     "q": 3,
+     "name": "Aisha, Nigeria",
+     "text": "Yesterday at work I sent the wrong file to a client. I told my boss right away. She just said \"Thanks for telling me, let's fix it\". I was so scared before, and it was nothing.",
+     "date": "2026-12-18",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-fri-1",
+     "q": 2,
+     "name": "Chloe, France",
+     "text": "\"Maybe I'm missing something. Can you explain how you see it?\"",
+     "date": "2026-12-18",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-fri-4",
+     "q": 5,
+     "name": "Linh, Vietnam",
+     "text": "My mother-in-law and I disagree about many things, but we both love my son more than anything. I will start there.",
+     "date": "2026-12-18",
+     "likes": 9,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "day": "Sat",
+   "label": "Lesson 6",
+   "title": "Let others save face",
+   "chapters": "Part Four, Chapters 1–5",
+   "video": {
+    "yt": "293FRXll8xo",
+    "title": "Summarized: How to Win Friends and Influence People",
+    "by": "Book summary",
+    "len": ""
+   },
+   "intro": "Sometimes we really must correct someone. Today's lesson shows how to do it kindly, so the person wants to improve instead of feeling embarrassed.",
+   "text": "Sometimes we cannot avoid giving feedback. A colleague makes a mistake, a child breaks a rule, or a friend does something that hurts us. Carnegie doesn't say we should stay silent. He says we should correct people in a way that protects their dignity.\n\nStart with honest praise. It is easier to hear something difficult after something kind. Then talk about the mistake gently and indirectly. \"Next time, it might work even better if…\" sounds very different from \"You did it wrong.\"\n\nTalk about your own mistakes first. \"I made the same mistake when I started\" makes the other person feel less alone.\n\nAsk questions instead of giving orders. \"What do you think about trying it this way?\" lets people think for themselves, and they are happier to follow a plan they chose.\n\nMost important of all, let the other person save face. Don't embarrass them in front of others. Make the fault seem easy to fix, and show that you believe in them. Carnegie calls this giving someone a fine reputation to live up to. People often grow into the person we believe they can be.",
+   "vocab": [
+    {
+     "word": "feedback",
+     "ipa": "/ˈfiːd.bæk/",
+     "meaning": "comments about how well someone did something",
+     "example": "Sometimes we cannot avoid giving feedback."
+    },
+    {
+     "word": "dignity",
+     "ipa": "/ˈdɪɡ.nə.ti/",
+     "meaning": "the feeling that you deserve respect",
+     "example": "Correct people in a way that protects their dignity."
+    },
+    {
+     "word": "indirectly",
+     "ipa": "/ˌɪn.dəˈrekt.li/",
+     "meaning": "not in a straight, open way",
+     "example": "Talk about the mistake gently and indirectly."
+    },
+    {
+     "word": "save face",
+     "ipa": "/seɪv feɪs/",
+     "meaning": "to keep your respect when you might be embarrassed",
+     "example": "Let the other person save face."
+    },
+    {
+     "word": "embarrass",
+     "ipa": "/ɪmˈber.əs/",
+     "meaning": "to make someone feel ashamed or silly",
+     "example": "Don't embarrass them in front of others."
+    },
+    {
+     "word": "live up to",
+     "ipa": "/lɪv ʌp tuː/",
+     "meaning": "to be as good as people expect",
+     "example": "Give someone a fine reputation to live up to."
+    }
+   ],
+   "questions": [
+    "How do you like to receive feedback?",
+    "Turn an order into a question, like \"What do you think about…?\"",
+    "Has anyone ever believed in you more than you believed in yourself?",
+    "Why is it important not to correct people in front of others?",
+    "Think of someone you need to give feedback to. How will you start?"
+   ],
+   "try": "**Turn one order into a question**, like \"What do you think about…?\"",
+   "starters": [
+    "I like feedback when…",
+    "I made the same mistake when…",
+    "What do you think about…?"
+   ],
+   "kind": "lesson",
+   "n": 6,
+   "seed": [
+    {
+     "id": "s-sat-2",
+     "q": 3,
+     "name": "Priya, India",
+     "text": "My English teacher in school. I was the shyest girl in class, and she told everyone I had a beautiful speaking voice. I didn't believe her, but I started to raise my hand. Twenty years later I give presentations at work. I still think of her.",
+     "date": "2026-12-19",
+     "likes": 19,
+     "replies": [
+      {
+       "name": "Ngoc, Vietnam",
+       "text": "This made me cry a little. Teachers like this change lives."
+      },
+      {
+       "name": "Priya, India",
+       "text": "Yes! I should write to her."
+      }
+     ]
+    },
+    {
+     "id": "s-sat-1",
+     "q": 2,
+     "name": "Rosa, Peru",
+     "text": "\"Do this report again\" became \"What do you think, could we make the first page shorter?\" My colleague changed it happily.",
+     "date": "2026-12-19",
+     "likes": 11,
+     "replies": [
+      {
+       "name": "Hana, South Korea",
+       "text": "Questions really work, I tried it too!"
+      }
+     ]
+    },
+    {
+     "id": "s-sat-0",
+     "q": 1,
+     "name": "Fatima, Morocco",
+     "text": "In private, with one good thing first. If I hear criticism in front of others, I can't hear anything else.",
+     "date": "2026-12-19",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-sat-3",
+     "q": 4,
+     "name": "Yuki, Japan",
+     "text": "Because then the person thinks about their embarrassment, not about the mistake. Nothing gets better.",
+     "date": "2026-12-19",
+     "likes": 8,
+     "replies": []
+    },
+    {
+     "id": "s-sat-4",
+     "q": 5,
+     "name": "Sofia, Italy",
+     "text": "My new assistant is often late. I will start with how good her work is, and then ask if the morning time is difficult for her.",
+     "date": "2026-12-19",
+     "likes": 7,
+     "replies": []
+    }
+   ]
+  },
+  {
+   "day": "Sun",
+   "label": "Bonus",
+   "title": "A smile and a name",
+   "chapters": "Part Two, Chapters 2–3 (optional)",
+   "video": {
+    "yt": "n8CqLgJdpIs",
+    "title": "The Sweetest Sound in Any Language: Your Name",
+    "by": "Short talk on Dale Carnegie's advice",
+    "len": ""
+   },
+   "intro": "Our last lesson of the week is the simplest: two small habits that make people feel welcome before you say anything clever. Then join the Sunday circle if you can.",
+   "text": "Before we say a word, people already read our face. Carnegie said that a smile tells the other person: I like you, you make me happy, I am glad to see you. It is a message without words, and it works in every language.\n\nHe meant a real smile, one that comes from the eyes, not a quick, polite one. He even suggested smiling when you don't feel like it, because acting happy can help you feel happy. And on the phone, people can hear a smile in your voice.\n\nThe second habit is a name. We all feel a little warmer when someone remembers our name, and a little hurt when they forget it. Carnegie suggests a simple method. When you hear a new name, repeat it: \"Nice to meet you, Ana.\" Use it once more in the conversation. Afterwards, write it down if you can.\n\nIf a name is difficult, don't be afraid to ask: \"Can you say it again, please?\" People are usually happy that you care.\n\nA smile and a name are small things. But this week showed us that small, warm actions are what make people want to be our friends.",
+   "vocab": [
+    {
+     "word": "polite",
+     "ipa": "/pəˈlaɪt/",
+     "meaning": "behaving well and showing respect",
+     "example": "A real smile, not a quick, polite one."
+    },
+    {
+     "word": "feel like",
+     "ipa": "/fiːl laɪk/",
+     "meaning": "to want to do something",
+     "example": "Smile when you don't feel like it."
+    },
+    {
+     "word": "welcome",
+     "ipa": "/ˈwel.kəm/",
+     "meaning": "happy that someone has come",
+     "example": "Small habits make people feel welcome."
+    },
+    {
+     "word": "method",
+     "ipa": "/ˈmeθ.əd/",
+     "meaning": "a way of doing something",
+     "example": "Carnegie suggests a simple method."
+    },
+    {
+     "word": "repeat",
+     "ipa": "/rɪˈpiːt/",
+     "meaning": "to say something again",
+     "example": "When you hear a new name, repeat it."
+    },
+    {
+     "word": "warm",
+     "ipa": "/wɔːrm/",
+     "meaning": "friendly and kind",
+     "example": "Small, warm actions make people want to be our friends."
+    }
+   ],
+   "questions": [
+    "Whose smile always makes your day better?",
+    "Do you smile easily with people you don't know? Why or why not?",
+    "What is your trick for remembering names?",
+    "Is it rude to ask someone to repeat their name? What do people do in your country?",
+    "Looking back at this week, which lesson will you keep?"
+   ],
+   "try": "**Smile** at the first three people you see today, and use one person's name.",
+   "starters": [
+    "The smile I love most…",
+    "My trick for names is…",
+    "This week I learned…"
+   ],
+   "kind": "lesson",
+   "n": 7,
+   "seed": [
+    {
+     "id": "s-sun-1",
+     "q": 2,
+     "name": "Chloe, France",
+     "text": "Not really. In Paris we don't smile much at strangers! But I tried it this week at the bakery and the woman smiled back and gave me an extra croissant 🥐",
+     "date": "2026-12-20",
+     "likes": 15,
+     "replies": [
+      {
+       "name": "Maria, Brazil",
+       "text": "The croissant effect! 😄"
+      }
+     ]
+    },
+    {
+     "id": "s-sun-4",
+     "q": 5,
+     "name": "Aisha, Nigeria",
+     "text": "Asking questions and really listening. I did it every day this week and my conversations in English were longer and much more relaxed. Thank you all for this lovely week!",
+     "date": "2026-12-20",
+     "likes": 13,
+     "replies": [
+      {
+       "name": "Fatima, Morocco",
+       "text": "Thank you too, Aisha! See you next week."
+      },
+      {
+       "name": "Linh, Vietnam",
+       "text": "Same here, this was my favourite week."
+      }
+     ]
+    },
+    {
+     "id": "s-sun-0",
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "The old lady who sells bread near my house. She smiles every morning at 6 a.m., in the rain or the cold.",
+     "date": "2026-12-20",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-sun-2",
+     "q": 3,
+     "name": "Emma, Germany",
+     "text": "I write new names in my phone with one detail: \"Ana, yoga, two dogs\". It works every time.",
+     "date": "2026-12-20",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-sun-3",
+     "q": 4,
+     "name": "Hana, South Korea",
+     "text": "Not rude at all. In Korea people sometimes say their name twice to help you. I think asking shows that you care.",
+     "date": "2026-12-20",
+     "likes": 8,
+     "replies": []
+    }
+   ],
+   "circle": {
+    "slots": [
+     {
+      "utc": "2026-12-20T13:00:00Z",
+      "label": "Circle A"
+     },
+     {
+      "utc": "2026-12-21T01:00:00Z",
+      "label": "Circle B"
+     }
+    ],
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
+    ],
+    "vote": [
+     "Atomic Habits",
+     "The Psychology of Money",
+     "Mindset"
+    ]
+   }
+  }
+ ]
+}
