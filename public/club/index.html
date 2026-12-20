@@ -305,10 +305,15 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
 .wk{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;padding:6px;border-radius:6px}.wk.on{background:rgba(201,162,39,.12)}.wk span{display:flex;flex-direction:column;gap:2px}.wk img{width:52px;flex:none;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:3px 4px 0 rgba(0,0,0,.15);background:#d9cfb4}
 .wk b{font-size:14px;line-height:1.3}.wk small{font-size:12px;opacity:.7}.wk:hover b{text-decoration:underline}
 .soonc h2{margin-top:0}#shelf{margin-top:8px}
+.hs{position:relative;flex:1 1 220px;max-width:380px;margin:0 auto 0 8px;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(243,234,210,.4);background:rgba(26,36,64,.72);color:#f3ead2}
+.hs:focus-within{border-color:#d9b44a}.hs span{opacity:.75;font-size:18px}.hs input{all:unset;flex:1;min-width:0;font-size:15px;color:#f3ead2}.hs input::placeholder{color:rgba(243,234,210,.65)}
+.hsr{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:60;list-style:none;margin:0;padding:6px;background:#fffdf6;color:#1c2240;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.3);max-height:60vh;overflow:auto}
+.hsr a{display:flex;gap:10px;align-items:center;padding:7px 8px;border-radius:8px;color:inherit}.hsr a:hover,.hsr a.on{background:#f1ead6}.hsr img{width:30px;height:45px;object-fit:cover;border-radius:3px;background:#d9cfb4;flex:none}.hsr b{display:block;font-size:14px}.hsr small{font-size:12px;opacity:.7}.hsr .none{padding:8px;font-size:14px;opacity:.7}
+@media (max-width:700px){.top{flex-wrap:wrap}.hs{order:3;flex-basis:100%;max-width:none;margin:4px 0 0}}
 </style>
 </head>
 <body>
-<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a><button type="button" id="authB">Sign in</button></nav></header>
+<header class="top"><a class="logo" href="/"><span>✺</span> 5 Book Lessons</a><div class="hs" id="hs"><span aria-hidden="true">⌕</span><input id="hq" type="search" placeholder="Search books, authors, ideas…" aria-label="Search books" autocomplete="off"><ul class="hsr" id="hsr" hidden></ul></div><nav><a class="hm" href="/">Home</a><a href="#join">Join free</a><button type="button" id="authB">Sign in</button></nav></header>
 <div class="wrap">
   <section class="hero" id="hero"></section>
   <div class="days" id="days" role="tablist" aria-label="Days of the week"></div>
@@ -317,7 +322,7 @@ footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;pa
     <section class="card" id="me"></section>
     <section class="card" id="join">
       <h3>Join the Book Club</h3>
-      <p class="hint" style="margin-top:0">Free. One short email each morning with the day's lesson, plus the Sunday circle link.</p>
+      <p class="hint" style="margin-top:0">Free. One short email each morning with the day's lesson, with the lesson and new words.</p>
       <form class="post" id="jf"><input type="email" name="email" placeholder="Your email" required autocomplete="email"><input class="hp" name="website" tabindex="-1" autocomplete="off"><button class="btn gold" type="submit">Join the club</button></form>
       <p class="hint">Haven't read the book? That's fine. Each day's lesson is all you need.</p>
     </section>
@@ -542,13 +547,12 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
 function lessonView(d){
   return `<article class="card"><p class="meta">Day ${cur+1} of 7 · ${esc(W.title)}${d.label?' · Bonus lesson':''}</p><h2>${esc(d.title)}</h2>
   <div class="step"><h3><span class="n">1</span>Today's lesson</h3><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p></div>
-  <div class="step"><h3><span class="n">2</span>Watch the video<span class="t">${d.video?esc(d.video.len):''}</span></h3>${d.video?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(d.video.yt)}?rel=0" title="${esc(d.video.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="hint">${esc(d.video.title)} · ${esc(d.video.by)}. Turn on English subtitles (CC) if it helps.</p>`:'<p class="hint">Today\'s video is coming soon.</p>'}</div>
+  <div class="step"><h3><span class="n">2</span>Watch the video<span class="t" id="vlen">${d.video?esc(d.video.len):''}</span></h3><div class="vid" id="vid"></div><p class="hint" id="vcap"></p></div>
   <div class="step">${readBox(d)}</div>
-  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it.</p>
+  <section class="prac" id="prac"><div class="pk">✅ Step 4</div><h4>Today's practice challenge</h4><p class="ps">Small actions from ${esc(W.title)}. Tick each one as you do it.</p>
    <p class="tip">From today's lesson: ${esc(strip(d.try))}</p>
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
    <p class="tsync" id="tsync" style="margin:0"></p></section>
-  ${d.circle?circleBox(d.circle):''}
   <div class="row" style="margin-top:18px"><button class="btn gold" id="done">${S.done[d.day]?'✓ Done for today':'I finished today\'s lesson ✓'}</button></div>
   <section class="disc" id="talk"><div class="dbreak"><span>✦</span></div><div class="dtop"><div class="dhead"><div class="dk">Step 5 · Discuss</div><h2>Let's talk about it</h2><p>Pick a question, say your answer out loud first, then write it in English. Simple is perfect.</p></div><div class="buy dbuy"><div><b>Enjoying ${esc(W.title)}?</b><p>The full book has many more stories, examples and step-by-step tools than one lesson a day can hold.</p></div><a class="btn orange" href="${esc(amz())}" target="_blank" rel="sponsored noopener">Get the full book →</a></div></div>
   <ol class="dqs" id="dqs">${d.questions.map((q,i)=>`<li data-q="${i}" tabindex="0">${esc(q)}</li>`).join('')}</ol>
@@ -560,11 +564,11 @@ function lessonView(d){
    <div class="fbar"><div class="who" id="who"></div><button class="btn green" type="submit">Share</button></div><span class="hint" id="pmsg" style="margin:0"></span></form>
   <div class="acount" id="acount"></div><ul class="ans" id="ans"><li class="hint">Loading…</li></ul><div id="amore"></div>
   <p class="hint">Kind words only, and no correcting others unless they ask.</p></section></article>
-  <a class="fab" id="fab" href="#prac" hidden>✅ Today's challenge</a>`}
+  <a class="fab" id="fab" href="#prac" hidden>✅ Practice challenge</a>`}
 
 function wire(d){
   $('#done').onclick=()=>{S.done[d.day]=true;save();tabs();meCard();$('#done').textContent='✓ Done for today';const n=W.days.filter(x=>S.done[x.day]).length;const nx=W.days[cur+1];
-    const m=$('#modal');m.innerHTML=`<div class="modal"><div class="cong"><div class="cg">🎉</div><h3>Well done!</h3><p>You finished <b>${esc(d.title)}</b>. That's <b>${n} of 7</b> days this week.</p><p class="hint" style="font-size:14px">Before you go, share one sentence about today's lesson. Saying it in English helps you remember it.</p><div class="row" style="justify-content:center"><button class="btn green" id="cgo">💬 Write one sentence</button><button class="btn ghost" id="cx">Maybe later</button></div>${nx?`<p class="hint" style="margin-top:12px">Tomorrow: ${esc(nx.title)}</p>`:''}</div></div>`;
+    const m=$('#modal');m.innerHTML=`<div class="modal"><div class="cong"><div class="cg">🎉</div><h3>Well done!</h3><p>You finished <b>${esc(d.title)}</b>. That's <b>${n} of 7</b> days this week.</p><p class="hint" style="font-size:14px">Before you go, join the discussion and share what you think. Saying it in English helps you remember it.</p><div class="row" style="justify-content:center"><button class="btn green" id="cgo">💬 Go to Discuss</button><button class="btn ghost" id="cx">Maybe later</button></div>${nx?`<p class="hint" style="margin-top:12px">Tomorrow: ${esc(nx.title)}</p>`:''}</div></div>`;
     $('#cx').onclick=()=>m.innerHTML='';$('#cgo').onclick=()=>{m.innerHTML='';const t=$('#talk');t.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>$('#pf').text.focus({preventScroll:true}),700)};
     m.querySelector('.modal').onclick=e=>{if(e.target.classList.contains('modal'))m.innerHTML=''}};
   const words=[...document.querySelectorAll('#read .w')],sents=[...document.querySelectorAll('#read .s')],L=d.text.length;
@@ -599,7 +603,7 @@ function wire(d){
   const au=$('#aud');$('#rec').onclick=e=>{stopCoach();synth&&synth.cancel();busy(3);record(e.currentTarget,au,idle)};
   document.querySelectorAll('#read .vw').forEach(w=>w.onclick=()=>{const nw=$('#nw');nw.open=true;const c=$('#v'+w.dataset.k);c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('fl');setTimeout(()=>c.classList.remove('fl'),1600)});
   const fab=$('#fab'),pr=$('#prac');if(fab&&pr&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{fab.hidden=e.isIntersecting||e.boundingClientRect.top<0}),{threshold:.2});io.observe(pr);fab.onclick=e=>{e.preventDefault();pr.scrollIntoView({behavior:'smooth',block:'center'})}}
-  if(d.circle)votes(d);
+  showVideo(d);
   challenge();discuss(d);
 }
 async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[];try{const r=await fetch('/api/comments/'+id);if(r.ok)list=await r.json()}catch(e){}
@@ -616,6 +620,31 @@ function render(){synth&&synth.cancel();clearInterval(window.__cT);const d=W.day
 
 $('#jf').onsubmit=async e=>{e.preventDefault();const f=e.target;if(f.website.value)return;const b=f.querySelector('button');b.disabled=true;
   try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:f.email.value,post:'club-'+WEEK,website:''})});if(!r.ok)throw 0;f.outerHTML='<p class="ok">You\'re in! See you in the club.</p>'}catch(err){b.disabled=false;b.textContent='Try again'}};
+
+/* ---------- header search: jump to a book page ---------- */
+(()=>{const q=$('#hq'),ul=$('#hsr');let P=null,hits=[],sel=-1;
+  const load=()=>P||(P=fetch('/books/posts.json').then(r=>r.json()).then(x=>(Array.isArray(x)?x:x.posts||[]).filter(p=>p.book&&!p.scheduled)).catch(()=>[]));
+  const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const draw=()=>{ul.hidden=!q.value.trim();ul.innerHTML=hits.length?hits.map((p,i)=>`<li><a class="${i===sel?'on':''}" href="/book/${esc(p.id)}"><img src="${esc(p.book.cover||'')}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span><b>${esc(p.book.title)}</b><small>${esc(p.book.author)}</small></span></a></li>`).join(''):'<li class="none">No book found.</li>'};
+  q.addEventListener('focus',load);
+  q.addEventListener('input',async()=>{const t=norm(q.value).trim();const ps=await load();sel=-1;
+    hits=t?ps.map(p=>{const ti=norm(p.book.title),au=norm(p.book.author),tx=norm(p.title+' '+(p.tags||[]).join(' ')+' '+(p.genre||''));return [ti.includes(t)?3:au.includes(t)?2:tx.includes(t)?1:0,p]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||(a[1].fame||999)-(b[1].fame||999)).slice(0,8).map(x=>x[1]):[];draw()});
+  q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=Math.max(-1,Math.min(hits.length-1,sel+(e.key==='ArrowDown'?1:-1)));draw()}else if(e.key==='Enter'){const p=hits[Math.max(0,sel)];if(p)location.href='/book/'+p.id}else if(e.key==='Escape'){ul.hidden=true}});
+  document.addEventListener('click',e=>{if(!e.target.closest('#hs'))ul.hidden=true})})();
+
+/* ---------- video: skip removed or blocked videos and use a backup automatically ---------- */
+const VBAD=(()=>{try{return JSON.parse(sessionStorage.getItem('club-vbad'))||{}}catch(e){return {}}})();
+const vbad=id=>{VBAD[id]=1;try{sessionStorage.setItem('club-vbad',JSON.stringify(VBAD))}catch(e){};console.warn('club video unavailable',id)};
+const vlist=d=>{const seen={};return [d.video,...((d.video&&d.video.alts)||[]),...(W.videoAlts||[])].filter(v=>v&&v.yt&&!seen[v.yt]&&(seen[v.yt]=1)&&!VBAD[v.yt])};
+const vAlive=id=>new Promise(r=>{const i=new Image(),t=setTimeout(()=>r(true),4000);i.onload=()=>{clearTimeout(t);r(i.naturalWidth>120)};i.onerror=()=>{clearTimeout(t);r(true)};i.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'});
+let ytApi;const loadYT=()=>ytApi||(ytApi=new Promise(r=>{if(window.YT&&YT.Player)return r(YT);const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{prev&&prev();r(YT)};const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>r(null);document.head.appendChild(sc)}));
+async function showVideo(d){const box=$('#vid'),cap=$('#vcap');if(!box)return;const day=d.day;
+  for(const v of vlist(d)){if(!(await vAlive(v.yt))){vbad(v.yt);continue}
+    if(W.days[cur].day!==day||!document.body.contains(box))return;
+    box.innerHTML=`<iframe id="vif" src="https://www.youtube-nocookie.com/embed/${esc(v.yt)}?rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}" title="${esc(v.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    cap.textContent=v.title+' · '+v.by+'. Turn on English subtitles (CC) if it helps.';const vl=$('#vlen');if(vl)vl.textContent=v.len||'';
+    loadYT().then(Y=>{if(!Y||!document.getElementById('vif'))return;try{new Y.Player('vif',{events:{onError:()=>{vbad(v.yt);showVideo(d)}}})}catch(e){}});return}
+  box.remove();cap.textContent='Today\'s video is coming soon.';const vl=$('#vlen');if(vl)vl.textContent=''}
 
 /* ---------- weeks: each book keeps its own page /club/<slug> ---------- */
 const dt=x=>new Date(x+'T00:00:00');

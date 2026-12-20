@@ -7,6 +7,20 @@
  "cover": "https://covers.openlibrary.org/b/isbn/0671027034-L.jpg",
  "start": "2026-12-14",
  "oneLine": "Make other people feel important, by listening, appreciating and understanding them, and they will want to work with you.",
+ "videoAlts": [
+  {
+   "yt": "jsEv4unrDQk",
+   "title": "How to Win Friends & Influence People in 5 Minutes",
+   "by": "Book Bites",
+   "len": "4:58"
+  },
+  {
+   "yt": "293FRXll8xo",
+   "title": "Summarized: How to Win Friends and Influence People",
+   "by": "RadReads",
+   "len": "6:54"
+  }
+ ],
  "days": [
   {
    "day": "Mon",
