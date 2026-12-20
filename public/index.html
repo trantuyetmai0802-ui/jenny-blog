@@ -159,6 +159,12 @@ details.dc summary{cursor:pointer}
 @media(min-width:1024px){.bh{grid-template-columns:190px minmax(0,1fr) 250px!important;align-items:start}#bcx{align-self:start}}
 @media(max-width:1023px){.bh>#bcx{display:block;grid-column:1/-1;margin-top:16px}}
 @media(max-width:520px){.logo small{display:none}.logo .mk{width:40px!important;height:40px!important}#siteName{font-size:21px!important}.logo{gap:9px!important}.mast .acct{gap:6px!important}.mast .acct .getapp{padding:0!important;width:38px;justify-content:center}.mast .acct .getapp .gal{display:none}.mast .acct .getapp svg{width:18px!important;height:18px!important}}
+.hmini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px;max-width:560px;font-family:"Be Vietnam Pro",sans-serif}
+.hm{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:14px;background:rgba(16,22,40,.68);border:1px solid rgba(239,197,90,.3);text-decoration:none;color:#f6efdc;backdrop-filter:blur(3px);transition:transform .2s,border-color .2s}
+.hm:hover{transform:translateY(-2px);border-color:#efc55a}
+.hmi{font-size:24px;line-height:1}.hm>span:last-child{display:flex;flex-direction:column;gap:3px}
+.hm b{font-size:16px;font-weight:700}.hm em{font-style:normal;font-size:13.5px;color:#cfc9ba;line-height:1.4}.hm i{font-style:normal;margin-top:6px;font-size:14px;font-weight:700;color:#efc55a}
+@media(max-width:520px){.hmini{grid-template-columns:1fr}}
 .covl{align-self:center;min-width:0}
 .hk{margin:0 0 14px;font:700 14px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#efc55a}
 .cov h1.ht{display:block;gap:0}.cov h1.ht span{display:block;background:none!important;padding:0!important;margin:0!important;transform:none!important;text-shadow:0 2px 14px rgba(10,14,30,.7)}
@@ -754,7 +760,7 @@ async function loadWeekly(){try{const r=await fetch('/books/weekly.json',{cache:
 const wkRange=w=>{const d=new Date(w+'T00:00:00'),e=new Date(d.getTime()+6*864e5),o={month:'short',day:'numeric'};return d.toLocaleDateString('en-US',o)+' – '+e.toLocaleDateString('en-US',o)};
 const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isbn13||'',cover:w.cover||''});
 // First-visit explainer: what the site is + how the Book Club works.
-const heroSub=()=>`<div class="hsub"><p>Then practise them with readers around the world in our free online Book Club.</p><div class="wtb"><a class="btn pri" href="#" id="howGo">How it works ↓</a><a class="btn" href="#" id="brGo">Browse books ↓</a></div></div>`;
+const heroSub=()=>`<div class="hmini" id="how"><a class="hm" href="#" id="brGo"><span class="hmi">📖</span><span><b>Read a book</b><em>5 lessons + today's challenge</em><i>Browse books →</i></span></a><a class="hm" href="/club/"><span class="hmi">📚</span><span><b>Join the Book Club</b><em>One lesson a day, together</em><i>Join free →</i></span></a></div>`;
 let clubWeeks=null;
 function clubNow(){if(!clubWeeks)return null;const t=new Date().toISOString().slice(0,10),ok=clubWeeks.filter(w=>w.ready!==false);
   const cur=ok.filter(w=>w.start<=t).pop(),nx=ok.find(w=>w.start>t);
@@ -796,7 +802,7 @@ function home(){
   const top=st.posts.find(p=>!p.scheduled);
   const feat=top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
     :`<article class="feat paper">${stroke('#d1a948')}<div class="k">Page one</div><h2>${st.loaded?'No posts yet':'Opening the notebook…'}</h2><p>${st.edit?'Tap “Write” to paint your first story.':'The first words are coming soon.'}</p>${st.edit&&st.loaded?'<a class="btn pri" href="#write">Write the first post</a>':''}</article>`;
-  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><div class="covl"><p class="hk">One book a day · free</p><h1 class="ht"><span class="t1">The 5 big ideas of a famous book</span><span class="t2">read in 5 minutes, with small steps to try today</span></h1>${heroSub()}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand()+howIt());
+  let h=hero(q?'small':'',q?'':`<div class="wrap cov"><div class="covl"><p class="hk">One book a day · free</p><h1 class="ht"><span class="t1">5 big ideas.<br>5 minutes.</span><span class="t2">From the world's best books</span></h1>${heroSub()}</div>${feat}</div>`)+'<div class="wrap"'+(q?' style="position:relative;z-index:2;margin-top:-80px"':'')+'>'+(q?'':weekBand());
   if(st.edit&&st.drafts.length)h+='<h3 class="h3">Drafts on the easel</h3><ul class="grid" style="margin-bottom:0">'+st.drafts.map(d=>`<li class="card paper">${stroke(d.color||'#888')}<h2><a href="#write-${esc(d.id)}">${esc(d.title||'Untitled')}</a></h2><div class="meta"><span>Draft · ${words(d.body||'')} words</span><span>${fmt(d.updated||Date.now())}</span></div></li>`).join('')+'</ul>';
   if(st.posts.length){
     const tabs=[['','All',st.posts.filter(hit).length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
