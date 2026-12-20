@@ -797,9 +797,9 @@ const wkBook=w=>({title:w.title,author:w.author,isbn10:w.isbn10||'',isbn13:w.isb
 // First-visit explainer: what the site is + how the Book Club works.
 const heroSub=()=>`<div class="hsub"><div class="wtb"><a class="btn pri" href="#" id="brGo">Find books</a><a class="btn" href="/club/">📚 Join the Book Club</a></div></div>`;
 let clubWeeks=null;
-function clubNow(){if(!clubWeeks)return null;const t=new Date().toISOString().slice(0,10),ok=clubWeeks.filter(w=>w.ready!==false);
+function clubNow(){if(!clubWeeks)return null;const n=new Date(),t=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0'),ok=clubWeeks.filter(w=>w.ready!==false);
   const cur=ok.filter(w=>w.start<=t).pop(),nx=ok.find(w=>w.start>t);
-  return cur&&new Date(cur.start)>Date.now()-7*864e5?{w:cur,now:1}:nx?{w:nx,now:0}:cur?{w:cur,now:1}:null}
+  return cur&&+new Date(cur.start+'T00:00:00')>Date.now()-7*864e5?{w:cur,now:1}:nx?{w:nx,now:0}:cur?{w:cur,now:1}:null}
 function clubCard(){const c=clubNow();if(!c)return'';const w=c.w,d=new Date(w.start+'T00:00:00');
   return`<a class="hwk" href="/club/${esc(w.slug)}"><img src="${esc(w.cover)}" alt="" loading="lazy"><span><small>${c.now?'This week':'Starts '+d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</small><b>${esc(w.title)}</b><em>by ${esc(w.author)}</em></span></a>`}
 // Book page: invite readers to the Book Club week for this book (top-right box).
