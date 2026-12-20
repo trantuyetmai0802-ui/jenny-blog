@@ -484,7 +484,7 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 {
 const $=s=>document.querySelector(s);
 // books that have a Book Club week: post id -> club page
-const CLUB={"book-20261209-atomic-habits":'/club/'};
+const CLUB={"book-20261209-atomic-habits":'/club/atomic-habits'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const COLORS=['#3d5a95','#d1a948','#5b7458','#b8553f','#c98a4b'];
 const avCol=n=>['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'][[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
