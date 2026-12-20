@@ -158,7 +158,10 @@ body{font-size:15.5px}
 /* illustration beside the text */
 .read .ill{float:right;width:42%;margin:6px 0 12px 20px}
 .read .ill figcaption{font-size:12.5px;padding:6px 10px}
-.read .pq{clear:both}
+.read .concl{clear:both;margin:22px 0 4px;padding:14px 18px;border:2px solid var(--gold);border-radius:14px;background:none}
+.read .concl small{display:block;font:800 11px/1 'Be Vietnam Pro',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9a7a2a;margin-bottom:8px}
+.read .concl p{margin:0;font-family:Lora,serif;font-style:italic;font-weight:600;font-size:19px;line-height:1.45;color:#1c2a55;text-align:left}
+@media (max-width:700px){.read .concl p{font-size:17px}}
 @media (max-width:700px){.read .ill{float:none;width:auto;margin:6px 0 18px -24px}}
 /* new words: clean word cards */
 .nw2{background:none!important;border:0!important;padding:0!important;margin:0!important}
@@ -535,11 +538,11 @@ function readBox(d){
     paras.push(h)}
   const demo='Small habits add up.'.split(' ').map(w=>`<span>${w}</span>`).join('');
   const bars=n=>`<div class="wv${n?' me':''}">${'<b></b>'.repeat(9)}</div>`;
-  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><b>Read the lesson out loud</b><small>Listen first, then read along. Tap any sentence to hear it again.</small></div></div>
+  return `<div class="ra"><div class="ra-top"><div class="ra-ti"><span class="n">🔊</span><div><b>Read along &amp; speak</b><small>Press Listen, then read each sentence out loud. Tap any sentence to hear it again.</small></div></div>
    <div class="ra-ctl"><button class="rb coachb" id="coach">🗣 Practise with me</button><button class="rb" id="play">▶ Listen</button><button class="rb" id="slow">🐢 Slow</button><button class="rb" id="stop" aria-label="Stop">■</button><button class="rb" id="rec">🎙 Record</button></div></div>
    <div class="coach" id="cbar"><svg class="ring" viewBox="0 0 34 34"><circle class="bg" cx="17" cy="17" r="14"/><circle class="fg" id="cring" cx="17" cy="17" r="14"/></svg><div class="cs" id="cst">Listen…<small></small></div><div class="cb"><button id="cagain">↻ Hear again</button><button id="cnext">Next ▶</button><button id="cend">✕ Stop</button></div></div>
    <div class="ra-prog"><i id="rp"></i></div>
-   <div class="read" id="read">${paras.map((h,i)=>`<p class="pg${i?'':' first'}"><span class="pn">${i+1}</span>${h}</p>`+(i===0&&artOf(d)?`<figure class="ill${d.day==='Fri'?' lt':''}"><svg viewBox="0 0 640 220" role="img" aria-label="${esc(artOf(d).cap)}">${artOf(d).svg}</svg><figcaption>${esc(artOf(d).cap)}</figcaption></figure>`:'')+(i===Math.min(2,paras.length-1)&&quoteOf(d)&&paras.length>2?`<blockquote class="pq"><span>“</span>${esc(quoteOf(d))}</blockquote>`:'')).join('')}</div>
+   <div class="read" id="read">${paras.map((h,i)=>`<p class="pg${i?'':' first'}"><span class="pn">${i+1}</span>${h}</p>`+(i===0&&artOf(d)?`<figure class="ill${d.day==='Fri'?' lt':''}"><svg viewBox="0 0 640 220" role="img" aria-label="${esc(artOf(d).cap)}">${artOf(d).svg}</svg><figcaption>${esc(artOf(d).cap)}</figcaption></figure>`:'')).join('')}${d.sum?`<div class="concl"><small>In one sentence</small><p>${esc(d.sum)}</p></div>`:''}</div>
    <div class="ra-foot"><span><span class="vw">Bold words</span> are today's new words. Tap one to see its meaning.</span><audio id="aud" controls hidden></audio><span class="hint" id="nosp" style="margin:0"></span></div>
    <details class="nw nw2 inra" id="nw"><summary>📖 New words in this lesson <span class="cnt">${d.vocab.length} words</span></summary><div class="vocab">${d.vocab.map((v,i)=>`<div class="v" id="v${i}"><div class="hd"><b>${esc(v.word)}</b><span class="ipa">${esc(v.ipa)}</span><button data-v="${i}" aria-label="Say ${esc(v.word)}">🔊</button></div><p>${esc(v.meaning)}</p><p class="ex">“${esc(v.example)}”</p></div>`).join('')}</div></details>
 </div>`}

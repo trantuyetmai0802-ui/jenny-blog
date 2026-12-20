@@ -152,7 +152,8 @@
      "likes": 6,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Instead of criticising people, try to understand why they act the way they do."
   },
   {
    "day": "Tue",
@@ -280,7 +281,8 @@
      "likes": 7,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Give people honest, specific appreciation, because everyone wants to feel important."
   },
   {
    "day": "Wed",
@@ -408,7 +410,8 @@
       }
      ]
     }
-   ]
+   ],
+   "sum": "Be truly interested in others: ask questions, listen well and remember their names."
   },
   {
    "day": "Thu",
@@ -531,7 +534,8 @@
      "likes": 7,
      "replies": []
     }
-   ]
+   ],
+   "sum": "If you want someone to do something, talk about what they want, not what you want."
   },
   {
    "day": "Fri",
@@ -658,7 +662,8 @@
      "likes": 9,
      "replies": []
     }
-   ]
+   ],
+   "sum": "You can't win an argument, so avoid them, and admit it quickly when you are wrong."
   },
   {
    "day": "Sat",
@@ -786,7 +791,8 @@
      "likes": 7,
      "replies": []
     }
-   ]
+   ],
+   "sum": "When you must correct someone, do it kindly and let them keep their dignity."
   },
   {
    "day": "Sun",
@@ -945,7 +951,8 @@
      "The Psychology of Money",
      "Mindset"
     ]
-   }
+   },
+   "sum": "A real smile and a remembered name make people feel welcome before you say a word."
   }
  ]
 }

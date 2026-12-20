@@ -185,7 +185,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Tiny daily improvements look like nothing at first, but over time they multiply into remarkable results."
   },
   {
    "day": "Tue",
@@ -326,7 +327,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Goals tell you where you want to go, but a good daily system is what actually gets you there."
   },
   {
    "day": "Wed",
@@ -480,7 +482,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Decide who you want to become, and prove it to yourself with small wins every day."
   },
   {
    "day": "Thu",
@@ -616,7 +619,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "To build a good habit, make it obvious, attractive, easy and satisfying."
   },
   {
    "day": "Fri",
@@ -752,7 +756,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Don't rely on willpower: shape your surroundings so the good choice is the easy one."
   },
   {
    "day": "Sat",
@@ -889,7 +894,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Start any new habit with a version that takes less than two minutes, and just show up."
   },
   {
    "day": "Sun",
@@ -1075,7 +1081,8 @@
      "likes": 0,
      "replies": []
     }
-   ]
+   ],
+   "sum": "Link each new habit to one you already have, and if you slip once, never miss twice."
   }
  ]
 }
