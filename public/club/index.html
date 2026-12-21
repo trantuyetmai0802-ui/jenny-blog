@@ -590,8 +590,9 @@ function circleBox(c){const slot=s=>{const t=new Date(s.utc);return `<div class=
   <h3 style="margin-top:16px">Vote for next week's book</h3><div class="vote" id="vote">${c.vote.map(v=>`<button data-v="${esc(v)}"><span>${esc(v)}</span><span class="c">…</span></button>`).join('')}</div><p class="hint" id="vmsg"></p></section>`}
 function lessonView(d){
   return `<article class="card"><header class="lhd"><p class="lmeta"><span class="bars"><i></i><i></i><i></i></span>Day ${cur+1} of 7 · ${d.label?'Bonus lesson':'Lesson '+d.n}<span class="bars"><i></i><i></i><i></i></span></p><h2>${esc(d.title)}</h2><div class="orn"><span>✦</span></div></header>
-  <div class="step"><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p>${readBox(d)}</div>
-  <div class="step vstep"><div class="shd"><div class="sk">Step 1 · Watch</div><h3>Today's video</h3><span class="vlen" id="vlen">${d.video?esc(d.video.len):''}</span><p class="hint" id="vcap"></p></div><div class="vid" id="vid"></div></div>
+  <div class="step"><p class="intro">${esc(d.intro)}</p><p class="chap">Reading the book too? Today: <a href="${esc(amz())}" target="_blank" rel="sponsored noopener">${esc(d.chapters)} ↗</a></p></div>
+  <div class="step vstep" id="vstep"><div class="shd"><div class="sk">Step 1 · Watch</div><h3>Today's video</h3><span class="vlen" id="vlen">${d.video?esc(d.video.len):''}</span><p class="hint" id="vcap"></p></div><div class="vid" id="vid"></div></div>
+  <div class="step">${readBox(d)}</div>
   <section class="prac" id="prac"><div class="pk">✅ Step 2</div><h4>Today's practice challenge</h4><p class="ps">${d.tries&&d.tries.length?`${Math.min(4,d.tries.length)} small actions from today's lesson. Tick each one as you do it.`:`Small actions from ${esc(W.title)}. Tick each one as you do it.`}</p>
    ${d.tries&&d.tries.length?'':`<p class="tip">From today's lesson: ${esc(strip(d.try))}</p>`}
    <div id="chal"><p class="ps">Loading today's actions…</p></div>
