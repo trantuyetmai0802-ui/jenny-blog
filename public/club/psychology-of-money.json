@@ -1,0 +1,965 @@
+{
+ "slug": "psychology-of-money",
+ "post": "book-20261209-psychology-of-money",
+ "title": "The Psychology of Money",
+ "author": "Morgan Housel",
+ "isbn10": "0857197681",
+ "cover": "https://covers.openlibrary.org/b/id/15256769-L.jpg",
+ "start": "2026-12-28",
+ "oneLine": "Doing well with money is less about how smart you are and more about how you behave: be patient, be humble and know when you have enough.",
+ "videoAlts": [
+  {
+   "yt": "AFmuSGc4lws",
+   "title": "The Psychology of Money in 8 minutes",
+   "by": "book summary",
+   "len": ""
+  },
+  {
+   "yt": "9aiyFyjriG4",
+   "title": "The Psychology of Money Summary & Review (Animated)",
+   "by": "animated summary",
+   "len": ""
+  },
+  {
+   "yt": "YIuDLMeSohk",
+   "title": "The Psychology of Money Book Summary (Animated)",
+   "by": "animated summary",
+   "len": ""
+  }
+ ],
+ "days": [
+  {
+   "day": "Mon",
+   "title": "No one is crazy about money",
+   "chapters": "Chapter 1",
+   "video": {
+    "yt": "Xh4a-fXY19U",
+    "title": "No One's Crazy (The Psychology of Money, Ch. 1)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "ZNVM6y_S9Bs",
+      "title": "No One's Crazy (The Psychology of Money, Ch. 1)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "This week's book is about money, but you don't need to know anything about finance. Today's idea is simple: we all learned about money from our own life, so nobody's choices are as crazy as they look.",
+   "text": "Imagine two people. One grew up when prices went up every month and savings lost their value. The other grew up when jobs were easy to find and the stock market kept rising. Will they think about money in the same way? Of course not.\n\nMorgan Housel says that our ideas about money come mostly from our own experience, not from books. What happened to our family, our country and our first job feels more real than any number in a report.\n\nThis is why people make choices that look strange to us. A friend keeps all her money in cash. A colleague buys lottery tickets every week. From the outside it looks silly. From the inside, after the life they lived, it can feel completely logical.\n\nHousel's lesson is to be less quick to judge. Before you call someone's money habits crazy, ask what they lived through.\n\nThe same is true for you. Your own fears and hopes about money have a history. When you understand that story, you can decide which parts still help you and which parts you can let go.",
+   "vocab": [
+    {
+     "word": "savings",
+     "ipa": "/ˈseɪ.vɪŋz/",
+     "meaning": "money that you keep and don't spend",
+     "example": "Savings lost their value."
+    },
+    {
+     "word": "value",
+     "ipa": "/ˈvæl.juː/",
+     "meaning": "how much something is worth",
+     "example": "Savings lost their value."
+    },
+    {
+     "word": "experience",
+     "ipa": "/ɪkˈspɪə.ri.əns/",
+     "meaning": "things that have happened to you",
+     "example": "Our ideas about money come mostly from our own experience."
+    },
+    {
+     "word": "logical",
+     "ipa": "/ˈlɒdʒ.ɪ.kəl/",
+     "meaning": "making sense; following clear reasons",
+     "example": "It can feel completely logical."
+    },
+    {
+     "word": "judge",
+     "ipa": "/dʒʌdʒ/",
+     "meaning": "to form an opinion about someone, often too fast",
+     "example": "Be less quick to judge."
+    },
+    {
+     "word": "let go",
+     "ipa": "/let ɡəʊ/",
+     "meaning": "to stop holding on to something",
+     "example": "Which parts you can let go."
+    }
+   ],
+   "questions": [
+    "What did your family teach you about money when you were a child?",
+    "Think of a money habit that looks strange to you. Why might that person do it?",
+    "Which event in your country changed how people think about money?",
+    "Are you more of a saver or a spender? Where does that come from?",
+    "Which part of your money story would you like to let go?"
+   ],
+   "try": "**Write down one money rule** you learned as a child and ask: does it still help me?",
+   "starters": [
+    "In my family, money was…",
+    "Maybe they do it because…",
+    "I am a saver because…"
+   ],
+   "kind": "lesson",
+   "n": 1,
+   "seed": [
+    {
+     "id": "s-mon-0",
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "My grandmother always said: keep some gold at home, banks can close. As a child I thought it was strange. Now I understand she lived through very hard years.",
+     "date": "2026-12-28",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Rosa, Peru",
+       "text": "My grandmother said the same about dollars!"
+      }
+     ]
+    },
+    {
+     "id": "s-mon-3",
+     "q": 5,
+     "name": "Maria, Brazil",
+     "text": "I want to let go of the idea that talking about money is rude. My family never talked about it, and I learned nothing.",
+     "date": "2026-12-28",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-mon-1",
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "My colleague never invests, only cash. I thought it was silly, but her father lost his savings in a crisis. Now it makes sense.",
+     "date": "2026-12-28",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-mon-2",
+     "q": 4,
+     "name": "Yuki, Japan",
+     "text": "I am a saver. My parents always talked about 'just in case'. Sometimes I save too much and forget to enjoy.",
+     "date": "2026-12-28",
+     "likes": 7,
+     "replies": [
+      {
+       "name": "Aisha, Nigeria",
+       "text": "Saving and enjoying, we need both 😊"
+      }
+     ]
+    }
+   ],
+   "sum": "Our money choices come from what we lived through, so try to understand people before you judge them.",
+   "tries": [
+    "**Write down one money rule** you learned as a child.",
+    "**Ask yourself** whether that rule still helps you today.",
+    "**Think of one person** whose money habits annoy you and imagine their history.",
+    "**Tell someone in English** one sentence about your family and money."
+   ]
+  },
+  {
+   "day": "Tue",
+   "title": "Luck and risk",
+   "chapters": "Chapter 2",
+   "video": {
+    "yt": "hnef28eVDss",
+    "title": "Luck and Risk (The Psychology of Money, Ch. 2)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "fR86hQQfT2I",
+      "title": "Luck and Risk (The Psychology of Money, Ch. 2)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "wi6lMHMwhfI",
+      "title": "Luck and Risk (The Psychology of Money, Ch. 2)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Today we look at two invisible forces behind every success and every failure: luck and risk. They help us be fairer to others and kinder to ourselves.",
+   "text": "Bill Gates went to one of the very few schools in the world that had a computer in 1968. He was talented and he worked very hard, but he was also lucky. His school friend Kent Evans was just as smart. Before they finished school, Kent died in a mountain accident. That was risk.\n\nHousel calls luck and risk siblings. Both remind us that results depend on more than our own effort. A good decision can end badly, and a bad decision can end well.\n\nThis changes how we look at success. When someone becomes very rich, we want to copy everything they did. But some of their success may come from luck that we cannot copy. It is wiser to learn from patterns we see in many people than from one extreme story.\n\nIt also changes how we look at failure. A person who failed may have made sensible choices and simply met bad luck.\n\nSo be humble when things go well, and be gentle with yourself and others when they don't. Nobody controls everything.",
+   "vocab": [
+    {
+     "word": "talented",
+     "ipa": "/ˈtæl.ən.tɪd/",
+     "meaning": "having a natural skill",
+     "example": "He was talented and he worked very hard."
+    },
+    {
+     "word": "siblings",
+     "ipa": "/ˈsɪb.lɪŋz/",
+     "meaning": "brothers and sisters",
+     "example": "Housel calls luck and risk siblings."
+    },
+    {
+     "word": "effort",
+     "ipa": "/ˈef.ət/",
+     "meaning": "the work and energy you put into something",
+     "example": "Results depend on more than our own effort."
+    },
+    {
+     "word": "extreme",
+     "ipa": "/ɪkˈstriːm/",
+     "meaning": "very unusual; far from normal",
+     "example": "Learn from patterns, not one extreme story."
+    },
+    {
+     "word": "sensible",
+     "ipa": "/ˈsen.sə.bəl/",
+     "meaning": "reasonable and wise",
+     "example": "They may have made sensible choices."
+    },
+    {
+     "word": "humble",
+     "ipa": "/ˈhʌm.bəl/",
+     "meaning": "not thinking you are better than others",
+     "example": "Be humble when things go well."
+    }
+   ],
+   "questions": [
+    "Tell us about a time when luck helped you.",
+    "Have you ever made a good decision that ended badly?",
+    "Whose success story do you admire? How much luck was in it?",
+    "Why is it dangerous to copy one very rich person?",
+    "How can we be gentle with ourselves after a failure?"
+   ],
+   "try": "**Think of one success** you are proud of and name the luck that helped you.",
+   "starters": [
+    "I was lucky when…",
+    "My decision was good, but…",
+    "I admire… because…"
+   ],
+   "kind": "lesson",
+   "n": 2,
+   "seed": [
+    {
+     "id": "s-tue-2",
+     "q": 4,
+     "name": "Fatima, Morocco",
+     "text": "Because we only see the winners. Many people did the same things and failed, but nobody makes videos about them.",
+     "date": "2026-12-29",
+     "likes": 14,
+     "replies": []
+    },
+    {
+     "id": "s-tue-0",
+     "q": 1,
+     "name": "Hana, South Korea",
+     "text": "I got my first job because my friend was sick on the day of the interview and told me about it. Pure luck!",
+     "date": "2026-12-29",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-tue-3",
+     "q": 5,
+     "name": "Chloe, France",
+     "text": "I say to myself what I would say to a friend: you did your best with what you knew.",
+     "date": "2026-12-29",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-tue-1",
+     "q": 2,
+     "name": "Priya, India",
+     "text": "I chose a safe job with a good company. Six months later the company closed. It was a good decision with a bad ending.",
+     "date": "2026-12-29",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Lan, Vietnam",
+       "text": "That's not your fault. That's risk."
+      }
+     ]
+    }
+   ],
+   "sum": "Luck and risk shape every result, so stay humble in success and gentle in failure.",
+   "tries": [
+    "**Think of one success** you are proud of and name the luck that helped you.",
+    "**Check one success story** you admire: what part could be luck?",
+    "**Forgive yourself** for one past decision that ended badly.",
+    "**Say \"I was lucky\"** out loud in English about something good in your life."
+   ]
+  },
+  {
+   "day": "Wed",
+   "title": "Know when you have enough",
+   "chapters": "Chapter 3",
+   "video": {
+    "yt": "DGFEveBV6r8",
+    "title": "Never Enough (The Psychology of Money, Ch. 3)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "W8P3VFpbeKI",
+      "title": "Never Enough (The Psychology of Money, Ch. 3)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "X-Ts6s7gnao",
+      "title": "Never Enough (The Psychology of Money, Ch. 3)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Today's lesson may be the most important in the book: knowing when you have enough. It sounds easy, but it is one of the hardest money skills of all.",
+   "text": "Some people already have more money than they will ever need, and still they take bigger and bigger risks to get more. Sometimes they lose everything, including their good name and their freedom.\n\nWhy does this happen? Housel says the problem is that the goalposts keep moving. When we reach a goal, we quickly choose a new, bigger one. And because we compare ourselves with people who have more, there is always someone ahead of us.\n\nKnowing when you have enough protects you. It stops you from risking things you already have and really need, such as your health, your family, your reputation and your peace of mind. No amount of extra money is worth losing these.\n\nHaving enough doesn't mean you stop dreaming or stop working. It means you know what you are working for, and you don't let endless wanting push you into foolish choices.\n\nSo the question for today is personal. What would enough look like for you? Not for your neighbour, not for a famous person online, but for you.",
+   "vocab": [
+    {
+     "word": "goalposts",
+     "ipa": "/ˈɡəʊl.pəʊsts/",
+     "meaning": "the target you are trying to reach (from football)",
+     "example": "The goalposts keep moving."
+    },
+    {
+     "word": "compare",
+     "ipa": "/kəmˈpeə/",
+     "meaning": "to look at how two things are similar or different",
+     "example": "We compare ourselves with people who have more."
+    },
+    {
+     "word": "protects",
+     "ipa": "/prəˈtekts/",
+     "meaning": "keeps someone or something safe",
+     "example": "Knowing when you have enough protects you."
+    },
+    {
+     "word": "reputation",
+     "ipa": "/ˌrep.jəˈteɪ.ʃən/",
+     "meaning": "what people think about you",
+     "example": "Your health, your family, your reputation."
+    },
+    {
+     "word": "endless",
+     "ipa": "/ˈend.ləs/",
+     "meaning": "never stopping",
+     "example": "Don't let endless wanting push you."
+    },
+    {
+     "word": "foolish",
+     "ipa": "/ˈfuː.lɪʃ/",
+     "meaning": "not wise; silly",
+     "example": "Endless wanting can push you into foolish choices."
+    }
+   ],
+   "questions": [
+    "What would 'enough' look like for you?",
+    "When do you compare yourself with others the most?",
+    "Have you ever reached a goal and immediately wanted more?",
+    "What would you never risk, even for a lot of money?",
+    "Does social media make it harder to feel you have enough?"
+   ],
+   "try": "**Write down what \"enough\" means** for you in two or three concrete sentences.",
+   "starters": [
+    "For me, enough means…",
+    "I compare myself when…",
+    "I would never risk…"
+   ],
+   "kind": "lesson",
+   "n": 3,
+   "seed": [
+    {
+     "id": "s-wed-0",
+     "q": 1,
+     "name": "Ngoc, Vietnam",
+     "text": "Enough for me: a small flat with no debt, six months of savings, and one trip a year with my mum.",
+     "date": "2026-12-30",
+     "likes": 15,
+     "replies": [
+      {
+       "name": "Amira, Jordan",
+       "text": "This is beautiful and clear."
+      }
+     ]
+    },
+    {
+     "id": "s-wed-1",
+     "q": 2,
+     "name": "Sofia, Italy",
+     "text": "On Instagram, every evening. I see beautiful kitchens and suddenly my kitchen looks ugly 😅",
+     "date": "2026-12-30",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-wed-2",
+     "q": 4,
+     "name": "Emma, Germany",
+     "text": "My health and my evenings with my children. No salary is worth losing them.",
+     "date": "2026-12-30",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-wed-3",
+     "q": 5,
+     "name": "Aisha, Nigeria",
+     "text": "Yes! Before social media I was happy with my life. Now I always see someone with more.",
+     "date": "2026-12-30",
+     "likes": 8,
+     "replies": []
+    }
+   ],
+   "sum": "Decide what enough means for you, and never risk what you need for what you don't.",
+   "tries": [
+    "**Write down what \"enough\" means** for you in two or three sentences.",
+    "**Notice one moment of comparison** today and let it go.",
+    "**List three things** you would never risk for money.",
+    "**Unfollow or mute one account** that always makes you want more."
+   ]
+  },
+  {
+   "day": "Thu",
+   "title": "Compounding needs time",
+   "chapters": "Chapters 4–5",
+   "video": {
+    "yt": "O_QTRvDKE00",
+    "title": "Confounding Compounding (The Psychology of Money, Ch. 4)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "N29pD7AmxcE",
+      "title": "Confounding Compounding (The Psychology of Money, Ch. 4)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "0h1oWrEjO6w",
+      "title": "Confounding Compounding (The Psychology of Money, Ch. 4)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Today's idea works for money, for English and for almost anything you want to grow: small results that keep growing for a long, long time.",
+   "text": "Warren Buffett is one of the richest people in the world. But here is a surprising fact: most of his money came after his sixtieth birthday. He started investing as a boy and simply never stopped.\n\nThis is the power of compounding. Your money earns a little, then that little also starts to earn, and the growth gets bigger every year. At the beginning it feels slow and boring. Only after many years does it become amazing.\n\nHousel says Buffett's secret is not only that he is a good investor. It is that he has been a good investor for a very long time. Time does most of the work.\n\nThere is one condition: you have to survive. Getting money and keeping money are two different skills. If you take so much risk that one bad year forces you to sell everything, compounding stops. So the goal is not the highest return this year. The goal is to stay in the game.\n\nThe same is true for learning English. Fifteen minutes a day looks small. Kept for years, it becomes huge.",
+   "vocab": [
+    {
+     "word": "investing",
+     "ipa": "/ɪnˈves.tɪŋ/",
+     "meaning": "putting money into something to make more money later",
+     "example": "He started investing as a boy."
+    },
+    {
+     "word": "compounding",
+     "ipa": "/kəmˈpaʊn.dɪŋ/",
+     "meaning": "growth that also grows, getting bigger over time",
+     "example": "This is the power of compounding."
+    },
+    {
+     "word": "condition",
+     "ipa": "/kənˈdɪʃ.ən/",
+     "meaning": "something that must be true first",
+     "example": "There is one condition: you have to survive."
+    },
+    {
+     "word": "survive",
+     "ipa": "/səˈvaɪv/",
+     "meaning": "to continue to live or exist after something hard",
+     "example": "You have to survive."
+    },
+    {
+     "word": "return",
+     "ipa": "/rɪˈtɜːn/",
+     "meaning": "the money you earn from an investment",
+     "example": "The goal is not the highest return this year."
+    },
+    {
+     "word": "huge",
+     "ipa": "/hjuːdʒ/",
+     "meaning": "very big",
+     "example": "Kept for years, it becomes huge."
+    }
+   ],
+   "questions": [
+    "What small habit in your life has grown slowly over many years?",
+    "Why do you think compounding is so hard to feel at the beginning?",
+    "What does 'stay in the game' mean for you?",
+    "Is it harder for you to get money or to keep it?",
+    "What would you like to keep doing every day for the next ten years?"
+   ],
+   "try": "**Choose one small daily habit** (money or English) and promise to keep it for 30 days.",
+   "starters": [
+    "Slowly, over the years…",
+    "To stay in the game, I…",
+    "For ten years I would like to…"
+   ],
+   "kind": "lesson",
+   "n": 4,
+   "seed": [
+    {
+     "id": "s-thu-0",
+     "q": 1,
+     "name": "Linh, Vietnam",
+     "text": "Ten minutes of English podcasts every morning on the bus. After three years I can watch films without subtitles.",
+     "date": "2026-12-31",
+     "likes": 16,
+     "replies": [
+      {
+       "name": "Hana, South Korea",
+       "text": "This is so motivating!"
+      }
+     ]
+    },
+    {
+     "id": "s-thu-3",
+     "q": 5,
+     "name": "Maria, Brazil",
+     "text": "Walking 30 minutes every day and reading one page in English before bed.",
+     "date": "2026-12-31",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-thu-1",
+     "q": 2,
+     "name": "Rosa, Peru",
+     "text": "Because the first years show almost nothing. It's like a plant: for a long time you see only soil.",
+     "date": "2026-12-31",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-thu-2",
+     "q": 3,
+     "name": "Yuki, Japan",
+     "text": "Don't make a crazy choice in one bad year. Small and steady is fine.",
+     "date": "2026-12-31",
+     "likes": 7,
+     "replies": []
+    }
+   ],
+   "sum": "Small growth kept for a very long time becomes huge, as long as you stay in the game.",
+   "tries": [
+    "**Choose one small daily habit** and promise to keep it for 30 days.",
+    "**Do it today** and mark it on a calendar.",
+    "**Leave your savings or investments alone** today, whatever the news says.",
+    "**Read one page in English**: your own compounding starts now."
+   ]
+  },
+  {
+   "day": "Fri",
+   "title": "Wealth is what you don't see",
+   "chapters": "Chapters 8–9",
+   "video": {
+    "yt": "umksHL2LuWc",
+    "title": "Wealth Is What You Don't See (The Psychology of Money, Ch. 9)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "Zm2TueSaVR0",
+      "title": "Wealth Is What You Don't See (The Psychology of Money, Ch. 9)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "_UQJLsJNhVY",
+      "title": "Wealth Is What You Don't See (The Psychology of Money, Ch. 9)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Today's lesson changes how we look at expensive cars, big houses and the people who own them. Real wealth is usually hidden.",
+   "text": "When we see someone driving an expensive car, we think, \"That person is rich.\" But what do we really know? Only one thing: they spent a lot of money on a car. They might be rich, or they might be in debt.\n\nHousel explains that being rich and being wealthy are different. Rich means a high income that you can see. Wealth is the money you did not spend. It sits quietly in savings and investments, so nobody can see it.\n\nThis is why wealth is so easy to misunderstand. We see the things people buy, so we copy them. We never see the money people kept, so we never learn that lesson.\n\nHousel also tells a funny story. When he worked as a car valet, he dreamed that people would admire him in a fancy car. Then he noticed that he never looked at the drivers. He only looked at the cars.\n\nThe lesson is simple and a little uncomfortable. Building wealth needs restraint. The easiest way to become wealthy is to spend less than you could, whatever you earn.",
+   "vocab": [
+    {
+     "word": "debt",
+     "ipa": "/det/",
+     "meaning": "money that you owe to someone",
+     "example": "They might be in debt."
+    },
+    {
+     "word": "income",
+     "ipa": "/ˈɪn.kʌm/",
+     "meaning": "money you earn from work",
+     "example": "Rich means a high income that you can see."
+    },
+    {
+     "word": "wealth",
+     "ipa": "/welθ/",
+     "meaning": "a lot of money or things that you keep",
+     "example": "Wealth is the money you did not spend."
+    },
+    {
+     "word": "misunderstand",
+     "ipa": "/ˌmɪs.ʌn.dəˈstænd/",
+     "meaning": "to understand something in the wrong way",
+     "example": "Wealth is easy to misunderstand."
+    },
+    {
+     "word": "admire",
+     "ipa": "/ədˈmaɪə/",
+     "meaning": "to like and respect someone",
+     "example": "People would admire him in a fancy car."
+    },
+    {
+     "word": "restraint",
+     "ipa": "/rɪˈstreɪnt/",
+     "meaning": "controlling yourself; not doing something you want to do",
+     "example": "Building wealth needs restraint."
+    }
+   ],
+   "questions": [
+    "What do you think when you see a very expensive car?",
+    "In your own words, what is the difference between rich and wealthy?",
+    "What did you buy to impress others? Was it worth it?",
+    "Who is someone 'quietly wealthy' that you admire?",
+    "What is one thing you could easily spend less on?"
+   ],
+   "try": "**Skip one purchase** you were going to make to impress others, and save the money.",
+   "starters": [
+    "When I see a big car, I…",
+    "Rich means…, wealthy means…",
+    "I could spend less on…"
+   ],
+   "kind": "lesson",
+   "n": 5,
+   "seed": [
+    {
+     "id": "s-fri-1",
+     "q": 2,
+     "name": "Priya, India",
+     "text": "Rich is what people can see. Wealthy is what you keep when nobody is looking.",
+     "date": "2027-01-01",
+     "likes": 15,
+     "replies": []
+    },
+    {
+     "id": "s-fri-0",
+     "q": 1,
+     "name": "Fatima, Morocco",
+     "text": "Honestly, I used to think 'wow, rich'. Now I will think 'wow, expensive car'.",
+     "date": "2027-01-01",
+     "likes": 13,
+     "replies": [
+      {
+       "name": "Chloe, France",
+       "text": "Ha! Same for me after this lesson."
+      }
+     ]
+    },
+    {
+     "id": "s-fri-2",
+     "q": 3,
+     "name": "Sofia, Italy",
+     "text": "An expensive phone. Nobody cared, and I paid for it for two years.",
+     "date": "2027-01-01",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-fri-3",
+     "q": 5,
+     "name": "Lan, Vietnam",
+     "text": "Coffee outside. I can make good coffee at home and save a lot each month.",
+     "date": "2027-01-01",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Ngoc, Vietnam",
+       "text": "I'll try this too ☕"
+      }
+     ]
+    }
+   ],
+   "sum": "Real wealth is the money you don't spend, so it is usually invisible.",
+   "tries": [
+    "**Skip one purchase** you were going to make to impress others.",
+    "**Move the money you saved** into savings.",
+    "**Notice one expensive thing** today and think: what don't I see?",
+    "**Write one sentence** about the difference between rich and wealthy."
+   ]
+  },
+  {
+   "day": "Sat",
+   "title": "Freedom is the best thing money buys",
+   "chapters": "Chapter 7",
+   "video": {
+    "yt": "fxtGFt3dWzo",
+    "title": "Freedom (The Psychology of Money, Ch. 7)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "6jZojUyXy9U",
+      "title": "Freedom (The Psychology of Money, Ch. 7)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "qLLKmsA267k",
+      "title": "Freedom (The Psychology of Money, Ch. 7)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "What is money really for? Today Housel gives his answer, and it is not a bigger house or a nicer phone. It is control over your own time.",
+   "text": "Housel says that the highest dividend money can pay is freedom: being able to do what you want, when you want, with the people you want, for as long as you want.\n\nThis doesn't need a lot of money. Even small savings can change a lot. With a few months of savings, you can leave a job that makes you unhappy and wait for a better one. You can take time to care for a sick parent. You can say no.\n\nResearch on happiness shows something interesting. People who feel in control of their lives are usually happier than people who simply earn more. Many people today are richer than their grandparents, but they don't feel happier, because they have less control over their days.\n\nSo Housel suggests a different way to think about spending. Before you buy something, ask: will this give me more things, or more freedom? A new bag is nice for a week. A little extra savings can give you choices for years.\n\nMoney that buys time is often the best money you will ever spend, or save.",
+   "vocab": [
+    {
+     "word": "dividend",
+     "ipa": "/ˈdɪv.ɪ.dend/",
+     "meaning": "a reward or benefit you get from something",
+     "example": "The highest dividend money can pay is freedom."
+    },
+    {
+     "word": "freedom",
+     "ipa": "/ˈfriː.dəm/",
+     "meaning": "being able to choose what you do",
+     "example": "The highest dividend money can pay is freedom."
+    },
+    {
+     "word": "research",
+     "ipa": "/rɪˈsɜːtʃ/",
+     "meaning": "careful study to find out new facts",
+     "example": "Research on happiness shows something interesting."
+    },
+    {
+     "word": "control",
+     "ipa": "/kənˈtrəʊl/",
+     "meaning": "the power to decide what happens",
+     "example": "People who feel in control of their lives are happier."
+    },
+    {
+     "word": "suggests",
+     "ipa": "/səˈdʒests/",
+     "meaning": "gives an idea for someone to think about",
+     "example": "Housel suggests a different way to think about spending."
+    },
+    {
+     "word": "choices",
+     "ipa": "/ˈtʃɔɪ.sɪz/",
+     "meaning": "different things you can pick from",
+     "example": "Extra savings can give you choices for years."
+    }
+   ],
+   "questions": [
+    "What would you do with one extra free day every week?",
+    "When did savings (or no savings) change a decision in your life?",
+    "Do you feel in control of your days? Why or why not?",
+    "What did you buy that gave you more freedom?",
+    "Would you choose a higher salary or more free time?"
+   ],
+   "try": "**List three things** you would do with more free time, then pick one small step for this week.",
+   "starters": [
+    "With one free day, I would…",
+    "I feel in control when…",
+    "I would choose… because…"
+   ],
+   "kind": "lesson",
+   "n": 6,
+   "seed": [
+    {
+     "id": "s-sat-1",
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "My savings let me leave a terrible job without fear. It was the best money I ever saved.",
+     "date": "2027-01-02",
+     "likes": 14,
+     "replies": [
+      {
+       "name": "Aisha, Nigeria",
+       "text": "This is exactly Housel's point!"
+      }
+     ]
+    },
+    {
+     "id": "s-sat-0",
+     "q": 1,
+     "name": "Amira, Jordan",
+     "text": "I would paint again. I stopped when I started working, and I miss it.",
+     "date": "2027-01-02",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-sat-3",
+     "q": 5,
+     "name": "Linh, Vietnam",
+     "text": "More free time. I have enough to live, but I have no time to live.",
+     "date": "2027-01-02",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-sat-2",
+     "q": 3,
+     "name": "Hana, South Korea",
+     "text": "Not really. My boss decides most of my day. I want to change this slowly.",
+     "date": "2027-01-02",
+     "likes": 7,
+     "replies": []
+    }
+   ],
+   "sum": "The best thing money can buy is control over your own time.",
+   "tries": [
+    "**List three things** you would do with more free time.",
+    "**Pick one small step** towards one of them this week.",
+    "**Before one purchase**, ask: more things or more freedom?",
+    "**Protect one hour** of today just for you."
+   ]
+  },
+  {
+   "day": "Sun",
+   "label": "Bonus",
+   "title": "Save money and leave room for error",
+   "chapters": "Chapters 10 and 13 (optional)",
+   "video": {
+    "yt": "x0bl_T1lsbI",
+    "title": "Save Money (The Psychology of Money, Ch. 10)",
+    "by": "chapter summary",
+    "len": "",
+    "alts": [
+     {
+      "yt": "DiIO7vINvJE",
+      "title": "Save Money (The Psychology of Money, Ch. 10)",
+      "by": "chapter summary",
+      "len": ""
+     },
+     {
+      "yt": "n4kUpMmmBzc",
+      "title": "Save Money (The Psychology of Money, Ch. 10)",
+      "by": "chapter summary",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Our last lesson of the week brings everything together: save without a special reason, and always plan for things to go differently than you expect.",
+   "text": "Most people save for something: a car, a holiday, a wedding. Housel's advice is a little unusual. Save even when you don't have a reason.\n\nWhy? Because life is full of surprises. A job can disappear. A parent can get sick. A wonderful opportunity can appear and need quick action. Savings give you a cushion for the bad surprises and a chance to say yes to the good ones.\n\nYou don't need a high income to do this. Housel says your savings rate depends more on your ego and your expectations than on your salary. If you want less to show off, you need less money.\n\nThe second idea is room for error. Smart plans fail because the world doesn't follow our plans. So build a margin of safety: keep some money you will not touch, don't borrow too much, and expect that some things will go wrong. Then a bad year is only a bad year, not a disaster.\n\nThis week we learned that money is about behaviour. Be humble, be patient, know your enough, and leave a little space for life to surprise you.",
+   "vocab": [
+    {
+     "word": "unusual",
+     "ipa": "/ʌnˈjuː.ʒu.əl/",
+     "meaning": "different from what is normal",
+     "example": "Housel's advice is a little unusual."
+    },
+    {
+     "word": "opportunity",
+     "ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+     "meaning": "a good chance to do something",
+     "example": "A wonderful opportunity can appear."
+    },
+    {
+     "word": "cushion",
+     "ipa": "/ˈkʊʃ.ən/",
+     "meaning": "something that protects you from a hard hit",
+     "example": "Savings give you a cushion for the bad surprises."
+    },
+    {
+     "word": "ego",
+     "ipa": "/ˈiː.ɡəʊ/",
+     "meaning": "how important you feel; your pride",
+     "example": "Your savings rate depends more on your ego."
+    },
+    {
+     "word": "expectations",
+     "ipa": "/ˌek.spekˈteɪ.ʃənz/",
+     "meaning": "what you think should happen or should have",
+     "example": "It depends on your ego and your expectations."
+    },
+    {
+     "word": "margin of safety",
+     "ipa": "/ˈmɑː.dʒɪn əv ˈseɪf.ti/",
+     "meaning": "extra space that protects you if something goes wrong",
+     "example": "Build a margin of safety."
+    }
+   ],
+   "questions": [
+    "Do you save for a reason, or just in case?",
+    "Tell us about a surprise (good or bad) where savings helped, or would have helped.",
+    "How does ego change the way we spend?",
+    "What is your 'margin of safety' in life, not only with money?",
+    "Looking back at this week, which lesson will you keep?"
+   ],
+   "try": "**Move a small amount** into savings today, with no special reason.",
+   "starters": [
+    "I save because…",
+    "Savings helped me when…",
+    "This week I learned…"
+   ],
+   "kind": "lesson",
+   "n": 7,
+   "seed": [
+    {
+     "id": "s-sun-3",
+     "q": 5,
+     "name": "Priya, India",
+     "text": "Knowing when I have enough. I wrote my 'enough' and put it on my fridge.",
+     "date": "2027-01-03",
+     "likes": 13,
+     "replies": []
+    },
+    {
+     "id": "s-sun-0",
+     "q": 1,
+     "name": "Rosa, Peru",
+     "text": "Just in case. Last year my car broke and I paid without stress. I felt so free.",
+     "date": "2027-01-03",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-sun-1",
+     "q": 3,
+     "name": "Chloe, France",
+     "text": "When I want to impress people, I spend more. When I don't care, I spend less and feel lighter.",
+     "date": "2027-01-03",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-sun-2",
+     "q": 4,
+     "name": "Maria, Brazil",
+     "text": "I always leave 30 minutes early. Traffic, rain, a lost key: I am never late now.",
+     "date": "2027-01-03",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Yuki, Japan",
+       "text": "A time margin of safety! Love it."
+      }
+     ]
+    }
+   ],
+   "circle": {
+    "slots": [],
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
+    ],
+    "vote": []
+   },
+   "sum": "Save even without a reason and leave room for error, because life will surprise you.",
+   "tries": [
+    "**Move a small amount** into savings with no special reason.",
+    "**Add one margin of safety**: leave 15 minutes early or keep a little cash for emergencies.",
+    "**Write your top lesson** from this week in one English sentence.",
+    "**Share one idea** from the book with a friend or family member."
+   ]
+  }
+ ]
+}
