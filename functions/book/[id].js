@@ -1,4 +1,4 @@
-import { byFame, seoTitle, visiblePosts, headTags, fill, html, esc, md, description, template, redirectToMain, siteUrl, SITE, HOME_DESC } from "../../lib/pages.js";
+import { bookExtras, byFame, seoTitle, visiblePosts, headTags, fill, html, esc, md, description, template, redirectToMain, siteUrl, SITE, HOME_DESC } from "../../lib/pages.js";
 
 export async function onRequestGet({ request: req, env, params }) {
   const go = redirectToMain(env, req);
@@ -29,12 +29,13 @@ export async function onRequestGet({ request: req, env, params }) {
     ...(b && b.cover ? { image: b.cover } : {}),
     ...(b ? { about: { "@type": "Book", name: b.title, author: { "@type": "Person", name: b.author }, ...(b.isbn13 || b.isbn10 ? { isbn: b.isbn13 || b.isbn10 } : {}) } } : {}),
   };
+  const extra = bookExtras(p);
   const rel = posts.filter((x) => x !== p && x.book && x.genre === p.genre).sort(byFame).slice(0, 6);
   const related = rel.length
     ? `<h2>More book summaries like this</h2><ul>${rel.map((x) => `<li><a href="/book/${esc(x.id)}">${esc(seoTitle(x))}</a></li>`).join("")}</ul>`
     : "";
   const main = `<article class="post paper" style="margin-top:120px"><h1>${esc(p.title)}</h1>${
     b ? `<p class="by">${esc(b.title)} — by ${esc(b.author)}</p>` : ""
-  }<div class="prose">${md(p.body)}</div>${related}<p><a href="/">More book summaries on ${SITE}</a></p></article>`;
-  return html(fill(tpl, headTags(env, { title, desc, url: canonical, image: b && b.cover, type: "article", jsonld }), main));
+  }<div class="prose">${md(p.body)}</div>${extra.html}${related}<p><a href="/">More book summaries on ${SITE}</a></p></article>`;
+  return html(fill(tpl, headTags(env, { title, desc, url: canonical, image: b && b.cover, type: "article", jsonld: extra.faq ? [jsonld, extra.faq] : jsonld }), main));
 }

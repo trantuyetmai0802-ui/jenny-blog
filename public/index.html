@@ -462,6 +462,7 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .rbox .dform{margin-top:10px}.rbox .dt1{min-height:64px}
 .dempty{padding:14px 0}
 .dsh .nm{font-size:15px;color:var(--ink)}
+.fq{margin:34px 0 8px}.fq h3{font-size:1.15rem;margin:0 0 10px}.fq details{border-top:1px solid #e3ddd0;padding:2px 0}.fq details:last-child{border-bottom:1px solid #e3ddd0}.fq summary{cursor:pointer;font-weight:600;padding:12px 26px 12px 0;list-style:none;position:relative}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";position:absolute;right:4px;top:9px;font-size:1.3rem;color:#8a8577}.fq details[open] summary::after{content:"–"}.fq details>div{padding:0 0 12px;color:#3a4152}.fq details p{margin:.4em 0}.fq ul,.fq ol{margin:.3em 0 .6em;padding-left:1.3em}
 .rv{margin-top:36px!important;padding:24px 22px 18px!important;border:0!important;border-radius:16px;background:#fffaf0;box-shadow:0 2px 0 rgba(28,34,64,.06),0 10px 28px rgba(28,34,64,.10);border-top:5px solid #5b7458!important}
 .rv>h3{display:flex;align-items:center;gap:10px;font-size:26px!important}.rv .dic{font-size:26px}
 .dcnt{font:800 13px/1 "Be Vietnam Pro",sans-serif;padding:5px 9px;border-radius:999px;background:#5b7458;color:#fff}.dcnt:empty{display:none}
@@ -891,6 +892,17 @@ function best(g){
   $('#bkMore')?.addEventListener('click',e=>{document.querySelectorAll('.bkl li[hidden]').forEach(x=>x.hidden=false);e.target.closest('.bkm').remove()});
   mountCanvas();nlWire('');document.title=`The Best ${name} Books (${list.length} Summaries) | `+(st.site.name||'5 Book Lessons');
 }
+function faqH(p){const b=p.book;if(!b)return'';const sec=n=>{const m=p.body.match(new RegExp('^## '+n+'\\s*\\n([\\s\\S]*?)(?=^## |$(?![\\s\\S]))','mi'));return m?m[1].replace(/^>.*$/gm,'').trim():''};
+  const P=t=>t.split(/\n\s*\n/).map(x=>`<p>${inline(esc(x.trim()))}</p>`).join(''),L=a=>`<ul>${a.map(x=>`<li>${inline(esc(x))}</li>`).join('')}</ul>`;
+  const ls=[...p.body.matchAll(/^## Lesson \d+:\s*(.+)$/gm)].map(m=>m[1].trim()),q=[];
+  const one=sec('The book in one sentence'),who=sec('Who should read it'),tk=sec('The takeaway');
+  if(one)q.push([`What is ${b.title} about?`,P(one)]);
+  if(ls.length)q.push([`What are the main lessons of ${b.title}?`,`<ol>${ls.map(x=>`<li>${inline(esc(x))}</li>`).join('')}</ol>`]);
+  if(who)q.push([`Who should read ${b.title}?`,P(who)]);
+  if(tk)q.push([`Is ${b.title} by ${b.author} worth reading?`,P(tk)]);
+  const sets=(Array.isArray(p.tryMore)?p.tryMore:[]).filter(r=>Array.isArray(r)&&r.length);
+  if(sets.length)q.push([`More challenges from ${b.title} for this week`,sets.map((r,i)=>`<p><b>Day ${i+2}</b></p>${L(r)}`).join('')]);
+  return q.length?`<section class="fq" data-sec="faq"><h3>${esc(b.title)}: questions readers ask</h3>${q.map(([k,a])=>`<details><summary>${esc(k)}</summary><div>${a}</div></details>`).join('')}</section>`:''}
 function post(id){
   const i=st.posts.findIndex(p=>p.id===id),p=st.posts[i];
   if(!p){$('#view').innerHTML=hero('small','')+`<p class="empty">${st.loaded?'Post not found. <a href="#home">Back home</a>':'Loading…'}</p>`;mountCanvas();return}
@@ -901,7 +913,7 @@ function post(id){
   const glance=lessons.length?`<div class="glance" data-sec="glance"><h3>At a glance</h3><ol>${lessons.map(([n,t])=>`<li><button data-l="${esc(n)}">${inline(esc(t))}</button></li>`).join('')}</ol>${/\n## Try this today/.test(p.body)?'<button class="gtry" type="button">Jump to today’s practice ↓</button>':''}</div>`:'';
   const rel=st.posts.filter(x=>x!==p&&gOf(x)===g&&x.book).sort(byFame).slice(0,3);
   const relH=b&&rel.length?`<section class="rel" data-sec="rel"><h3>More from the ${esc(gName(g))} shelf</h3><div class="rg">${rel.map(x=>`<a href="/book/${esc(x.id)}">${cw(x.book,'',g)}<b>${esc(x.book.title)}</b><small>${esc(x.book.author)}</small></a>`).join('')}</div></section>`:'';
-  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${nlBox(p.id)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
+  $('#view').innerHTML=hero('small','')+`<div id="prog"></div><article class="post paper">${stroke(p.color||'#3d5a95')}${head}${glance}<div class="prose" id="prose">${md(p.body)}</div>${faqH(p)}${st.edit?`<div class="acts"><a class="btn" href="#write-${esc(p.id)}">Edit</a><button class="btn" id="unpub">Move to drafts</button><button class="btn red" id="del">Delete</button></div>`:''}${shareH(p)}${nlBox(p.id)}${relH}<section class="rv" id="reviews" data-sec="reviews"><h3><span class="dic">💬</span>Reader discussion <span class="dcnt" id="dcnt"></span></h3><div id="rvl"><p class="dt">Loading the discussion…</p></div></section><nav class="pn">${pv?`<a href="/book/${esc(pv.id)}"><small>← Previous</small>${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="/book/${esc(nx.id)}" style="text-align:right"><small>Next →</small>${esc(nx.title)}</a>`:''}</nav></article>${b?`<div class="sbuy" id="sbuy">${cw(b,'',g)}<b>${esc(b.title)}</b>${buy(b,'Get the book')}</div>`:''}`;
   mountCanvas();enhance(p);shareWire(p);nlWire(p.id);clubBoxLoad(p);track.sections();document.title=seoTitle(p)+' | '+(st.site.name||'5 Book Lessons');
   document.getElementById('dteaser')?.addEventListener('click',()=>$('#reviews')?.scrollIntoView({behavior:'smooth',block:'start'}));document.getElementById('chalB')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelector('.glance .gtry')?.addEventListener('click',()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('.glance button[data-l]').forEach(x=>x.addEventListener('click',()=>document.getElementById('l-'+x.dataset.l)?.scrollIntoView({behavior:'smooth',block:'start'})));
   if(/[?&]try=1/.test(location.search))setTimeout(()=>document.querySelector('.prose .try')?.scrollIntoView({behavior:'smooth',block:'start'}),400);
