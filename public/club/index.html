@@ -374,7 +374,7 @@ const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const TODAY=(location.search.match(/[?&]today=(\d{4}-\d\d-\d\d)/)||[])[1];
 const NOW=()=>TODAY?new Date(TODAY+'T'+new Date().toTimeString().slice(0,8)):new Date();
 let WEEK=(location.pathname.match(/^\/club\/([a-z0-9-]+)\/?$/)||[])[1]||'', KEY, WEEKS=[];
-const amz=()=>'https://www.amazon.com/dp/'+W.isbn10+(tag?'?tag='+encodeURIComponent(tag):'');
+const amz=()=>W.isbn10?'https://www.amazon.com/dp/'+W.isbn10+(tag?'?tag='+encodeURIComponent(tag):''):'https://www.amazon.com/s?k='+encodeURIComponent(W.title+' '+W.author)+(tag?'&tag='+encodeURIComponent(tag):'');
 let W, cur=0, level=localStorage.getItem('club-level')||'new', tag='';
 let S={};
 function initState(){KEY='club-'+WEEK;S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}S.done=S.done||{};S.tried=S.tried||{}}
