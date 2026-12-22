@@ -11,82 +11,90 @@
  "days": [
   {
    "day": "Mon",
-   "title": "Let morning light set your body clock",
-   "chapters": "Protocols for Sleep and for Light",
+   "title": "Protocols for Sleep",
+   "chapters": "Chapter 1",
    "video": {
-    "yt": "WDv4AWk0J3U",
-    "title": "How to Feel Energized & Sleep Better With One Morning Activity",
-    "by": "Huberman Lab Clips",
-    "len": ""
+    "yt": "AKGrmY8OSHM",
+    "title": "NSDR (Non-Sleep Deep Rest) with Dr. Andrew Huberman",
+    "by": "Virtusan",
+    "len": "10:49",
+    "alts": [
+     {
+      "yt": "KHIbgSN2qAU",
+      "title": "10 Minute Non-Sleep Deep Rest (NSDR)",
+      "by": "Huberman Lab Clips",
+      "len": ""
+     }
+    ]
    },
-   "intro": "This week's book is about your body, in simple words. We start with something free that is waiting outside your door every morning: daylight.",
-   "text": "Do you feel tired in the morning and wide awake at night? Andrew Huberman, a brain scientist, says the answer may be light.\n\nDeep inside your brain there is a small clock. It tells your body when to wake up and when to sleep. But this clock needs a signal every day, and the strongest signal is light.\n\nSo his first piece of advice is very simple. Go outside in the first hour after you wake up. On a sunny day, about ten minutes is enough. On a cloudy day, stay a little longer. You don't need to look at the sun, and you should never stare at it. Just be outside with the sky above you.\n\nIn the evening, do the opposite. Turn off the bright lights on the ceiling and use a small lamp. Put your phone away before bed. Darkness tells your brain that the day is over.\n\nBright mornings and dark evenings work together. You can start tomorrow. Take your coffee to the balcony, walk the dog, or stand in the garden and enjoy the fresh air.",
+   "intro": "This week's book is about your body, in simple words. It has seven chapters, so we learn one chapter a day. We start with the one that helps all the others: sleep.",
+   "text": "What do you need for a good night? Many people think about the bed or the pillow. Andrew Huberman, a brain scientist, says that good sleep starts many hours earlier.\n\nFirst, think about coffee. Caffeine can stay in your body for a long time, even when you don't feel it anymore. So drink your last coffee early in the day, not in the late afternoon.\n\nSecond, help your body to cool down. Your body needs to be a little cooler to sleep well. Keep your bedroom cool and dark. A warm shower before bed can help too, because your body loses heat after it.\n\nThird, turn off your screens at least one hour before bed. Read a paper book, talk to your family, or listen to soft music.\n\nAnd what if you still have a bad night? Huberman suggests a deep rest during the day. Lie down, close your eyes and listen to a calm voice for ten to thirty minutes. You don't need to fall asleep. It does not replace real sleep, but it can help you feel fresh again.\n\nChoose one of these ideas tonight, and be patient with yourself.",
    "vocab": [
     {
-     "word": "signal",
-     "ipa": "/ˈsɪɡ.nəl/",
-     "meaning": "a sign that tells someone or something what to do",
-     "example": "The strongest signal is light."
+     "word": "pillow",
+     "ipa": "/ˈpɪl.əʊ/",
+     "meaning": "the soft thing you put under your head in bed",
+     "example": "Many people think about the bed or the pillow."
     },
     {
-     "word": "advice",
-     "ipa": "/ədˈvaɪs/",
-     "meaning": "an opinion about what someone should do",
-     "example": "His first piece of advice is very simple."
+     "word": "caffeine",
+     "ipa": "/ˈkæf.iːn/",
+     "meaning": "the thing in coffee and tea that keeps you awake",
+     "example": "Caffeine can stay in your body for a long time."
     },
     {
-     "word": "stare",
-     "ipa": "/steə/",
-     "meaning": "to look at something for a long time",
-     "example": "You should never stare at the sun."
+     "word": "cool down",
+     "ipa": "/kuːl daʊn/",
+     "meaning": "to become less hot",
+     "example": "Help your body to cool down."
     },
     {
-     "word": "opposite",
-     "ipa": "/ˈɒp.ə.zɪt/",
-     "meaning": "completely different",
-     "example": "In the evening, do the opposite."
+     "word": "screens",
+     "ipa": "/skriːnz/",
+     "meaning": "the front part of phones, computers and TVs",
+     "example": "Turn off your screens at least one hour before bed."
     },
     {
-     "word": "ceiling",
-     "ipa": "/ˈsiː.lɪŋ/",
-     "meaning": "the top part of a room, above your head",
-     "example": "Turn off the bright lights on the ceiling."
+     "word": "replace",
+     "ipa": "/rɪˈpleɪs/",
+     "meaning": "to take the place of something",
+     "example": "It does not replace real sleep."
     },
     {
-     "word": "darkness",
-     "ipa": "/ˈdɑːk.nəs/",
-     "meaning": "when there is little or no light",
-     "example": "Darkness tells your brain that the day is over."
+     "word": "patient",
+     "ipa": "/ˈpeɪ.ʃənt/",
+     "meaning": "able to wait calmly",
+     "example": "Be patient with yourself."
     }
    ],
    "questions": [
-    "What do you usually do in the first hour after you wake up?",
-    "Are you a morning person or a night person?",
-    "How much time do you spend outside on a normal day?",
-    "What makes it hard for you to put your phone away at night?",
-    "How could you get more morning light where you live?"
+    "What time do you usually go to bed?",
+    "What do you do in the last hour before you sleep?",
+    "When do you drink your last coffee or tea of the day?",
+    "What helps you after a night of bad sleep?",
+    "Do people in your country take naps?"
    ],
-   "try": "**Go outside for ten minutes** in the first hour after you wake up.",
+   "try": "**Turn off your screens** one hour before bed tonight.",
    "starters": [
-    "When I wake up, I…",
-    "I am a morning person because…",
-    "I could get more light by…"
+    "I usually go to bed at…",
+    "Before I sleep, I…",
+    "After a bad night, I…"
    ],
    "kind": "lesson",
    "n": 1,
    "seed": [],
-   "sum": "Get bright light in the morning and keep your evenings dark, so your body knows when to sleep.",
+   "sum": "Good sleep starts hours before bed: less late coffee, a cool dark room and no screens in the last hour.",
    "tries": [
-    "**Go outside for ten minutes** in the first hour after you wake up.",
-    "**Open the curtains** as soon as you get out of bed.",
-    "**Use a small lamp** in the evening, not the bright ceiling light.",
-    "**Leave your phone outside the bedroom** tonight."
+    "**Drink your last coffee or tea** before the afternoon today.",
+    "**Turn off your screens** one hour before bed.",
+    "**Make your bedroom cool and dark** tonight.",
+    "**Lie down for ten minutes** with your eyes closed if you feel tired."
    ]
   },
   {
    "day": "Tue",
-   "title": "Train three ways, and walk every day",
-   "chapters": "Protocols for Exercise",
+   "title": "Protocols for Exercise",
+   "chapters": "Chapter 2",
    "video": {
     "yt": "bqt7qh5oq38",
     "title": "How to Build Your Weekly Workout Program",
@@ -159,8 +167,8 @@
   },
   {
    "day": "Wed",
-   "title": "Use your breath to calm down fast",
-   "chapters": "Protocols for Stress Control",
+   "title": "Protocols for Stress Control",
+   "chapters": "Chapter 3",
    "video": {
     "yt": "rBdhqBGqiMc",
     "title": "Reduce Anxiety & Stress with the Physiological Sigh",
@@ -241,8 +249,8 @@
   },
   {
    "day": "Thu",
-   "title": "Build meals from simple, whole foods",
-   "chapters": "Protocols for Nutrition",
+   "title": "Protocols for Nutrition",
+   "chapters": "Chapter 4",
    "video": {
     "yt": "eAD31MVUQQE",
     "title": "Simple Tool to Make Better Food Choices",
@@ -315,8 +323,83 @@
   },
   {
    "day": "Fri",
-   "title": "Treat mistakes and rest as part of learning",
-   "chapters": "Protocols for Focus",
+   "title": "Protocols for Light",
+   "chapters": "Chapter 5",
+   "video": {
+    "yt": "WDv4AWk0J3U",
+    "title": "How to Feel Energized & Sleep Better With One Morning Activity",
+    "by": "Huberman Lab Clips",
+    "len": ""
+   },
+   "intro": "Today's chapter is about something free that is waiting outside your door every morning: daylight.",
+   "text": "Do you feel tired in the morning and wide awake at night? Huberman says the answer may be light.\n\nDeep inside your brain there is a small clock. It tells your body when to wake up and when to sleep. But this clock needs a signal every day, and the strongest signal is light.\n\nSo his advice is very simple. Go outside in the first hour after you wake up. On a sunny day, about ten minutes is enough. On a cloudy day, stay a little longer. You don't need to look at the sun, and you should never stare at it. Just be outside with the sky above you.\n\nIn the evening, do the opposite. Turn off the bright lights on the ceiling and use a small lamp. Put your phone away before bed. Darkness tells your brain that the day is over.\n\nBright mornings and dark evenings work together. You can start tomorrow. Take your coffee to the balcony, walk the dog, or stand in the garden and enjoy the fresh air.",
+   "vocab": [
+    {
+     "word": "signal",
+     "ipa": "/ˈsɪɡ.nəl/",
+     "meaning": "a sign that tells someone or something what to do",
+     "example": "The strongest signal is light."
+    },
+    {
+     "word": "advice",
+     "ipa": "/ədˈvaɪs/",
+     "meaning": "an opinion about what someone should do",
+     "example": "His advice is very simple."
+    },
+    {
+     "word": "stare",
+     "ipa": "/steə/",
+     "meaning": "to look at something for a long time",
+     "example": "You should never stare at the sun."
+    },
+    {
+     "word": "opposite",
+     "ipa": "/ˈɒp.ə.zɪt/",
+     "meaning": "completely different",
+     "example": "In the evening, do the opposite."
+    },
+    {
+     "word": "ceiling",
+     "ipa": "/ˈsiː.lɪŋ/",
+     "meaning": "the top part of a room, above your head",
+     "example": "Turn off the bright lights on the ceiling."
+    },
+    {
+     "word": "darkness",
+     "ipa": "/ˈdɑːk.nəs/",
+     "meaning": "when there is little or no light",
+     "example": "Darkness tells your brain that the day is over."
+    }
+   ],
+   "questions": [
+    "What do you usually do in the first hour after you wake up?",
+    "Are you a morning person or a night person?",
+    "How much time do you spend outside on a normal day?",
+    "What makes it hard for you to put your phone away at night?",
+    "How could you get more morning light where you live?"
+   ],
+   "try": "**Go outside for ten minutes** in the first hour after you wake up.",
+   "starters": [
+    "When I wake up, I…",
+    "I am a morning person because…",
+    "I could get more light by…"
+   ],
+   "kind": "lesson",
+   "n": 5,
+   "seed": [],
+   "sum": "Get bright light in the morning and keep your evenings dark, so your body knows when to sleep.",
+   "tries": [
+    "**Go outside for ten minutes** in the first hour after you wake up.",
+    "**Open the curtains** as soon as you get out of bed.",
+    "**Use a small lamp** in the evening, not the bright ceiling light.",
+    "**Leave your phone outside the bedroom** tonight."
+   ]
+  },
+  {
+   "day": "Sat",
+   "label": "Bonus",
+   "title": "Protocols for Focus",
+   "chapters": "Chapter 6",
    "video": {
     "yt": "6f6146fuZSI",
     "title": "Expect and Embrace Errors",
@@ -377,7 +460,7 @@
     "I study best when…"
    ],
    "kind": "lesson",
-   "n": 5,
+   "n": 6,
    "seed": [],
    "sum": "Mistakes show your brain what to change, and rest and sleep help the change to stay.",
    "tries": [
@@ -388,93 +471,10 @@
    ]
   },
   {
-   "day": "Sat",
-   "label": "Bonus",
-   "title": "Rest your body without sleeping",
-   "chapters": "Protocols for Sleep and for Stress Control",
-   "video": {
-    "yt": "AKGrmY8OSHM",
-    "title": "NSDR (Non-Sleep Deep Rest) with Dr. Andrew Huberman",
-    "by": "Virtusan",
-    "len": "10:49",
-    "alts": [
-     {
-      "yt": "KHIbgSN2qAU",
-      "title": "10 Minute Non-Sleep Deep Rest (NSDR)",
-      "by": "Huberman Lab Clips",
-      "len": ""
-     }
-    ]
-   },
-   "intro": "A bonus lesson for busy people. Huberman teaches a kind of deep rest you can do while you are still awake. All you need is a quiet place to lie down.",
-   "text": "Sometimes we sleep badly. Sometimes the afternoon feels endless, and we reach for one more coffee. Huberman suggests another choice, called non-sleep deep rest, or NSDR for short.\n\nThe idea comes from an old practice called yoga nidra. You lie down, close your eyes and listen to a calm voice. The voice asks you to breathe slowly and to feel different parts of your body, from your feet to your face. You stay awake, but your body becomes very relaxed.\n\nA session can be ten to thirty minutes long. It does not replace a good night of sleep. But after a bad night, or in the middle of a hard day, it can help you feel fresh again.\n\nMany of us find it difficult to rest. We feel guilty when we are not doing something useful. But rest is useful. A phone battery needs time to charge, and so do we.\n\nThis weekend, give yourself ten quiet minutes. Tell your family that you are busy. Lie down, close your eyes and do nothing at all. It may be the kindest thing you do today.",
-   "vocab": [
-    {
-     "word": "endless",
-     "ipa": "/ˈend.ləs/",
-     "meaning": "seeming to never finish",
-     "example": "Sometimes the afternoon feels endless."
-    },
-    {
-     "word": "lie down",
-     "ipa": "/laɪ daʊn/",
-     "meaning": "to put your body flat, for example on a bed",
-     "example": "You lie down, close your eyes and listen."
-    },
-    {
-     "word": "relaxed",
-     "ipa": "/rɪˈlækst/",
-     "meaning": "calm and not worried or tight",
-     "example": "Your body becomes very relaxed."
-    },
-    {
-     "word": "replace",
-     "ipa": "/rɪˈpleɪs/",
-     "meaning": "to take the place of something",
-     "example": "It does not replace a good night of sleep."
-    },
-    {
-     "word": "guilty",
-     "ipa": "/ˈɡɪl.ti/",
-     "meaning": "feeling bad because you think you did something wrong",
-     "example": "We feel guilty when we are not doing something useful."
-    },
-    {
-     "word": "charge",
-     "ipa": "/tʃɑːdʒ/",
-     "meaning": "to fill a battery with power",
-     "example": "A phone battery needs time to charge."
-    }
-   ],
-   "questions": [
-    "How do you like to rest at the weekend?",
-    "Do you feel guilty when you do nothing? Why?",
-    "What do you do after a night of bad sleep?",
-    "Do people in your country take naps?",
-    "Where is your favourite quiet place?"
-   ],
-   "try": "**Lie down for ten minutes** with your eyes closed and no phone.",
-   "starters": [
-    "At the weekend, I like to…",
-    "I feel guilty when…",
-    "My favourite quiet place is…"
-   ],
-   "kind": "lesson",
-   "n": 6,
-   "seed": [],
-   "sum": "Deep rest is not lazy: ten quiet minutes can help you feel fresh again.",
-   "tries": [
-    "**Lie down for ten minutes** with your eyes closed.",
-    "**Relax your body slowly**, from your feet to your face.",
-    "**Say no to one small task** and rest instead.",
-    "**Notice how you feel** after you rest, and write one word."
-   ]
-  },
-  {
    "day": "Sun",
    "label": "Bonus",
-   "title": "Write it out, then choose one protocol",
-   "chapters": "Protocols for Personal Growth",
+   "title": "Protocols for Personal Growth",
+   "chapters": "Chapter 7",
    "video": {
     "yt": "XsHIV9PxAV4",
     "title": "The expressive writing method",
@@ -482,7 +482,7 @@
     "len": ""
    },
    "intro": "Our last lesson is a quiet one. We learn how writing can help us with difficult feelings, and then we choose one habit to keep from this week.",
-   "text": "Some feelings stay inside us for a long time. We don't talk about them, but they are still there. In the last part of his book, Huberman shares a writing exercise based on the work of the psychologist James Pennebaker.\n\nIt works like this. For four days, you write for fifteen to twenty minutes about something difficult in your life. You write what happened, how you felt and how you feel now. Don't worry about grammar or spelling. Nobody needs to read it. You can even throw the paper away.\n\nWriting can be hard, and you may feel a little sad afterwards. That is normal. But if a memory is very painful, don't do this alone. Talk to a doctor or a therapist first.\n\nNow let's look back at our week. We learned about morning light, movement, breathing, simple food, learning and rest. Please don't try to do everything at once.\n\nHuberman invites us to be curious, like a scientist. Choose one protocol. Try it for a week and watch what changes. If it helps you, keep it. If it doesn't, choose another one.",
+   "text": "Some feelings stay inside us for a long time. We don't talk about them, but they are still there. In the last part of his book, Huberman shares a writing exercise based on the work of the psychologist James Pennebaker.\n\nIt works like this. For four days, you write for fifteen to twenty minutes about something difficult in your life. You write what happened, how you felt and how you feel now. Don't worry about grammar or spelling. Nobody needs to read it. You can even throw the paper away.\n\nWriting can be hard, and you may feel a little sad afterwards. That is normal. But if a memory is very painful, don't do this alone. Talk to a doctor or a therapist first.\n\nNow let's look back at our week. We learned about sleep, movement, breathing, simple food, light and focus. Please don't try to do everything at once.\n\nHuberman invites us to be curious, like a scientist. Choose one protocol. Try it for a week and watch what changes. If it helps you, keep it. If it doesn't, choose another one.",
    "vocab": [
     {
      "word": "psychologist",
