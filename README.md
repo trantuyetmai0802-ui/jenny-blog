@@ -77,12 +77,7 @@ Không có khoá này thì mỗi bài vẫn có 3 bộ viết sẵn (1 trong bà
    Không cần điền Redirect URI.
 5. **Create**, chép **Client ID** vào biến `GOOGLE_CLIENT_ID` ở Bước 5.
 
-## Bước 7 — Chuyển dữ liệu từ Netlify
-1. Mở trang mới, đăng nhập bằng email admin, vào **Dashboard**.
-2. Mở mục **Move data from the old Netlify site**, giữ địa chỉ `https://5booklessons.netlify.app`, bấm **Import**.
-   Làm lại nhiều lần cũng không sao. Nếu đã đăng nhập hơn 1 giờ, đăng nhập lại trước để chép được cả bản nháp.
-
-## Bước 8 — Mua tên miền trên Cloudflare
+## Bước 7 — Mua tên miền trên Cloudflare
 1. Menu trái: **Domain Registration → Register Domains**, tìm tên (ví dụ `5booklessons.com`), thanh toán.
    Cloudflare bán đúng giá gốc, gia hạn hằng năm, nên bật **Auto-renew**.
 2. **Workers & Pages → 5booklessons → Custom domains → Set up a custom domain**, nhập tên miền → **Activate**.
@@ -90,16 +85,15 @@ Không có khoá này thì mỗi bài vẫn có 3 bộ viết sẵn (1 trong bà
 3. Cập nhật: biến `SITE_URL` (Bước 5) thành tên miền mới rồi deploy lại; thêm tên miền vào
    **Authorized JavaScript origins** của Google (Bước 6.4).
 
-## Bước 9 — Google Search Console
+## Bước 8 — Google Search Console
 1. https://search.google.com/search-console → **Add property** → **URL prefix** → nhập địa chỉ trang.
 2. Chọn cách **HTML tag**, chép phần `content="…"` vào biến `GOOGLE_SITE_VERIFICATION`, deploy lại, bấm **Verify**.
 3. **Sitemaps** → gửi `sitemap.xml`.
 
-## Bước 10 — Đưa lên chính thức
+## Bước 9 — Đưa lên chính thức
 Khi bản xem trước đã ổn, gộp nhánh `cloudflare` vào `main`, rồi trong **Settings → Branch control** đặt lại
 **Production branch** là `main` (đã đặt lại `main` ngày 18/12/2026). Cloudflare tự deploy trang chính thức.
 Từ đó mỗi lần tác vụ hằng tháng đẩy bài lên `main`, trang tự cập nhật (gói miễn phí cho 500 lần build/tháng).
-Sau khi trang mới chạy tốt, có thể tắt trang Netlify cũ.
 
 ---
 
@@ -111,7 +105,6 @@ Sau khi trang mới chạy tốt, có thể tắt trang Netlify cũ.
 
 ## Chạy thử trên máy
 ```
-npm install
 npx wrangler pages dev public --d1 DB=local-db --binding ADMIN_EMAIL=you@gmail.com GOOGLE_CLIENT_ID=... SITE_URL=http://localhost:8788
 ```
 Mở http://localhost:8788.

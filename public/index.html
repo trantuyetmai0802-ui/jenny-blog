@@ -1096,7 +1096,7 @@ $('#hq').addEventListener('input',e=>{st.q=e.target.value;
 addEventListener('hashchange',()=>{if(location.pathname!=='/'){location.href='/'+location.hash;return}lastView='';refresh();const h=location.hash;if(/^#(genre-|all$)/.test(h)){const t=$('#stories');if(t)scrollTo(0,t.getBoundingClientRect().top+scrollY-20)}else if(!/^#(p-|write)/.test(h))scrollTo(0,0)});
 
 const LK='blog-local-v1';
-let CLIENT=null,GCRED='';
+let CLIENT=null;
 const local=()=>{try{return JSON.parse(localStorage.getItem(LK))||{posts:{},drafts:{},site:null}}catch(e){return{posts:{},drafts:{},site:null}}};
 const byFame=(a,b)=>(a.fame||1e4)-(b.fame||1e4)||(b.date||0)-(a.date||0);
 const sortP=a=>a.sort((x,y)=>(y.date||y.updated||0)-(x.date||x.updated||0));
@@ -1168,7 +1168,7 @@ async function signIn(){
     try{const res=await fetch('/api/login',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({credential:r.credential,progress:localProg()})});
       if(res.status===503){$('#le').textContent='Sign-in isn’t set up yet on the server.';return}
       if(!res.ok){$('#le').textContent='Sign-in failed, please try again.';return}
-      setUser(await res.json());GCRED=r.credential;try{localStorage.removeItem(PK)}catch(x){}
+      setUser(await res.json());try{localStorage.removeItem(PK)}catch(x){}
       note('');$('#modal').innerHTML='';track.click('signed-in');await reload()}
     catch(x){$('#le').textContent='Can’t reach the server.'}}});
   google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'signin_with'});
@@ -1222,17 +1222,11 @@ async function dashboard(){
   <div class="dc paper"><h2>Top pages</h2><div class="tw"><table><tr><th>Page</th><th>Views</th><th>Avg. time</th><th>Scroll</th><th>Amazon clicks</th></tr>${S.pages.map(r=>`<tr><td>${r.post?`<a href="/book/${esc(r.post)}">${esc(title(r.post))}</a>`:esc(r.path)}</td><td>${r.n}</td><td>${dur(r.dur)}</td><td>${Math.round(r.scroll||0)}%</td><td>${r.amazon}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">No data yet.</td></tr>'}</table></div></div>
   <div class="dc paper"><h2>Where readers stop</h2>${cur?`<select class="f" id="dsel">${sec.map(x=>`<option value="${esc(x.post)}" ${x.post===dSel?'selected':''}>${esc(title(x.post))} (${x.n} views)</option>`).join('')}</select><p class="mut">Share of readers who scrolled each part of the article into view.</p>${keys.map(k=>`<div class="bl"><span>${secName[k]} — ${Math.round(cur[k]/cur.n*100)}%</span><i><u style="width:${cur[k]/cur.n*100}%"></u></i><b>${cur[k]}</b></div>`).join('')}`:'<p class="mut">No data yet.</p>'}</div>
   <div class="g3"><div class="dc paper"><h2>Clicks</h2>${barList(S.clicks,'label')}</div><div class="dc paper"><h2>Where visitors come from</h2>${barList(S.refs,'ref',r=>r||'direct / unknown')}</div><div class="dc paper"><h2>Devices</h2>${barList(S.devices,'device')}</div><div class="dc paper"><h2>Countries</h2>${barList(S.countries,'country')}</div></div>
-  <div class="dc paper"><h2>Readers (${U.length})</h2><button class="btn" id="csv">Copy email list (CSV)</button> <span class="mut" id="csvm"></span><div class="tw"><table><tr><th>Email</th><th>Name</th><th>Joined</th><th>Last seen</th><th>Actions done</th></tr>${U.map(u=>`<tr><td>${esc(u.email)}</td><td>${esc(u.name||'')}</td><td>${fmt(u.joined)}</td><td>${fmt(u.seen)}</td><td>${u.actions}</td></tr>`).join('')}</table></div></div>
-  <details class="dc paper"><summary><b>Move data from the old Netlify site</b></summary><p class="mut">Copies your own posts and edits, deleted posts, blog settings, drafts and reader reviews from the old address. Safe to run more than once. Sign in again first if it’s been over an hour, so drafts can be copied too.</p><input class="f" id="imu" value="https://5booklessons.netlify.app"><button class="btn pri" id="imb">Import</button> <span id="imm"></span></details></div>`;
+  <div class="dc paper"><h2>Readers (${U.length})</h2><button class="btn" id="csv">Copy email list (CSV)</button> <span class="mut" id="csvm"></span><div class="tw"><table><tr><th>Email</th><th>Name</th><th>Joined</th><th>Last seen</th><th>Actions done</th></tr>${U.map(u=>`<tr><td>${esc(u.email)}</td><td>${esc(u.name||'')}</td><td>${fmt(u.joined)}</td><td>${fmt(u.seen)}</td><td>${u.actions}</td></tr>`).join('')}</table></div></div></div>`;
   mountCanvas();
   document.querySelectorAll('.rng .chip').forEach(b=>b.addEventListener('click',()=>{dDays=+b.dataset.d;dashboard()}));
   $('#dsel')?.addEventListener('change',e=>{dSel=e.target.value;dashboard()});
   $('#csv').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(csv());$('#csvm').textContent='Copied — paste it into Excel or Google Sheets.'}catch(e){$('#csvm').textContent='Couldn’t copy.'}});
-  $('#imb').addEventListener('click',async()=>{const m=$('#imm'),from=$('#imu').value.trim();m.textContent='Copying posts and settings…';
-    try{const r=await api('import',{method:'POST',body:JSON.stringify({step:'base',from,credential:GCRED})});if(r.error)throw new Error(r.error);let c=0;
-      for(let i=0;i<r.ids.length;i+=40){m.textContent=`Copying reviews… ${i}/${r.ids.length}`;c+=(await api('import',{method:'POST',body:JSON.stringify({step:'comments',from,ids:r.ids.slice(i,i+40)})})).comments||0}
-      m.textContent=`Done: ${r.posts} own/edited posts, ${r.hidden} deleted, ${r.drafts===null?'drafts skipped (sign in again to include them)':r.drafts+' drafts'}, ${c} reviews${r.site?', settings':''}.`;await reload()}
-    catch(e){m.textContent='Import failed: '+(e.message||e.status)}});
 }
 
 /* ---------- privacy-friendly analytics: no cookies, anonymous daily visitor ids ---------- */
