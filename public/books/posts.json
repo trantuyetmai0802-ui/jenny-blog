@@ -682,7 +682,7 @@
     "**Ask someone what they meant** by a message you found confusing."
    ]
   ],
-  "fame": 30
+  "fame": 31
  },
  {
   "id": "book-20270106-drive",
@@ -721,7 +721,7 @@
     "**Spend one hour on a project you chose purely out of curiosity.**"
    ]
   ],
-  "fame": 50
+  "fame": 51
  },
  {
   "id": "book-20270105-high-output-management",
@@ -798,7 +798,7 @@
     "**Ask \"what if the opposite were true?\"** about one assumption today."
    ]
   ],
-  "fame": 49
+  "fame": 50
  },
  {
   "id": "book-20270103-the-gene",
@@ -951,7 +951,7 @@
     "**Say no politely** to one request that doesn't fit your values."
    ]
   ],
-  "fame": 35
+  "fame": 36
  },
  {
   "id": "book-20261230-total-money-makeover",
@@ -990,7 +990,7 @@
     "**Celebrate a small money win** without spending money to do it."
    ]
   ],
-  "fame": 52
+  "fame": 53
  },
  {
   "id": "book-20261229-blue-ocean-strategy",
@@ -1029,7 +1029,7 @@
     "**State clear expectations** for one task you are handing to someone else."
    ]
   ],
-  "fame": 58
+  "fame": 59
  },
  {
   "id": "book-20261228-four-thousand-weeks",
@@ -1182,7 +1182,7 @@
     "**Respond with empathy** when someone tells you about a struggle, instead of advice."
    ]
   ],
-  "fame": 41
+  "fame": 42
  },
  {
   "id": "book-20261224-leonardo-da-vinci",
@@ -1221,7 +1221,7 @@
     "**Pick one project worth polishing** and one to finish quickly, and say which is which."
    ]
   ],
-  "fame": 48
+  "fame": 49
  },
  {
   "id": "book-20261223-your-money-or-your-life",
@@ -1262,6 +1262,45 @@
   ]
  },
  {
+  "id": "book-20261222-protocols",
+  "title": "Protocols: 5 Lessons on Better Sleep, Energy and Focus",
+  "tags": [
+   "books",
+   "health",
+   "sleep",
+   "habits"
+  ],
+  "color": "#5b7458",
+  "genre": "health",
+  "date": 1797925415697,
+  "body": "Most health advice asks you to buy something: a pill, a gadget, a plan. Andrew Huberman, a Stanford neuroscientist and host of the Huberman Lab podcast, starts somewhere cheaper. He argues that simple daily behaviours, done at the right time, are the strongest tools you have for sleep, energy, mood and focus.\n\n## The book in one sentence\n\nLearn how your body already works, then use small, low-cost routines (light, movement, breathing, food and rest) to help it work better.\n\n## Lesson 1: Let morning light set your body clock\n\nHuberman puts light at the centre of good sleep. Deep in the brain sits a master clock, and it uses light to decide when you should feel awake and when you should feel tired. His first protocol is to go outside within about an hour of waking: roughly ten minutes on a clear day, and longer when it is cloudy. Later in the day the rule flips. Dim the lamps in the evening and keep screens out of the last hour before bed. Morning brightness and evening darkness work as a pair. To apply this, drink your first coffee outdoors or walk to a farther bus stop, and never stare directly at the sun.\n\n## Lesson 2: Train three ways, and walk every day\n\nThe book treats exercise as a signal that changes the whole body, including mood, sleep and the brain. Huberman's weekly template combines three strength sessions, three cardio sessions of different lengths and intensity, a little mobility work and plenty of walking, with at least 7,000 steps a day as a base. The mix matters because each kind of training asks the body for a different adaptation. You do not need the full plan to begin, and beginners should build up slowly. Start with the easiest piece: a five to ten minute walk after a meal. Then add one short strength session a week, and let the routine grow from there.\n\n## Lesson 3: Use your breath to calm down fast\n\nStress, in Huberman's view, is not an enemy. It is a general state of alertness that helps us act, and the skill is learning to turn it down when it is no longer useful. His signature tool is the physiological sigh: a deep breath in through the nose, a second short sip of air on top, then a long, slow breath out through the mouth. One to three rounds can take the edge off a tense moment, because long exhales help slow the heart. It is free, silent and quick. Try it before a difficult call, in traffic, or when a message makes you angry, and reply only after the last exhale.\n\n## Lesson 4: Build meals from simple, whole foods\n\nHuberman does not sell a magic diet. His approach is mostly unprocessed food: quality protein at each meal, plenty of vegetables, some fruit, healthy fats such as olive oil, and starches in amounts that match how active you are. He also likes low-sugar fermented foods such as plain yogurt, kefir, kimchi and sauerkraut. What he wants to shrink is ultra-processed food, especially snacks that mix sugar, starch and fat, because they are so easy to overeat. For daily life, change the plate before you count anything. Choose your protein first, fill half the plate with vegetables, and drink a glass of water soon after waking up.\n\n## Lesson 5: Treat mistakes and rest as part of learning\n\nLearning feels uncomfortable, and Huberman says that is the point. The frustration of getting something wrong tells the brain that a change is needed. He suggests practice that is hard enough to fail sometimes, around fifteen percent of the time for mental tasks. But effort is only half of the process. The brain does much of its rewiring later, during rest and especially during sleep on the night after you study. So work in a focused block with your phone in another room, pause briefly, and then test yourself on what you remember. If you are learning a language, speak and make errors today, then protect your sleep tonight.\n\n## Try this today\n\n- **Go outside soon after waking** and spend ten minutes in daylight.\n- **Walk for ten minutes** after your biggest meal.\n- **Do two physiological sighs** the next time you feel tense.\n- **Add one whole food** to a meal that usually comes from a packet.\n- **Dim the lights** one hour before you go to bed.\n\n## Who should read it\n\nAnyone who sleeps badly, feels tired or stressed, or is confused by health tips online. It suits curious readers who like to know why something works. If you have a medical condition, take medicine or are pregnant, talk to your doctor before you change your routine.\n\n## The takeaway\n\nYou do not need all the protocols. Huberman invites readers to test one change at a time and keep what helps. Some ideas in the book have stronger evidence than others, so the basics of sleep, daylight, movement and real food are the best place to start. The full book is a long reference guide, with the science behind each tool and ways to adapt it to your own life.\n\n> Pick one protocol, try it for a week, and open the full book when you want to know why it works.",
+  "tryMore": [
+   [
+    "**Drink a glass of water** within an hour of waking up.",
+    "**Put your phone in another room** for one focused block of work.",
+    "**Take a five-minute walk** after sitting for a long time.",
+    "**Test yourself** on three things you learned yesterday.",
+    "**Choose your protein first** when you plan your next meal."
+   ],
+   [
+    "**Watch the late-afternoon light** outside for ten minutes.",
+    "**Stop caffeine earlier** than usual and notice how you sleep.",
+    "**Do one short strength session** with squats, push-ups or a heavy bag.",
+    "**Lie down and rest** for ten minutes with your eyes closed, without your phone.",
+    "**Write down one protocol** you will keep for the next seven days."
+   ]
+  ],
+  "fame": 22,
+  "book": {
+   "title": "Protocols",
+   "author": "Andrew D. Huberman",
+   "isbn10": "1668032147",
+   "isbn13": "9781668032145",
+   "cover": "/books/covers/protocols.jpg"
+  },
+  "updated": 1797925415697
+ },
+ {
   "id": "book-20261222-cosmos",
   "title": "Cosmos: 5 Lessons on Our Place in the Universe",
   "tags": [
@@ -1298,7 +1337,7 @@
     "**Make one small choice** today that protects the environment."
    ]
   ],
-  "fame": 43
+  "fame": 44
  },
  {
   "id": "book-20261221-difficult-conversations",
@@ -1528,7 +1567,7 @@
     "**Keep going ten minutes longer** on something you want to quit."
    ]
   ],
-  "fame": 47
+  "fame": 48
  },
  {
   "id": "book-20261216-wright-brothers",
@@ -1605,7 +1644,7 @@
     "**Repair one small tension** with a kind message or apology."
    ]
   ],
-  "fame": 33
+  "fame": 34
  },
  {
   "id": "book-20261214-millionaire-next-door",
@@ -1644,7 +1683,7 @@
     "**Teach a child or teen** one money lesson, such as comparing prices."
    ]
   ],
-  "fame": 46
+  "fame": 47
  },
  {
   "id": "book-20261213-made-to-stick",
@@ -1721,7 +1760,7 @@
     "**Say \"I don't know yet\"** once today instead of guessing."
    ]
   ],
-  "fame": 56
+  "fame": 57
  },
  {
   "id": "book-20261211-spark",
@@ -1909,7 +1948,7 @@
     "**Encourage someone** to keep going on something difficult."
    ]
   ],
-  "fame": 32
+  "fame": 33
  },
  {
   "id": "book-20261209-deep-work",
@@ -1984,7 +2023,7 @@
     "**Write down your team's shared mission** in one line."
    ]
   ],
-  "fame": 24
+  "fame": 25
  },
  {
   "id": "book-20261209-rich-dad",
@@ -2174,7 +2213,7 @@
     "**Sleep on a problem** and note any new ideas in the morning."
    ]
   ],
-  "fame": 29
+  "fame": 30
  },
  {
   "id": "book-20261209-mans-search",
@@ -2285,7 +2324,7 @@
     "**Use your errands list** the next time you're out."
    ]
   ],
-  "fame": 37
+  "fame": 38
  },
  {
   "id": "book-20261209-lean-startup",
@@ -2323,7 +2362,7 @@
     "**Write what you learned** from your last experiment in three bullets."
    ]
   ],
-  "fame": 25
+  "fame": 26
  },
  {
   "id": "book-20261209-psychology-of-money",
@@ -2513,7 +2552,7 @@
     "**Write one sentence** about why you want a healthy later life."
    ]
   ],
-  "fame": 39
+  "fame": 40
  },
  {
   "id": "book-20261209-obstacle",
@@ -2550,7 +2589,7 @@
     "**Write \"this is my material\"** about a recent setback and what you'll make of it."
    ]
   ],
-  "fame": 57
+  "fame": 58
  },
  {
   "id": "book-20261209-thinking-fast-slow",
@@ -2624,7 +2663,7 @@
     "**Celebrate one small win** on your most important project."
    ]
   ],
-  "fame": 36
+  "fame": 37
  },
  {
   "id": "book-20261209-good-to-great",
@@ -2662,7 +2701,7 @@
     "**Notice one fad** you're tempted to chase and decide to stay focused."
    ]
   ],
-  "fame": 23
+  "fame": 24
  },
  {
   "id": "book-20261209-intelligent-investor",
@@ -2738,7 +2777,7 @@
     "**Agree how a decision will be made** before discussing it."
    ]
   ],
-  "fame": 54
+  "fame": 55
  },
  {
   "id": "book-20261209-selfish-gene",
@@ -2776,7 +2815,7 @@
     "**Do one generous act** that has no benefit to you."
    ]
   ],
-  "fame": 42
+  "fame": 43
  },
  {
   "id": "book-20261209-educated",
@@ -2814,7 +2853,7 @@
     "**Describe who you are becoming** in three sentences."
    ]
   ],
-  "fame": 22
+  "fame": 23
  },
  {
   "id": "book-20261209-breath",
@@ -2925,7 +2964,7 @@
     "**Name the principle** being used in one ad you see today."
    ]
   ],
-  "fame": 28
+  "fame": 29
  },
  {
   "id": "book-20261209-4hww",
@@ -3113,7 +3152,7 @@
     "**Write one question** about history the book made you curious about."
    ]
   ],
-  "fame": 31
+  "fame": 32
  },
  {
   "id": "book-20261209-long-walk",
@@ -3151,7 +3190,7 @@
     "**Let someone else lead** on a small task this week."
    ]
   ],
-  "fame": 38
+  "fame": 39
  },
  {
   "id": "book-20261209-ikigai",
@@ -3189,7 +3228,7 @@
     "**Write one sentence** about what makes you want to get up in the morning."
    ]
   ],
-  "fame": 26
+  "fame": 27
  },
  {
   "id": "book-20261209-power-of-habit",
@@ -3263,7 +3302,7 @@
     "**Split a big task** into evenly spaced deadlines this week."
    ]
   ],
-  "fame": 51
+  "fame": 52
  },
  {
   "id": "book-20261209-one-thing",
@@ -3300,7 +3339,7 @@
     "**Schedule rest** as carefully as you schedule work."
    ]
   ],
-  "fame": 40
+  "fame": 41
  },
  {
   "id": "book-20261209-innovators-dilemma",
@@ -3338,7 +3377,7 @@
     "**Set a learning goal**, not a revenue goal, for a new project."
    ]
   ],
-  "fame": 61
+  "fame": 62
  },
  {
   "id": "book-20261209-iwttybr",
@@ -3376,7 +3415,7 @@
     "**Look up the fees** on any investment fund you own."
    ]
   ],
-  "fame": 53
+  "fame": 54
  },
  {
   "id": "book-20261209-love-languages",
@@ -3414,7 +3453,7 @@
     "**Give a warm hug** or hold hands when it's welcome."
    ]
   ],
-  "fame": 27
+  "fame": 28
  },
  {
   "id": "book-20261209-factfulness",
@@ -3452,7 +3491,7 @@
     "**Share one piece of good news** about the world with a friend."
    ]
   ],
-  "fame": 44
+  "fame": 45
  },
  {
   "id": "book-20261209-flow",
@@ -3489,7 +3528,7 @@
     "**Try to improve the quality** of one everyday task, like cooking."
    ]
   ],
-  "fame": 59
+  "fame": 60
  },
  {
   "id": "book-20261209-range",
@@ -3526,7 +3565,7 @@
     "**Ask yourself what you've learned** about your interests in the last year."
    ]
   ],
-  "fame": 55
+  "fame": 56
  },
  {
   "id": "book-20261209-rework",
@@ -3564,7 +3603,7 @@
     "**Own one mistake publicly** with a sincere apology."
    ]
   ],
-  "fame": 60
+  "fame": 61
  },
  {
   "id": "book-20261209-little-book-investing",
@@ -3638,7 +3677,7 @@
     "**Stretch for one thing you care about**, like speaking up, then rest."
    ]
   ],
-  "fame": 34
+  "fame": 35
  },
  {
   "id": "book-20261209-eat-that-frog",
@@ -3675,6 +3714,6 @@
     "**Close all other tabs** while you work on your frog."
    ]
   ],
-  "fame": 45
+  "fame": 46
  }
 ]

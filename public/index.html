@@ -568,7 +568,7 @@ footer .wrap{padding-block:28px;font-size:14px;opacity:.75;display:flex;gap:10px
 {
 const $=s=>document.querySelector(s);
 // books that have a Book Club week: post id -> club page
-const CLUB={"book-20261209-atomic-habits":'/club/atomic-habits',"book-20261209-win-friends":'/club/win-friends',"book-20261209-psychology-of-money":'/club/psychology-of-money'};
+const CLUB={"book-20261209-atomic-habits":'/club/atomic-habits',"book-20261209-win-friends":'/club/win-friends',"book-20261209-psychology-of-money":'/club/psychology-of-money',"book-20261222-protocols":'/club/protocols'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const COLORS=['#3d5a95','#d1a948','#5b7458','#b8553f','#c98a4b'];
 const avCol=n=>['#3d5a95','#b8553f','#5b7458','#c98a4b','#7a5a8c','#45606a'][[...String(n)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
@@ -582,7 +582,7 @@ const stroke=c=>`<svg class="stroke" viewBox="0 0 300 22" preserveAspectRatio="n
 const amazon=b=>{if(!b)return'';const tag=st.amazonTag?'tag='+encodeURIComponent(st.amazonTag):'';
   if(b.isbn10)return'https://www.amazon.com/dp/'+b.isbn10+(tag?'?'+tag:'');
   const k=b.isbn13||(b.title+' '+b.author);return'https://www.amazon.com/s?k='+encodeURIComponent(k)+(tag?'&'+tag:'')};
-const okCover=u=>/^https:\/\/covers\.openlibrary\.org\//.test(u||'');
+const okCover=u=>/^(https:\/\/covers\.openlibrary\.org\/|\/books\/covers\/)/.test(u||'');
 const GENRES=[['self-improvement','Self-Improvement','#3d5a95'],['productivity','Productivity','#c98a4b'],['psychology','Psychology','#7a5a8c'],['business','Business','#b8553f'],['money','Money & Investing','#5b7458'],['communication','Communication','#c9a443'],['science','Science & Ideas','#45606a'],['history-biography','Lives & History','#8a6a33'],['health','Health & Wellbeing','#6b8a5a'],['notes',"Jenny's Notes",'#53699a']];
 const gOf=p=>p.genre&&GENRES.some(g=>g[0]===p.genre)?p.genre:(p.book?'self-improvement':'notes');
 const gName=g=>(GENRES.find(x=>x[0]===g)||[,''])[1];const gCol=g=>(GENRES.find(x=>x[0]===g)||[,,'#3d5a95'])[2];
@@ -871,7 +871,7 @@ function nlWire(post){const f=$('#nlF');if(!f)return;f.addEventListener('submit'
   try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,post:post||'',website:f.website.value})});if(!r.ok)throw 0;localStorage.setItem(NLK,'1');f.outerHTML='<p class="nok">You are on the list. Thank you!</p>';track.click('subscribe')}
   catch(_){b.disabled=false;b.textContent='Try again'}})}
 const shareUrl=p=>location.origin+'/book/'+p.id;
-function shareH(p){const u=encodeURIComponent(shareUrl(p)),t=encodeURIComponent(p.title),im=p.book&&p.book.cover?'&media='+encodeURIComponent(p.book.cover):'';
+function shareH(p){const u=encodeURIComponent(shareUrl(p)),t=encodeURIComponent(p.title),im=p.book&&p.book.cover?'&media='+encodeURIComponent(new URL(p.book.cover,location.origin).href):'';
   return `<section class="shr" data-sec="share"><h3>Share this summary</h3>${navigator.share?'<button class="btn" type="button" id="shrN">Share</button>':''}<a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a><a class="btn" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=${u}${im}&description=${t}">Pinterest</a><a class="btn" target="_blank" rel="noopener" href="https://x.com/intent/post?url=${u}&text=${t}">X</a><button class="btn" type="button" id="shrC">Copy link</button></section>`}
 function shareWire(p){$('#shrN')?.addEventListener('click',()=>navigator.share({title:p.title,url:shareUrl(p)}).catch(()=>{}));
   $('#shrC')?.addEventListener('click',e=>{navigator.clipboard?.writeText(shareUrl(p)).then(()=>{e.target.textContent='Link copied ✓';setTimeout(()=>e.target.textContent='Copy link',2000)})})}
