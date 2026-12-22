@@ -28,7 +28,7 @@
     ]
    },
    "intro": "This week's book is about your body, in simple words. It has seven chapters, so we learn one chapter a day. We start with the one that helps all the others: sleep.",
-   "text": "What do you need for a good night? Many people think about the bed or the pillow. Andrew Huberman, a brain scientist, says that good sleep starts many hours earlier.\n\nFirst, think about coffee. Caffeine can stay in your body for a long time, even when you don't feel it anymore. So drink your last coffee early in the day, not in the late afternoon.\n\nSecond, help your body to cool down. Your body needs to be a little cooler to sleep well. Keep your bedroom cool and dark. A warm shower before bed can help too, because your body loses heat after it.\n\nThird, turn off your screens at least one hour before bed. Read a paper book, talk to your family, or listen to soft music.\n\nAnd what if you still have a bad night? Huberman suggests a deep rest during the day. Lie down, close your eyes and listen to a calm voice for ten to thirty minutes. You don't need to fall asleep. It does not replace real sleep, but it can help you feel fresh again.\n\nChoose one of these ideas tonight, and be patient with yourself.",
+   "text": "What do you need for a good night? Many people think about the bed or the pillow. Andrew Huberman, a brain scientist, says that good sleep starts in the morning.\n\nFirst, think about light. Go outside soon after you wake up, even on a cloudy day. Go out again before the sun goes down. Then, in the last hour before bed, keep your lights low and turn off your screens.\n\nSecond, keep the same hours. Try to go to bed and wake up at almost the same time every day. Your body likes a regular plan.\n\nThird, help your body to cool down. Your body needs to be a little cooler to sleep well. Keep your bedroom cool and dark. A warm shower before bed can help too, because your body loses heat after it.\n\nAnd what about caffeine? It can stay in your body for a long time, so stop coffee and tea after one or two in the afternoon.\n\nWhat if you still have a bad night? Take a short nap of fifteen to twenty minutes. Or lie down, close your eyes and listen to a calm voice for ten minutes. It does not replace real sleep, but it can help you feel fresh again.\n\nChoose one of these ideas tonight, and be patient with yourself.",
    "vocab": [
     {
      "word": "pillow",
@@ -52,7 +52,7 @@
      "word": "screens",
      "ipa": "/skriːnz/",
      "meaning": "the front part of phones, computers and TVs",
-     "example": "Turn off your screens at least one hour before bed."
+     "example": "Keep your lights low and turn off your screens."
     },
     {
      "word": "replace",
@@ -83,12 +83,12 @@
    "kind": "lesson",
    "n": 1,
    "seed": [],
-   "sum": "Good sleep starts hours before bed: less late coffee, a cool dark room and no screens in the last hour.",
+   "sum": "Good sleep starts in the morning: get daylight early, keep the same hours, and make your nights dark and cool.",
    "tries": [
-    "**Drink your last coffee or tea** before the afternoon today.",
+    "**Go outside** for five to ten minutes soon after you wake up.",
     "**Turn off your screens** one hour before bed.",
     "**Make your bedroom cool and dark** tonight.",
-    "**Lie down for ten minutes** with your eyes closed if you feel tired."
+    "**Choose one wake-up time** and use it every day this week."
    ]
   },
   {
