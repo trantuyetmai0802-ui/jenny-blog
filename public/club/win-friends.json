@@ -5,7 +5,7 @@
  "author": "Dale Carnegie",
  "isbn10": "0671027034",
  "cover": "https://covers.openlibrary.org/b/isbn/0671027034-L.jpg",
- "start": "2026-12-14",
+ "start": "2026-12-21",
  "oneLine": "Make other people feel important, by listening, appreciating and understanding them, and they will want to work with you.",
  "videoAlts": [
   {
@@ -93,7 +93,7 @@
      "q": 2,
      "name": "Maria, Brazil",
      "text": "My neighbour plays loud music late at night. I was very angry. But today I learned she works night shifts in a hospital. Maybe music is how she relaxes after a hard night. I will talk to her kindly this weekend instead of complaining to the building manager.",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "likes": 15,
      "replies": [
       {
@@ -111,7 +111,7 @@
      "q": 4,
      "name": "Yuki, Japan",
      "text": "Instead of \"You never wash the dishes\", I could say \"Could you help me with the dishes tonight? I am so tired.\"",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "likes": 11,
      "replies": [
       {
@@ -125,7 +125,7 @@
      "q": 1,
      "name": "Lan, Vietnam",
      "text": "I feel small and I want to explain myself immediately. Even when the person is right, I need one day before I can say thank you.",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "likes": 9,
      "replies": [
       {
@@ -139,7 +139,7 @@
      "q": 5,
      "name": "Priya, India",
      "text": "I agree. Criticising is fast and easy. Understanding takes time and patience. My grandmother never criticised anyone, and everybody loved her.",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "likes": 8,
      "replies": []
     },
@@ -148,7 +148,7 @@
      "q": 3,
      "name": "Emma, Germany",
      "text": "Yes, when someone is in danger or about to make a big mistake. But even then, the way we say it matters a lot.",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "likes": 6,
      "replies": []
     }
@@ -232,7 +232,7 @@
      "q": 2,
      "name": "Fatima, Morocco",
      "text": "Flattery is about what I want from you. Appreciation is about what you did.",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "likes": 17,
      "replies": [
       {
@@ -246,7 +246,7 @@
      "q": 1,
      "name": "Hana, South Korea",
      "text": "Last month my manager wrote me a short note: \"Your presentation was so clear. The client loved the charts.\" I kept the note on my desk. It was only two lines, but I still feel proud when I see it.",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "likes": 13,
      "replies": [
       {
@@ -260,7 +260,7 @@
      "q": 3,
      "name": "Ngoc, Vietnam",
      "text": "Thank you, Mum, for cooking soup for me every time I was sick. I never said it, but I remember every bowl.",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "likes": 12,
      "replies": []
     },
@@ -269,7 +269,7 @@
      "q": 5,
      "name": "Amira, Jordan",
      "text": "Very hard! When someone says my English is good, I always answer \"No, no, it's bad.\" This week I will just say thank you.",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "likes": 10,
      "replies": [
       {
@@ -283,7 +283,7 @@
      "q": 4,
      "name": "Emma, Germany",
      "text": "I think mistakes feel dangerous, so our brain looks for them first. Kind actions feel normal, so we don't notice them.",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "likes": 7,
      "replies": []
     }
@@ -367,7 +367,7 @@
      "q": 4,
      "name": "Chloe, France",
      "text": "Yes. I am quiet, and I used to think people found me boring. But my friends say I'm the person they call when they need to talk. Listening is also a way to be good company.",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "likes": 16,
      "replies": [
       {
@@ -381,7 +381,7 @@
      "q": 1,
      "name": "Sofia, Italy",
      "text": "My best friend Giulia. She puts her phone away, looks at me and asks small questions like \"And then what did he say?\" After talking with her, I always feel lighter.",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "likes": 14,
      "replies": []
     },
@@ -390,7 +390,7 @@
      "q": 2,
      "name": "Maria, Brazil",
      "text": "\"What do you love most about your job?\" People always smile when they answer this one.",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "likes": 9,
      "replies": [
       {
@@ -404,7 +404,7 @@
      "q": 3,
      "name": "Linh, Vietnam",
      "text": "I'm terrible with names! Now I repeat the name in my head three times and connect it with a picture. Rose is easy, I imagine a flower.",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "likes": 8,
      "replies": []
     },
@@ -413,7 +413,7 @@
      "q": 5,
      "name": "Aisha, Nigeria",
      "text": "Hana, you are preparing for IELTS. Which part is the hardest for you, and how are you practising?",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "likes": 5,
      "replies": [
       {
@@ -502,7 +502,7 @@
      "q": 4,
      "name": "Ngoc, Vietnam",
      "text": "Because then the plan feels like their child. Nobody wants their own child to fail.",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "likes": 13,
      "replies": [
       {
@@ -516,7 +516,7 @@
      "q": 1,
      "name": "Rosa, Peru",
      "text": "I want my husband to walk with me in the evening. He wants to sleep better. So I will say: \"A short walk after dinner might help you sleep.\"",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "likes": 12,
      "replies": [
       {
@@ -530,7 +530,7 @@
      "q": 2,
      "name": "Priya, India",
      "text": "Instead of \"Clean your room\", I'll tell my son: \"If your room is tidy, it's easier to find your football boots before practice.\"",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "likes": 10,
      "replies": []
     },
@@ -539,7 +539,7 @@
      "q": 3,
      "name": "Yuki, Japan",
      "text": "Yes. A salesperson didn't talk about the phone at all. He asked about my photos of my cat, and showed me the camera. I bought it 😅",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "likes": 9,
      "replies": []
     },
@@ -548,7 +548,7 @@
      "q": 5,
      "name": "Hana, South Korea",
      "text": "\"We both want the kids to be happy, right?\" Then it's easier to talk about screen time.",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "likes": 7,
      "replies": []
     }
@@ -632,7 +632,7 @@
      "q": 1,
      "name": "Emma, Germany",
      "text": "I won an argument with my sister about a restaurant bill. I was right about the numbers, but she didn't call me for two weeks. Being right cost me fourteen days with my sister. Not a good deal.",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "likes": 18,
      "replies": [
       {
@@ -650,7 +650,7 @@
      "q": 4,
      "name": "Amira, Jordan",
      "text": "Yes, very hard. In my family, saying \"I was wrong\" felt like losing. I want to teach my daughter that it is brave, not weak.",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "likes": 14,
      "replies": [
       {
@@ -664,7 +664,7 @@
      "q": 3,
      "name": "Aisha, Nigeria",
      "text": "Yesterday at work I sent the wrong file to a client. I told my boss right away. She just said \"Thanks for telling me, let's fix it\". I was so scared before, and it was nothing.",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "likes": 12,
      "replies": []
     },
@@ -673,7 +673,7 @@
      "q": 2,
      "name": "Chloe, France",
      "text": "\"Maybe I'm missing something. Can you explain how you see it?\"",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "likes": 11,
      "replies": []
     },
@@ -682,7 +682,7 @@
      "q": 5,
      "name": "Linh, Vietnam",
      "text": "My mother-in-law and I disagree about many things, but we both love my son more than anything. I will start there.",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "likes": 9,
      "replies": []
     }
@@ -767,7 +767,7 @@
      "q": 3,
      "name": "Priya, India",
      "text": "My English teacher in school. I was the shyest girl in class, and she told everyone I had a beautiful speaking voice. I didn't believe her, but I started to raise my hand. Twenty years later I give presentations at work. I still think of her.",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "likes": 19,
      "replies": [
       {
@@ -785,7 +785,7 @@
      "q": 2,
      "name": "Rosa, Peru",
      "text": "\"Do this report again\" became \"What do you think, could we make the first page shorter?\" My colleague changed it happily.",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "likes": 11,
      "replies": [
       {
@@ -799,7 +799,7 @@
      "q": 1,
      "name": "Fatima, Morocco",
      "text": "In private, with one good thing first. If I hear criticism in front of others, I can't hear anything else.",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "likes": 10,
      "replies": []
     },
@@ -808,7 +808,7 @@
      "q": 4,
      "name": "Yuki, Japan",
      "text": "Because then the person thinks about their embarrassment, not about the mistake. Nothing gets better.",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "likes": 8,
      "replies": []
     },
@@ -817,7 +817,7 @@
      "q": 5,
      "name": "Sofia, Italy",
      "text": "My new assistant is often late. I will start with how good her work is, and then ask if the morning time is difficult for her.",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "likes": 7,
      "replies": []
     }
@@ -902,7 +902,7 @@
      "q": 2,
      "name": "Chloe, France",
      "text": "Not really. In Paris we don't smile much at strangers! But I tried it this week at the bakery and the woman smiled back and gave me an extra croissant 🥐",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "likes": 15,
      "replies": [
       {
@@ -916,7 +916,7 @@
      "q": 5,
      "name": "Aisha, Nigeria",
      "text": "Asking questions and really listening. I did it every day this week and my conversations in English were longer and much more relaxed. Thank you all for this lovely week!",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "likes": 13,
      "replies": [
       {
@@ -934,7 +934,7 @@
      "q": 1,
      "name": "Lan, Vietnam",
      "text": "The old lady who sells bread near my house. She smiles every morning at 6 a.m., in the rain or the cold.",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "likes": 12,
      "replies": []
     },
@@ -943,7 +943,7 @@
      "q": 3,
      "name": "Emma, Germany",
      "text": "I write new names in my phone with one detail: \"Ana, yoga, two dogs\". It works every time.",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "likes": 10,
      "replies": []
     },
@@ -952,7 +952,7 @@
      "q": 4,
      "name": "Hana, South Korea",
      "text": "Not rude at all. In Korea people sometimes say their name twice to help you. I think asking shows that you care.",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "likes": 8,
      "replies": []
     }
@@ -960,11 +960,11 @@
    "circle": {
     "slots": [
      {
-      "utc": "2026-12-20T13:00:00Z",
+      "utc": "2026-12-27T13:00:00Z",
       "label": "Circle A"
      },
      {
-      "utc": "2026-12-21T01:00:00Z",
+      "utc": "2026-12-28T01:00:00Z",
       "label": "Circle B"
      }
     ],
