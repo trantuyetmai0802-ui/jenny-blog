@@ -33,6 +33,8 @@ a{color:inherit}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:16px}
 .days button{font:inherit;border:0;border-radius:10px;padding:8px 4px;background:var(--night2);color:#f3ead2;cursor:pointer;line-height:1.25}
 .days button b{display:block;font-size:14px}.days button small{font-size:11.5px;opacity:.75}
+/* "Today" pill sits on the top edge of the current day */
+.days button{position:relative}.days{margin-top:8px}.days button{padding-top:11px}.days .td{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#2f6b45;color:#fff;font-size:10.5px;font-weight:700;line-height:1;padding:4px 7px;border-radius:99px;white-space:nowrap}
 .days button.on{background:var(--gold);color:var(--ink)}
 .days button.done small::before{content:'✓ ';color:#7fd197}
 .days button.on.done small::before{color:var(--green)}
@@ -302,7 +304,7 @@ table.ag td:first-child{white-space:nowrap;font-weight:600;width:90px}
 .prog i{display:block;height:100%;background:var(--green);border-radius:99px}
 footer{color:#f3ead2;opacity:.75;font-size:13px;max-width:980px;margin:0 auto;padding:0 18px 30px}
 #sheet{display:none}
-@media (max-width:700px){details.nw summary .t,.step h3 .t{display:none}.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button b{font-size:12.5px}.days button small{display:none}.top nav a.hm{display:none}}
+@media (max-width:700px){details.nw summary .t,.step h3 .t{display:none}.hero{grid-template-columns:84px 1fr;gap:14px}.hero img{width:84px}.hero h1{font-size:23px}.card{padding:18px 16px}.side{grid-template-columns:1fr}.days button{padding:11px 0 9px}.days button b{font-size:12px;white-space:nowrap}.days .td{font-size:10px;padding:3px 6px}.days button small{display:none}.top nav a.hm{display:none}}
 @media print{body{background:#fff}.top,.days,#app,.side,footer,.hero .pill{display:none!important}.hero{color:var(--ink)}#sheet{display:block}
  #sheet h2{font-size:18px;margin:18px 0 4px;page-break-after:avoid}#sheet table{width:100%;border-collapse:collapse;font-size:12.5px}#sheet td,#sheet th{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}#sheet .day{page-break-inside:avoid}#sheet .lines{border-bottom:1px solid #999;height:26px}}
 /* weeks */
@@ -520,8 +522,10 @@ function discuss(d){const f=$('#pf');let qi=0,all=[],shown=5;
 /* ---------- views ---------- */
 function hero(){const d0=new Date(W.start+'T00:00:00');const before=NOW()<d0;
   $('#hero').innerHTML=`<img src="${esc(W.cover)}" alt="Cover of ${esc(W.title)}" onerror="this.style.visibility='hidden'"><div><div class="kick">5 Lessons Book Club · ${esc(weekWord(W))}</div><h1>${esc(W.title)}</h1><p class="by">by ${esc(W.author)}</p><p class="one">${esc(W.oneLine)}</p><a class="hbuy" href="${esc(amz())}" target="_blank" rel="sponsored noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.3 9 4.5 12 6.5c3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>Get the full book</a>${nextLine(W)}</div>`}
-function tabs(){$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}"><b>${d.day}</b><small>${d.label||'Lesson '+d.n}</small></button>`).join('');
-  $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash=W.days[cur].day.toLowerCase();render()})}
+/* Days are shown as Day 1-7. d.day (Mon..Sun) stays as the internal key for saved progress and comments. */
+const todayIdx=()=>{const i=Math.floor((NOW()-new Date(W.start+'T00:00:00'))/864e5);return i>=0&&i<7?i:-1};
+function tabs(){const ti=todayIdx();$('#days').innerHTML=W.days.map((d,i)=>`<button role="tab" class="${i===cur?'on':''} ${S.done[d.day]?'done':''}" data-i="${i}">${i===ti?'<span class="td">Today</span>':''}<b>Day ${i+1}</b><small>${d.label||'Lesson '+d.n}</small></button>`).join('');
+  $('#days').querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;location.hash='day-'+(cur+1);render()})}
 function meCard(){const n=W.days.filter(d=>S.done[d.day]).length;
   $('#me').innerHTML=`<h3>My week</h3><div class="prog"><i style="width:${Math.round(n/7*100)}%"></i></div><p style="margin:0"><b>${n} of 7</b> days done${n>=7?' · 🏅 Week badge earned!':''}</p><p class="hint">Missed a day? No problem. Never miss twice.</p><div class="row"><button class="btn ghost" id="print">🖨 Print this week's worksheet</button><a class="btn ghost" href="/book/${esc(W.post)}">Full summary</a></div>`;
   $('#print').onclick=()=>window.print()}
@@ -658,7 +662,7 @@ async function votes(d){const id='club-'+WEEK+'-vote',box=$('#vote');let list=[]
 
 function sheet(){
   $('#sheet').innerHTML=`<h1 style="font-size:22px;margin:0">5 Lessons Book Club · ${esc(W.title)} by ${esc(W.author)}</h1><p style="margin:4px 0 0">Watch, read aloud, learn the words, discuss, practise. 5booklessons.com/club</p>`+
-  W.days.map(d=>`<div class="day"><h2>${d.day} · ${esc(d.label||'Lesson '+d.n)}: ${esc(d.title)}</h2><p style="font-size:12.5px;margin:4px 0;white-space:pre-line">${esc(d.text)}</p><table><tr><th>Word</th><th>Sound</th><th>Meaning</th><th>Example</th></tr>${d.vocab.map(v=>`<tr><td><b>${esc(v.word)}</b></td><td>${esc(v.ipa)}</td><td>${esc(v.meaning)}</td><td><i>${esc(v.example)}</i></td></tr>`).join('')}</table><p style="font-size:12.5px;margin:6px 0 2px"><b>Discuss:</b></p><ol style="font-size:12.5px;margin:0">${d.questions.map(q=>`<li>${esc(q)}</li>`).join('')}</ol><p style="font-size:12.5px;margin:6px 0 2px"><b>Practise:</b> ☐ ${esc(strip(d.try))}</p><div class="lines"></div></div>`).join('')}
+  W.days.map((d,i)=>`<div class="day"><h2>Day ${i+1} · ${esc(d.label||'Lesson '+d.n)}: ${esc(d.title)}</h2><p style="font-size:12.5px;margin:4px 0;white-space:pre-line">${esc(d.text)}</p><table><tr><th>Word</th><th>Sound</th><th>Meaning</th><th>Example</th></tr>${d.vocab.map(v=>`<tr><td><b>${esc(v.word)}</b></td><td>${esc(v.ipa)}</td><td>${esc(v.meaning)}</td><td><i>${esc(v.example)}</i></td></tr>`).join('')}</table><p style="font-size:12.5px;margin:6px 0 2px"><b>Discuss:</b></p><ol style="font-size:12.5px;margin:0">${d.questions.map(q=>`<li>${esc(q)}</li>`).join('')}</ol><p style="font-size:12.5px;margin:6px 0 2px"><b>Practise:</b> ☐ ${esc(strip(d.try))}</p><div class="lines"></div></div>`).join('')}
 function render(){synth&&synth.cancel();clearInterval(window.__cT);const d=W.days[cur];tabs();
   $('#app').innerHTML=lessonView(d);wire(d)}
 
@@ -723,9 +727,9 @@ function soon(w){W=w;document.title=w.title+' · 5 Lessons Book Club';
 function openWeek(slug){const w=WEEKS.find(x=>x.slug===slug);if(!w){$('#app').innerHTML='<div class="card">This week was not found. <a href="/club/">Go to this week\'s book</a>.</div>';return}
   WEEK=w.slug;initState();if(!isOpen(w))return soon(w);
   fetch('/club/'+WEEK+'.json').then(r=>r.json()).then(x=>{W=x;document.title=W.title+' · 5 Lessons Book Club';shelf();
-  const start=new Date(W.start+'T00:00:00'),now=NOW(),i=Math.floor((now-start)/864e5);
-  const h=location.hash.slice(1),hi=W.days.findIndex(d=>d.day.toLowerCase()===h);
-  cur=hi>=0?hi:i>6?0:Math.max(0,i);
+  const i=todayIdx();
+  const h=location.hash.slice(1),hi=W.days.findIndex((d,k)=>'day-'+(k+1)===h||d.day.toLowerCase()===h);
+  cur=hi>=0?hi:Math.max(0,i);
   hero();meCard();sheet();loadMe().then(render);fetch('/api/config').then(r=>r.json()).then(c=>{CLIENT=c&&c.clientId||null;if(c&&c.amazonTag){tag=c.amazonTag;document.querySelectorAll('.buy a,.hbuy,.chap a').forEach(a=>a.href=amz())}}).catch(()=>{})}).catch(()=>{$('#app').innerHTML='<div class="card">Could not load this week. Please refresh.</div>'});}
 fetch('/club/weeks.json').then(r=>r.json()).then(ws=>{WEEKS=ws.sort((a,b)=>a.start<b.start?-1:1);openWeek(WEEK||nowWeek().slug)}).catch(()=>{WEEKS=[{slug:'atomic-habits',start:'2027-01-04',ready:true}];openWeek(WEEK||'atomic-habits')});
 })();
