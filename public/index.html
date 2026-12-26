@@ -309,6 +309,14 @@ textarea.f{min-height:420px;font:17px/1.7 "Be Vietnam Pro",sans-serif;resize:ver
 .disc{font-size:13px;opacity:.85;padding-bottom:22px;line-height:1.5}
 @media(max-width:560px){.bk{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px}.bk h3{font-size:19px}}
 /* genres, lively posts, reviews */
+.shf{border:1.5px solid rgba(243,234,210,.2);background:rgba(243,234,210,.05);border-radius:16px;padding:18px 0 8px;margin:0 0 22px}
+.shfh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px}.shfh h4{font:700 20px/1.2 "Be Vietnam Pro",sans-serif;color:var(--cream);margin:0}.shfh small{display:block;font-size:13.5px;font-weight:400;opacity:.75;margin-top:4px}
+.shfa{display:flex;gap:8px;flex:none}.shfa button{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(243,234,210,.35);background:none;color:var(--cream);font-size:18px;cursor:pointer}.shfa button:disabled{opacity:.3;cursor:default}
+.shfr{list-style:none;margin:0;padding:14px 20px 16px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 20px;scrollbar-width:thin;scrollbar-color:rgba(243,234,210,.35) transparent}
+.shfr .card{flex:0 0 min(320px,76vw);box-sizing:border-box;scroll-snap-align:start;transform:none}.shfr .card:hover{transform:translateY(-4px)}
+.shfa[hidden]{display:none}.shfm{text-align:center;margin:4px 0 64px}
+@media (max-width:600px){.shfh{padding:0 14px}.shfr{padding:12px 14px 14px;gap:14px;scroll-padding:0 14px;scrollbar-width:none}.shfr::-webkit-scrollbar{display:none}}
+@media (hover:none){.shfa{display:none}}
 .gtabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:0 0 6px;scrollbar-width:thin}
 .gtabs a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border-radius:999px 820px 999px 760px;border:1.5px solid rgba(243,234,210,.35);color:var(--cream);text-decoration:none;font-size:14.5px;font-weight:600;white-space:nowrap}
 .gtabs a span{font-size:12px;opacity:.75;font-weight:500}
@@ -850,7 +858,7 @@ function home(){
   const strong=p=>q&&((p.book?p.book.title+' '+p.book.author:'')+' '+p.title).toLowerCase().includes(q)?0:1;
   const counts={};st.posts.filter(hit).forEach(p=>{const k=gOf(p);counts[k]=(counts[k]||0)+1});
   const sorted=st.posts.filter(p=>(!g||gOf(p)===g)&&hit(p)).map((p,i)=>[p,i]).sort((a,b)=>strong(a[0])-strong(b[0])||(q?0:byFame(a[0],b[0]))||a[1]-b[1]).map(x=>x[0]);
-  const fresh=q?[]:freshPicks(sorted),list=mixShelf(sorted,fresh);
+  const fresh=q?[]:freshPicks(sorted),popular=sorted.filter(p=>!fresh.includes(p)),rows=!q&&fresh.length&&popular.length&&!(st.allBooks&&!g);
   const top=st.posts.find(p=>!p.scheduled);
   const demo=top&&demoCard(top);
   const feat=demo?demo:top?`<article class="feat paper">${stroke(top.color||'#d1a948')}${cvr(top.book,gOf(top))}<div class="k">${top.book?'Book of the day':'Latest'} · ${fmt(top.date)}</div><h2><a href="/book/${esc(top.id)}">${ttl(top.title)}</a></h2><p>${esc(excerpt(top.body))}</p><a class="btn pri" href="/book/${esc(top.id)}">Read on · ${mins(top.body)} min</a></article>`
@@ -860,9 +868,13 @@ function home(){
   if(st.posts.length){
     const tabs=[['','All',st.posts.filter(hit).length],...GENRES.filter(x=>counts[x[0]]).map(x=>[x[0],x[1],counts[x[0]]])];
     h+=`<div class="brh" id="stories"><h3 class="h3">${q?`Results for “${esc(st.q.trim())}”`:g?esc(gName(g)):'Browse by shelf'}</h3><label class="bqs"><span aria-hidden="true">⌕</span><input id="bq" type="search" placeholder="Search books, authors, ideas…" aria-label="Search books" autocomplete="off" value="${esc(st.q)}"></label></div><nav class="gtabs" aria-label="Genres">${tabs.map(([k,n,c])=>`<a href="#${k?'genre-'+k:'all'}" class="${g===k?'on':''}">${esc(n)}<span>${c}</span></a>`).join('')}</nav>`;
-    h+=list.length?'<ul class="grid">'+list.map(p=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${fresh.includes(p)?'<span class="gpill" style="--g:#2f6b4f">New</span>':''}${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`).join('')+'</ul>':'<p class="empty">No posts match your search.</p>';
+    const card=(p,tag)=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${tag&&fresh.includes(p)?'<span class="gpill" style="--g:#2f6b4f">New</span>':''}${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`;
+    const row=(id,t,d,l)=>`<section class="shf" aria-label="${t}"><div class="shfh"><h4>${t}<small>${d}</small></h4><div class="shfa"><button type="button" data-row="${id}" data-d="-1" aria-label="Scroll ${t} left">←</button><button type="button" data-row="${id}" data-d="1" aria-label="Scroll ${t} right">→</button></div></div><ul class="shfr" id="${id}" tabindex="0" aria-label="${t}">${l.map(p=>card(p)).join('')}</ul></section>`;
+    h+=!sorted.length?'<p class="empty">No posts match your search.</p>'
+      :rows?row('rowPop','Popular books','The most loved books first',g?popular:popular.slice(0,ROW_MAX))+row('rowNew','New books',g?'Just added':'Just added, from different topics',fresh)+(g?'<div class="shfm"></div>':`<div class="shfm"><button class="btn pri" type="button" id="allB">See all ${sorted.length} books ↓</button></div>`)
+      :'<ul class="grid">'+sorted.map(p=>card(p,1)).join('')+'</ul>';
   }
-  h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();demoLoop();
+  h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();shelfWire();demoLoop();
 }
 
 let sbuyOn=false;
@@ -1099,18 +1111,22 @@ addEventListener('hashchange',()=>{if(location.pathname!=='/'){location.href='/'
 const LK='blog-local-v1';
 let CLIENT=null,GCRED='';
 const local=()=>{try{return JSON.parse(localStorage.getItem(LK))||{posts:{},drafts:{},site:null}}catch(e){return{posts:{},drafts:{},site:null}}};
-// Shelves show two popular books, then one new arrival, and so on.
+// Browse by shelf shows a row of popular books above a row of new arrivals.
 // New = published in the last 30 days, after the launch batch (which all share the same dates).
-const LAUNCH_END=Date.UTC(2026,11,9,12),NEW_DAYS=30,NEW_MAX=12;
+const LAUNCH_END=Date.UTC(2026,11,9,12),NEW_DAYS=30,NEW_MAX=12,ROW_MAX=15;
 // Newest first, always taking the genre shown longest ago so the new arrivals stay varied.
 function freshPicks(posts){
   const now=Date.now(),pool=posts.filter(p=>p.book&&!p.scheduled&&p.date<=now&&p.date>Math.max(LAUNCH_END,now-NEW_DAYS*864e5)).sort((a,b)=>b.date-a.date),out=[],used={};
   while(pool.length&&out.length<NEW_MAX){let k=0;pool.forEach((p,i)=>{if((used[gOf(p)]||0)<(used[gOf(pool[k])]||0))k=i});const [p]=pool.splice(k,1);out.push(p);used[gOf(p)]=out.length}
   return out}
-function mixShelf(posts,fresh){
-  const rest=posts.filter(p=>!fresh.includes(p)),out=[];let i=0;
-  for(const n of fresh){out.push(...rest.slice(i,i+2),n);i+=2}
-  return out.concat(rest.slice(i))}
+// Arrow buttons for the two sideways rows, and "See all", which swaps them for the full grid.
+function shelfWire(){
+  document.querySelectorAll('.shfr').forEach(el=>{
+    const bs=[...document.querySelectorAll(`[data-row="${el.id}"]`)];
+    const upd=()=>{bs[0].disabled=el.scrollLeft<8;bs[1].disabled=el.scrollLeft+el.clientWidth>el.scrollWidth-8};bs[0].parentNode.hidden=el.scrollWidth<=el.clientWidth+8;
+    bs.forEach(b=>b.addEventListener('click',()=>el.scrollBy({left:b.dataset.d*el.clientWidth*.85,behavior:'smooth'})));
+    el.addEventListener('scroll',upd,{passive:true});upd()});
+  $('#allB')?.addEventListener('click',()=>{st.allBooks=true;lastView='';refresh()})}
 const byFame=(a,b)=>(a.fame||1e4)-(b.fame||1e4)||(b.date||0)-(a.date||0);
 const sortP=a=>a.sort((x,y)=>(y.date||y.updated||0)-(x.date||x.updated||0));
 const saveL=L=>{try{localStorage.setItem(LK,JSON.stringify(L))}catch(e){}};
