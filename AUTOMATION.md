@@ -27,6 +27,7 @@ so they understand why it matters and want to read the whole thing (the site sho
    - cover = `https://covers.openlibrary.org/b/id/<cover id>-L.jpg`
    - if there is no cover id: `https://covers.openlibrary.org/b/isbn/<isbn13>-L.jpg`
    - if the ISBN can't be verified after 3 tries, choose a different book.
+   - if Open Library has no cover at all (new books): save one as `public/books/covers/<slug>.jpg` and use `/books/covers/<slug>.jpg`.
    (Do not use openlibrary.org/search.json — it is blocked for automated fetches.)
 4. Write the post in **English**, about **800 words (720–900)**, Markdown, with exactly this shape
    (the site turns these headings into styled cards, so keep the wording of the headings):

@@ -1,0 +1,567 @@
+{
+ "slug": "protocols",
+ "post": "book-20261222-protocols",
+ "title": "Protocols",
+ "author": "Andrew D. Huberman",
+ "isbn10": "1668032147",
+ "cover": "/books/covers/protocols.jpg",
+ "start": "2027-01-18",
+ "oneLine": "You don't need expensive pills or gadgets: light, movement, breathing, simple food and good rest are the best tools for your body and mind.",
+ "videoAlts": [],
+ "days": [
+  {
+   "day": "Mon",
+   "title": "Protocols for Sleep",
+   "chapters": "Chapter 1",
+   "video": {
+    "yt": "AKGrmY8OSHM",
+    "title": "NSDR (Non-Sleep Deep Rest) with Dr. Andrew Huberman",
+    "by": "Virtusan",
+    "len": "10:49",
+    "alts": [
+     {
+      "yt": "KHIbgSN2qAU",
+      "title": "10 Minute Non-Sleep Deep Rest (NSDR)",
+      "by": "Huberman Lab Clips",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "This week's book is about your body, in simple words. It has seven chapters, so we learn one chapter a day. We start with the one that helps all the others: sleep.",
+   "text": "What do you need for a good night? Many people think about the bed or the pillow. Andrew Huberman, a brain scientist, says that good sleep starts in the morning.\n\nFirst, think about light. Go outside soon after you wake up, even on a cloudy day. Go out again before the sun goes down. Then, in the last hour before bed, keep your lights low and turn off your screens.\n\nSecond, keep the same hours. Try to go to bed and wake up at almost the same time every day. Your body likes a regular plan.\n\nThird, help your body to cool down. Your body needs to be a little cooler to sleep well. Keep your bedroom cool and dark. A warm shower before bed can help too, because your body loses heat after it.\n\nAnd what about caffeine? It can stay in your body for a long time, so stop coffee and tea after one or two in the afternoon.\n\nWhat if you still have a bad night? Take a short nap of fifteen to twenty minutes. Or lie down, close your eyes and listen to a calm voice for ten minutes. It does not replace real sleep, but it can help you feel fresh again.\n\nChoose one of these ideas tonight, and be patient with yourself.",
+   "vocab": [
+    {
+     "word": "pillow",
+     "ipa": "/ˈpɪl.əʊ/",
+     "meaning": "the soft thing you put under your head in bed",
+     "example": "Many people think about the bed or the pillow."
+    },
+    {
+     "word": "caffeine",
+     "ipa": "/ˈkæf.iːn/",
+     "meaning": "the thing in coffee and tea that keeps you awake",
+     "example": "Caffeine can stay in your body for a long time."
+    },
+    {
+     "word": "cool down",
+     "ipa": "/kuːl daʊn/",
+     "meaning": "to become less hot",
+     "example": "Help your body to cool down."
+    },
+    {
+     "word": "screens",
+     "ipa": "/skriːnz/",
+     "meaning": "the front part of phones, computers and TVs",
+     "example": "Keep your lights low and turn off your screens."
+    },
+    {
+     "word": "replace",
+     "ipa": "/rɪˈpleɪs/",
+     "meaning": "to take the place of something",
+     "example": "It does not replace real sleep."
+    },
+    {
+     "word": "patient",
+     "ipa": "/ˈpeɪ.ʃənt/",
+     "meaning": "able to wait calmly",
+     "example": "Be patient with yourself."
+    }
+   ],
+   "questions": [
+    "What time do you usually go to bed?",
+    "What do you do in the last hour before you sleep?",
+    "When do you drink your last coffee or tea of the day?",
+    "What helps you after a night of bad sleep?",
+    "Do people in your country take naps?"
+   ],
+   "try": "**Turn off your screens** one hour before bed tonight.",
+   "starters": [
+    "I usually go to bed at…",
+    "Before I sleep, I…",
+    "After a bad night, I…"
+   ],
+   "kind": "lesson",
+   "n": 1,
+   "seed": [],
+   "sum": "Good sleep starts in the morning: get daylight early, keep the same hours, and make your nights dark and cool.",
+   "tries": [
+    "**Go outside** for five to ten minutes soon after you wake up.",
+    "**Turn off your screens** one hour before bed.",
+    "**Make your bedroom cool and dark** tonight.",
+    "**Choose one wake-up time** and use it every day this week."
+   ]
+  },
+  {
+   "day": "Tue",
+   "title": "Protocols for Exercise",
+   "chapters": "Chapter 2",
+   "video": {
+    "yt": "bqt7qh5oq38",
+    "title": "How to Build Your Weekly Workout Program",
+    "by": "Jeff Cavaliere & Dr. Andrew Huberman",
+    "len": ""
+   },
+   "intro": "Today is about moving your body. Don't worry, you don't need a gym to begin. The first step is really just a step.",
+   "text": "When we hear the word exercise, many of us think about losing weight. Huberman wants us to think bigger. Moving your body also helps your mood, your sleep and your brain.\n\nHis weekly plan has three parts. First, strength: exercises that make your muscles work hard. Second, cardio: exercises that make your heart beat faster, such as running, cycling or dancing. Third, a little stretching to keep your body flexible. And under all of this, there is walking, every single day.\n\nWhy do we need different kinds? Because your body learns from what you ask it to do. Lifting something heavy teaches your muscles. A long, easy bike ride teaches your heart.\n\nThe full plan has six training days a week, and that is a lot. You don't need to start there. If you are a beginner, go slowly and build up little by little.\n\nHere is an easy way to begin. After your next meal, walk for ten minutes. Do it alone with music, or invite someone you love. A small walk that you really do is better than a perfect plan that you never start.",
+   "vocab": [
+    {
+     "word": "mood",
+     "ipa": "/muːd/",
+     "meaning": "the way you feel at a particular time",
+     "example": "Moving your body also helps your mood."
+    },
+    {
+     "word": "strength",
+     "ipa": "/streŋθ/",
+     "meaning": "how strong you are",
+     "example": "First, strength: exercises that make your muscles work hard."
+    },
+    {
+     "word": "muscles",
+     "ipa": "/ˈmʌs.əlz/",
+     "meaning": "the parts of your body that help you move",
+     "example": "Lifting something heavy teaches your muscles."
+    },
+    {
+     "word": "flexible",
+     "ipa": "/ˈflek.sə.bəl/",
+     "meaning": "able to bend and move easily",
+     "example": "Stretching keeps your body flexible."
+    },
+    {
+     "word": "beginner",
+     "ipa": "/bɪˈɡɪn.ə/",
+     "meaning": "a person who is just starting to learn something",
+     "example": "If you are a beginner, go slowly."
+    },
+    {
+     "word": "invite",
+     "ipa": "/ɪnˈvaɪt/",
+     "meaning": "to ask someone to join you",
+     "example": "Invite someone you love."
+    }
+   ],
+   "questions": [
+    "What kind of movement do you enjoy most?",
+    "How do you feel after a walk?",
+    "What stops you from exercising?",
+    "Which is harder for you: strength, cardio or stretching?",
+    "Who would you like to walk with, and where?"
+   ],
+   "try": "**Walk for ten minutes** after one meal today.",
+   "starters": [
+    "I really enjoy…",
+    "After a walk, I feel…",
+    "I don't exercise when…"
+   ],
+   "kind": "lesson",
+   "n": 2,
+   "seed": [],
+   "sum": "Mix strength, cardio and stretching, and walk every day, but start small.",
+   "tries": [
+    "**Walk for ten minutes** after one meal today.",
+    "**Do ten slow squats** or stand up from a chair ten times.",
+    "**Dance to one song** that makes your heart beat faster.",
+    "**Stretch for two minutes** before you go to bed."
+   ]
+  },
+  {
+   "day": "Wed",
+   "title": "Protocols for Stress Control",
+   "chapters": "Chapter 3",
+   "video": {
+    "yt": "rBdhqBGqiMc",
+    "title": "Reduce Anxiety & Stress with the Physiological Sigh",
+    "by": "Andrew Huberman",
+    "len": "",
+    "alts": [
+     {
+      "yt": "PZ-GvIOhcf8",
+      "title": "How to Control Stress in Real-Time",
+      "by": "Andrew Huberman",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Today you will learn a breathing tool that takes less than a minute. You can use it at work, on the bus, or before you speak English.",
+   "text": "Your heart beats fast. Your hands feel cold. You have to speak in front of other people. We all know this feeling. It is stress.\n\nHuberman says that stress is not always bad. It wakes us up and helps us act. The problem comes when we can't turn it off. So we need a tool that works quickly, and we carry it with us all day: our breath.\n\nThe tool is called the physiological sigh. The name is long, but the action is easy. Breathe in deeply through your nose. Before you breathe out, take one more short breath in. Then let the air go out slowly through your mouth, until your lungs feel empty.\n\nDo this one, two or three times. A long breath out helps your heart slow down, and your body starts to feel safe again.\n\nNobody around you will even notice. Use it before a difficult conversation, in a traffic jam, or when a message makes you angry. Breathe first, then answer.\n\nLet's practise now, before we read the next sentence. In through the nose, a little more, and slowly out.",
+   "vocab": [
+    {
+     "word": "stress",
+     "ipa": "/stres/",
+     "meaning": "a worried or nervous feeling when life is difficult",
+     "example": "Stress is not always bad."
+    },
+    {
+     "word": "breath",
+     "ipa": "/breθ/",
+     "meaning": "the air that goes in and out of your body",
+     "example": "We carry it with us all day: our breath."
+    },
+    {
+     "word": "physiological sigh",
+     "ipa": "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl saɪ/",
+     "meaning": "two breaths in through the nose and one long breath out",
+     "example": "The tool is called the physiological sigh."
+    },
+    {
+     "word": "lungs",
+     "ipa": "/lʌŋz/",
+     "meaning": "the two parts inside your chest that you breathe with",
+     "example": "Until your lungs feel empty."
+    },
+    {
+     "word": "notice",
+     "ipa": "/ˈnəʊ.tɪs/",
+     "meaning": "to see or feel that something is happening",
+     "example": "Nobody around you will even notice."
+    },
+    {
+     "word": "traffic jam",
+     "ipa": "/ˈtræf.ɪk dʒæm/",
+     "meaning": "a long line of cars that can't move",
+     "example": "Use it in a traffic jam."
+    }
+   ],
+   "questions": [
+    "When do you feel stressed most often?",
+    "How does your body feel when you are stressed?",
+    "What do you usually do to calm down?",
+    "Try the breathing tool now. How do you feel after it?",
+    "Can stress ever be helpful? Give an example."
+   ],
+   "try": "**Do two physiological sighs** the next time you feel tense.",
+   "starters": [
+    "I feel stressed when…",
+    "To calm down, I usually…",
+    "After breathing like this, I feel…"
+   ],
+   "kind": "lesson",
+   "n": 3,
+   "seed": [],
+   "sum": "Two breaths in and one long breath out can help you calm down in less than a minute.",
+   "tries": [
+    "**Do two physiological sighs** right now, sitting down.",
+    "**Use the same breath** before your next call or meeting.",
+    "**Wait for one long breath out** before you answer a difficult message.",
+    "**Teach the breath** to one person in English."
+   ]
+  },
+  {
+   "day": "Thu",
+   "title": "Protocols for Nutrition",
+   "chapters": "Chapter 4",
+   "video": {
+    "yt": "eAD31MVUQQE",
+    "title": "Simple Tool to Make Better Food Choices",
+    "by": "YouTube",
+    "len": ""
+   },
+   "intro": "Today we talk about food, with no strict diet and no guilt. The main idea is to eat more food that looks like it came from nature.",
+   "text": "There are so many diets today. One tells you to stop eating bread. Another tells you to stop eating fruit. It is easy to feel confused.\n\nHuberman's advice is calmer. Most of the time, choose whole foods. These are foods that have not changed much since they left the farm, the tree or the sea: vegetables, fruit, eggs, fish, meat, beans and rice.\n\nTry to have some protein with each meal, because it helps your muscles and keeps you full. Add many vegetables and a healthy fat, such as olive oil. He also likes fermented foods without much sugar, like plain yogurt or kimchi.\n\nWhat should we eat less often? Food from a factory with a long list of ingredients, like chips, cookies and sweet drinks. They mix sugar and fat in a way that makes it hard to stop.\n\nYou don't have to be perfect. Start with one meal. Look at your plate and ask, \"Which part of this looks like real food?\" Then make that part a little bigger tomorrow. Small changes are easier to keep, and you can still enjoy your birthday cake.",
+   "vocab": [
+    {
+     "word": "confused",
+     "ipa": "/kənˈfjuːzd/",
+     "meaning": "not able to understand something clearly",
+     "example": "It is easy to feel confused."
+    },
+    {
+     "word": "whole foods",
+     "ipa": "/həʊl fuːdz/",
+     "meaning": "natural foods that have not been changed much",
+     "example": "Most of the time, choose whole foods."
+    },
+    {
+     "word": "protein",
+     "ipa": "/ˈprəʊ.tiːn/",
+     "meaning": "something in food like eggs, fish and beans that builds your body",
+     "example": "Try to have some protein with each meal."
+    },
+    {
+     "word": "fermented",
+     "ipa": "/fəˈmen.tɪd/",
+     "meaning": "changed by good bacteria, like yogurt or kimchi",
+     "example": "He also likes fermented foods."
+    },
+    {
+     "word": "factory",
+     "ipa": "/ˈfæk.tər.i/",
+     "meaning": "a building where things are made by machines",
+     "example": "Food from a factory with a long list of ingredients."
+    },
+    {
+     "word": "ingredients",
+     "ipa": "/ɪnˈɡriː.di.ənts/",
+     "meaning": "the different foods used to make a dish",
+     "example": "A long list of ingredients."
+    }
+   ],
+   "questions": [
+    "What did you eat for breakfast today?",
+    "Which healthy dish from your country would you recommend?",
+    "Is there a fermented food in your culture? What is it like?",
+    "Which snack is the hardest for you to stop eating?",
+    "What is one small change you could make to your dinner?"
+   ],
+   "try": "**Add one whole food** to a meal that usually comes from a packet.",
+   "starters": [
+    "This morning I ate…",
+    "In my country, we have…",
+    "I can't stop eating…"
+   ],
+   "kind": "lesson",
+   "n": 4,
+   "seed": [],
+   "sum": "Eat mostly simple, whole foods, and change one meal at a time.",
+   "tries": [
+    "**Add one vegetable** to your next meal.",
+    "**Have some protein** with your breakfast, such as eggs, yogurt or beans.",
+    "**Read the ingredients** on one packet in your kitchen.",
+    "**Drink water** instead of one sweet drink today."
+   ]
+  },
+  {
+   "day": "Fri",
+   "title": "Protocols for Light",
+   "chapters": "Chapter 5",
+   "video": {
+    "yt": "WDv4AWk0J3U",
+    "title": "How to Feel Energized & Sleep Better With One Morning Activity",
+    "by": "Huberman Lab Clips",
+    "len": ""
+   },
+   "intro": "Today's chapter is about something free that is waiting outside your door every morning: daylight.",
+   "text": "Do you feel tired in the morning and wide awake at night? Huberman says the answer may be light.\n\nDeep inside your brain there is a small clock. It tells your body when to wake up and when to sleep. But this clock needs a signal every day, and the strongest signal is light.\n\nSo his advice is very simple. Go outside in the first hour after you wake up. On a sunny day, about ten minutes is enough. On a cloudy day, stay a little longer. You don't need to look at the sun, and you should never stare at it. Just be outside with the sky above you.\n\nIn the evening, do the opposite. Turn off the bright lights on the ceiling and use a small lamp. Put your phone away before bed. Darkness tells your brain that the day is over.\n\nBright mornings and dark evenings work together. You can start tomorrow. Take your coffee to the balcony, walk the dog, or stand in the garden and enjoy the fresh air.",
+   "vocab": [
+    {
+     "word": "signal",
+     "ipa": "/ˈsɪɡ.nəl/",
+     "meaning": "a sign that tells someone or something what to do",
+     "example": "The strongest signal is light."
+    },
+    {
+     "word": "advice",
+     "ipa": "/ədˈvaɪs/",
+     "meaning": "an opinion about what someone should do",
+     "example": "His advice is very simple."
+    },
+    {
+     "word": "stare",
+     "ipa": "/steə/",
+     "meaning": "to look at something for a long time",
+     "example": "You should never stare at the sun."
+    },
+    {
+     "word": "opposite",
+     "ipa": "/ˈɒp.ə.zɪt/",
+     "meaning": "completely different",
+     "example": "In the evening, do the opposite."
+    },
+    {
+     "word": "ceiling",
+     "ipa": "/ˈsiː.lɪŋ/",
+     "meaning": "the top part of a room, above your head",
+     "example": "Turn off the bright lights on the ceiling."
+    },
+    {
+     "word": "darkness",
+     "ipa": "/ˈdɑːk.nəs/",
+     "meaning": "when there is little or no light",
+     "example": "Darkness tells your brain that the day is over."
+    }
+   ],
+   "questions": [
+    "What do you usually do in the first hour after you wake up?",
+    "Are you a morning person or a night person?",
+    "How much time do you spend outside on a normal day?",
+    "What makes it hard for you to put your phone away at night?",
+    "How could you get more morning light where you live?"
+   ],
+   "try": "**Go outside for ten minutes** in the first hour after you wake up.",
+   "starters": [
+    "When I wake up, I…",
+    "I am a morning person because…",
+    "I could get more light by…"
+   ],
+   "kind": "lesson",
+   "n": 5,
+   "seed": [],
+   "sum": "Get bright light in the morning and keep your evenings dark, so your body knows when to sleep.",
+   "tries": [
+    "**Go outside for ten minutes** in the first hour after you wake up.",
+    "**Open the curtains** as soon as you get out of bed.",
+    "**Use a small lamp** in the evening, not the bright ceiling light.",
+    "**Leave your phone outside the bedroom** tonight."
+   ]
+  },
+  {
+   "day": "Sat",
+   "label": "Bonus",
+   "title": "Protocols for Focus",
+   "chapters": "Chapter 6",
+   "video": {
+    "yt": "6f6146fuZSI",
+    "title": "Expect and Embrace Errors",
+    "by": "Dr. Andrew Huberman",
+    "len": ""
+   },
+   "intro": "This lesson is perfect for English learners. Your mistakes are not a bad sign. They show that your brain is getting ready to learn.",
+   "text": "You are speaking English and you forget a word. Your face gets hot. You want to stop. Does this mean that you are bad at languages? Huberman would say no. It means that your brain is paying attention.\n\nWhen we make a mistake, the brain notices that something must change. That uncomfortable feeling is a part of learning. If everything is easy, there is nothing new to learn. If everything is too hard, we give up. A good exercise is one where you are right most of the time, and wrong some of the time.\n\nThe second part of learning is a surprise. It happens when you stop. Much of the change in your brain takes place later, when you rest and when you sleep. The night after you study is especially important.\n\nSo here is a simple plan. Put your phone in another room. Study with full focus for a short time. Take a quiet break. Then close your book and test yourself: what do I remember?\n\nTonight, go to bed on time. Your brain still has some work to do, and it will do it while you dream.",
+   "vocab": [
+    {
+     "word": "attention",
+     "ipa": "/əˈten.ʃən/",
+     "meaning": "when you watch, listen or think carefully",
+     "example": "Your brain is paying attention."
+    },
+    {
+     "word": "uncomfortable",
+     "ipa": "/ʌnˈkʌmf.tə.bəl/",
+     "meaning": "not relaxed; a little unpleasant",
+     "example": "That uncomfortable feeling is a part of learning."
+    },
+    {
+     "word": "give up",
+     "ipa": "/ɡɪv ʌp/",
+     "meaning": "to stop trying",
+     "example": "If everything is too hard, we give up."
+    },
+    {
+     "word": "focus",
+     "ipa": "/ˈfəʊ.kəs/",
+     "meaning": "giving all your attention to one thing",
+     "example": "Study with full focus for a short time."
+    },
+    {
+     "word": "test yourself",
+     "ipa": "/test jɔːˈself/",
+     "meaning": "to check what you know without help",
+     "example": "Close your book and test yourself."
+    },
+    {
+     "word": "remember",
+     "ipa": "/rɪˈmem.bə/",
+     "meaning": "to keep something in your mind",
+     "example": "What do I remember?"
+    }
+   ],
+   "questions": [
+    "Tell us about a funny mistake you made in English.",
+    "How do you feel when you make a mistake in front of others?",
+    "Where and when do you study best?",
+    "How do you take a break when you are learning?",
+    "What did you learn this week that you want to remember?"
+   ],
+   "try": "**Study one small thing** with your phone in another room, then test yourself.",
+   "starters": [
+    "Once I said…",
+    "When I make a mistake, I…",
+    "I study best when…"
+   ],
+   "kind": "lesson",
+   "n": 6,
+   "seed": [],
+   "sum": "Mistakes show your brain what to change, and rest and sleep help the change to stay.",
+   "tries": [
+    "**Study for fifteen minutes** with your phone in another room.",
+    "**Say three sentences out loud** in English, even with mistakes.",
+    "**Close your book** and write down what you remember.",
+    "**Go to bed on time** tonight so your brain can finish the work."
+   ]
+  },
+  {
+   "day": "Sun",
+   "label": "Bonus",
+   "title": "Protocols for Personal Growth",
+   "chapters": "Chapter 7",
+   "video": {
+    "yt": "XsHIV9PxAV4",
+    "title": "The expressive writing method",
+    "by": "James Pennebaker",
+    "len": ""
+   },
+   "intro": "Our last lesson is a quiet one. We learn how writing can help us with difficult feelings, and then we choose one habit to keep from this week.",
+   "text": "Some feelings stay inside us for a long time. We don't talk about them, but they are still there. In the last part of his book, Huberman shares a writing exercise based on the work of the psychologist James Pennebaker.\n\nIt works like this. For four days, you write for fifteen to twenty minutes about something difficult in your life. You write what happened, how you felt and how you feel now. Don't worry about grammar or spelling. Nobody needs to read it. You can even throw the paper away.\n\nWriting can be hard, and you may feel a little sad afterwards. That is normal. But if a memory is very painful, don't do this alone. Talk to a doctor or a therapist first.\n\nNow let's look back at our week. We learned about sleep, movement, breathing, simple food, light and focus. Please don't try to do everything at once.\n\nHuberman invites us to be curious, like a scientist. Choose one protocol. Try it for a week and watch what changes. If it helps you, keep it. If it doesn't, choose another one.",
+   "vocab": [
+    {
+     "word": "psychologist",
+     "ipa": "/saɪˈkɒl.ə.dʒɪst/",
+     "meaning": "a person who studies how people think and feel",
+     "example": "It is based on the work of the psychologist James Pennebaker."
+    },
+    {
+     "word": "spelling",
+     "ipa": "/ˈspel.ɪŋ/",
+     "meaning": "writing words with the correct letters",
+     "example": "Don't worry about grammar or spelling."
+    },
+    {
+     "word": "afterwards",
+     "ipa": "/ˈɑːf.tə.wədz/",
+     "meaning": "later, when something is finished",
+     "example": "You may feel a little sad afterwards."
+    },
+    {
+     "word": "painful",
+     "ipa": "/ˈpeɪn.fəl/",
+     "meaning": "making you feel hurt",
+     "example": "If a memory is very painful, don't do this alone."
+    },
+    {
+     "word": "curious",
+     "ipa": "/ˈkjʊə.ri.əs/",
+     "meaning": "wanting to know or learn more",
+     "example": "Huberman invites us to be curious, like a scientist."
+    },
+    {
+     "word": "protocol",
+     "ipa": "/ˈprəʊ.tə.kɒl/",
+     "meaning": "a clear set of steps to follow",
+     "example": "Choose one protocol."
+    }
+   ],
+   "questions": [
+    "Do you like writing about your feelings? Why or why not?",
+    "Which is easier for you: writing or talking?",
+    "Which lesson from this week was the most useful?",
+    "Which one protocol will you try next week?",
+    "How will you know if it is helping you?"
+   ],
+   "try": "**Choose one protocol** from this week and write down when you will do it.",
+   "starters": [
+    "For me, writing is…",
+    "The most useful lesson was…",
+    "Next week I will try…"
+   ],
+   "kind": "lesson",
+   "n": 7,
+   "seed": [],
+   "circle": {
+    "slots": [],
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
+    ],
+    "vote": []
+   },
+   "sum": "Write to understand your feelings, then choose one small protocol and test it for a week.",
+   "tries": [
+    "**Write for ten minutes** about how you feel this week.",
+    "**Choose one protocol** you want to keep.",
+    "**Write down when and where** you will do it.",
+    "**Share your choice** with a friend or in the discussion below."
+   ]
+  }
+ ]
+}

@@ -267,7 +267,6 @@ export async function onRequest({ request: req, env, params }) {
         "FROM users u LEFT JOIN progress p ON p.email = u.email GROUP BY u.email ORDER BY u.joined DESC LIMIT 5000").all();
       return json(results);
     }
-    if (res === "import" && m === "POST") return json(await importOld(env, req, await req.json().catch(() => ({}))));
 
     return json({ error: "not found" }, 404);
   } catch (e) {
@@ -312,55 +311,4 @@ async function stats(env, days) {
     devices: rows(7),
     countries: rows(8),
   };
-}
-
-/* ---------- one-time import from the old Netlify site ---------- */
-// step "base": own posts, deleted posts, settings, drafts (drafts need the admin's fresh Google token).
-// step "comments": reviews for up to 40 post ids per call (the free plan allows 50 outgoing requests per call).
-async function importOld(env, req, b) {
-  let from;
-  try { from = new URL(b.from); } catch { return { error: "bad address" }; }
-  if (from.protocol !== "https:") return { error: "bad address" };
-  const get = async (path, auth) => {
-    const r = await fetch(new URL(path, from), { headers: auth ? { authorization: "Bearer " + auth } : {} });
-    if (!r.ok) throw new Error(path + " " + r.status);
-    return r.json();
-  };
-  if (b.step === "comments") {
-    const ids = (Array.isArray(b.ids) ? b.ids : []).filter((x) => POST_ID.test(x)).slice(0, 40);
-    const d = await db(env);
-    let n = 0;
-    for (const id of ids) {
-      const list = await get("/api/comments/" + encodeURIComponent(id)).catch(() => []);
-      if (!list.length) continue;
-      await d.batch(list.map((c) => d.prepare("INSERT OR IGNORE INTO comments (id, post, name, text, rating, date, ip) VALUES (?, ?, ?, ?, ?, ?, '')")
-        .bind(String(c.id).slice(0, 40), id, String(c.name || "").slice(0, 40), String(c.text || "").slice(0, 1500), Math.min(5, Math.max(1, Math.round(c.rating) || 5)), Number(c.date) || Date.now())));
-      n += list.length;
-    }
-    return { comments: n };
-  }
-  const [old, site] = await Promise.all([get("/api/posts"), get("/api/site").catch(() => null)]);
-  const autoR = await env.ASSETS.fetch(new URL("/books/posts.json", req.url));
-  const auto = autoR.ok ? await autoR.json() : [];
-  const byId = Object.fromEntries(auto.map((p) => [p.id, p]));
-  const same = (a, c) => a.title === c.title && a.body === c.body && (a.genre || "") === (c.genre || "") && JSON.stringify(a.book || null) === JSON.stringify(c.book || null);
-  // a post is "own" if it isn't in the repo, or was edited on the site
-  const own = old.filter((p) => !byId[p.id] || !same(clean(p), clean(byId[p.id]))).map(clean);
-  const oldIds = new Set(old.map((p) => p.id));
-  const now = Date.now();
-  const hidden = auto.filter((p) => Number(p.date) <= now && !oldIds.has(p.id)).map((p) => p.id);
-  const current = await kvGet(env, "posts", null);
-  const merged = [...own, ...(current || []).filter((p) => !own.some((o) => o.id === p.id))];
-  await kvSet(env, "posts", merged);
-  await kvSet(env, "hidden", [...new Set([...(await kvGet(env, "hidden", [])), ...hidden])]);
-  if (site) await kvSet(env, "site", site);
-  let drafts = null;
-  if (b.credential) {
-    drafts = await get("/api/drafts", b.credential).catch(() => null);
-    if (drafts) {
-      const cur = await kvGet(env, "drafts", []);
-      await kvSet(env, "drafts", [...drafts.map(clean), ...cur.filter((p) => !drafts.some((x) => x.id === p.id))]);
-    }
-  }
-  return { posts: own.length, hidden: hidden.length, site: !!site, drafts: drafts ? drafts.length : null, ids: old.map((p) => p.id) };
 }

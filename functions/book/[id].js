@@ -26,7 +26,7 @@ export async function onRequestGet({ request: req, env, params }) {
     mainEntityOfPage: canonical,
     author: { "@type": "Person", name: "Jenny Tran" },
     publisher: { "@type": "Organization", name: SITE },
-    ...(b && b.cover ? { image: b.cover } : {}),
+    ...(b && b.cover ? { image: new URL(b.cover, canonical).href } : {}),
     ...(b ? { about: { "@type": "Book", name: b.title, author: { "@type": "Person", name: b.author }, ...(b.isbn13 || b.isbn10 ? { isbn: b.isbn13 || b.isbn10 } : {}) } } : {}),
   };
   const rel = posts.filter((x) => x !== p && x.book && x.genre === p.genre).sort(byFame).slice(0, 6);
