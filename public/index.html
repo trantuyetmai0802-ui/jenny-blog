@@ -871,7 +871,7 @@ function home(){
     const card=(p,tag)=>`<li class="card paper">${stroke(p.color||'#3d5a95')}${cvr(p.book,gOf(p))}<div class="meta"><a class="gpill" style="--g:${gCol(gOf(p))}" href="#genre-${gOf(p)}">${esc(gName(gOf(p)))}</a>${tag&&fresh.includes(p)?'<span class="gpill" style="--g:#2f6b4f">New</span>':''}${p.scheduled?`<span class="gpill" style="--g:#1c2240">Scheduled · ${fmt(p.date)}</span>`:''}</div><h2><a href="/book/${esc(p.id)}">${ttl(p.title)}</a></h2><p>${esc(excerpt(p.body,130))}</p><div class="meta"><span>${fmt(p.date)}</span><span>${mins(p.body)} min read</span></div></li>`;
     const row=(id,t,d,l)=>`<section class="shf" aria-label="${t}"><div class="shfh"><h4>${t}<small>${d}</small></h4><div class="shfa"><button type="button" data-row="${id}" data-d="-1" aria-label="Scroll ${t} left">←</button><button type="button" data-row="${id}" data-d="1" aria-label="Scroll ${t} right">→</button></div></div><ul class="shfr" id="${id}" tabindex="0" aria-label="${t}">${l.map(p=>card(p)).join('')}</ul></section>`;
     h+=!sorted.length?'<p class="empty">No posts match your search.</p>'
-      :rows?row('rowPop','Popular books','The most loved books first',g?popular:popular.slice(0,ROW_MAX))+row('rowNew','New books',g?'Just added':'Just added, from different topics',fresh)+(g?'<div class="shfm"></div>':`<div class="shfm"><button class="btn pri" type="button" id="allB">See all ${sorted.length} books ↓</button></div>`)
+      :rows?row('rowNew','New books',g?'Just added':'Just added, from different topics',fresh)+row('rowPop','Popular books','The most loved books first',g?popular:popular.slice(0,ROW_MAX))+(g?'<div class="shfm"></div>':`<div class="shfm"><button class="btn pri" type="button" id="allB">See all ${sorted.length} books ↓</button></div>`)
       :'<ul class="grid">'+sorted.map(p=>card(p,1)).join('')+'</ul>';
   }
   h+='</div>';$('#view').innerHTML=h;mountCanvas();howWire();shelfWire();demoLoop();
@@ -1111,7 +1111,7 @@ addEventListener('hashchange',()=>{if(location.pathname!=='/'){location.href='/'
 const LK='blog-local-v1';
 let CLIENT=null,GCRED='';
 const local=()=>{try{return JSON.parse(localStorage.getItem(LK))||{posts:{},drafts:{},site:null}}catch(e){return{posts:{},drafts:{},site:null}}};
-// Browse by shelf shows a row of popular books above a row of new arrivals.
+// Browse by shelf shows a row of new arrivals above a row of popular books.
 // New = published in the last 30 days, after the launch batch (which all share the same dates).
 const LAUNCH_END=Date.UTC(2026,11,9,12),NEW_DAYS=30,NEW_MAX=12,ROW_MAX=15;
 // Newest first, always taking the genre shown longest ago so the new arrivals stay varied.
