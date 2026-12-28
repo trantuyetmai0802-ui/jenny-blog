@@ -1,0 +1,955 @@
+{
+ "slug": "mindset",
+ "post": "book-20261209-mindset",
+ "title": "Mindset",
+ "author": "Carol S. Dweck",
+ "isbn10": "0345472322",
+ "cover": "https://covers.openlibrary.org/b/id/1185470-L.jpg",
+ "start": "2027-01-04",
+ "oneLine": "If you believe your abilities can grow, challenges, effort and even failure become ways to learn, and that belief can be learned.",
+ "videoAlts": [
+  {
+   "yt": "9ib2CHlIzZk",
+   "title": "Growth Mindset by Carol Dweck (animated book summary)",
+   "by": "book summary",
+   "len": ""
+  },
+  {
+   "yt": "H-MSmqeV5P4",
+   "title": "Growth Mindset Explained in 5 Minutes",
+   "by": "explainer",
+   "len": ""
+  }
+ ],
+ "days": [
+  {
+   "day": "Mon",
+   "title": "Two mindsets, two worlds",
+   "chapters": "Chapter 1",
+   "video": {
+    "yt": "2w67CXc2IIk",
+    "title": "The 2 Mindsets That Decide Your Future (Mindset, Ch. 1)",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "LUMWreb5aNk",
+      "title": "The 2 Mindsets That Decide Your Future (Mindset, Ch. 1)",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "dXyzfqDM7Zw",
+      "title": "The 2 Mindsets That Decide Your Future (Mindset, Ch. 1)",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "This week's book is Mindset by Carol Dweck, a famous psychologist. Today we meet her big idea: there are two ways to think about your own abilities, and the one you choose changes a lot.",
+   "text": "Carol Dweck, a psychologist at Stanford University, studied students for many years. She noticed that some of them loved hard problems, while others were afraid of them. The difference was not how clever they were. It was what they believed about themselves.\n\nSome people have a fixed mindset. They believe that intelligence and talent are set at birth: you have them or you don't. For them, every test is a judgement. If they do well, they are smart. If they do badly, they are not. So they try hard to look good and avoid anything difficult.\n\nOther people have a growth mindset. They believe that abilities can develop with effort, good strategies and help from others. For them, a hard task is a chance to learn, not a danger.\n\nDweck is careful here. A growth mindset does not mean that anyone can become anything. It means that nobody knows how far a person can go, and that where you start is not where you must finish.\n\nThe good news is that a mindset is a belief, and beliefs can change.",
+   "vocab": [
+    {
+     "word": "psychologist",
+     "ipa": "/saɪˈkɒl.ə.dʒɪst/",
+     "meaning": "a person who studies how people think and feel",
+     "example": "Carol Dweck is a famous psychologist."
+    },
+    {
+     "word": "intelligence",
+     "ipa": "/ɪnˈtel.ɪ.dʒəns/",
+     "meaning": "the ability to learn and understand things",
+     "example": "They believe intelligence is set at birth."
+    },
+    {
+     "word": "talent",
+     "ipa": "/ˈtæl.ənt/",
+     "meaning": "a natural ability to do something well",
+     "example": "You have talent or you don't."
+    },
+    {
+     "word": "judgement",
+     "ipa": "/ˈdʒʌdʒ.mənt/",
+     "meaning": "an opinion about how good or bad someone is",
+     "example": "For them, every test is a judgement."
+    },
+    {
+     "word": "develop",
+     "ipa": "/dɪˈvel.əp/",
+     "meaning": "to grow or become better",
+     "example": "Abilities can develop with effort."
+    },
+    {
+     "word": "strategies",
+     "ipa": "/ˈstræt.ə.dʒiz/",
+     "meaning": "plans or ways of doing something",
+     "example": "Effort, good strategies and help from others."
+    }
+   ],
+   "questions": [
+    "Were you taught that people are 'born smart' or that they can grow?",
+    "Which subject or skill did you decide you were 'bad at' as a child?",
+    "Do you enjoy hard problems, or do you avoid them? Why?",
+    "Think of someone who improved a lot. What helped them?",
+    "Which of your beliefs about yourself would you like to change?"
+   ],
+   "try": "**Notice one 'I'm just not good at this' thought** today and write it down.",
+   "starters": [
+    "As a child, I believed…",
+    "I decided I was bad at…",
+    "I would like to believe…"
+   ],
+   "kind": "lesson",
+   "n": 1,
+   "seed": [
+    {
+     "id": "s-mon-3",
+     "q": 5,
+     "name": "Maria, Brazil",
+     "text": "That I am 'not a language person'. I'm here practising English, so I'm already changing it.",
+     "date": "2027-01-04",
+     "likes": 14,
+     "replies": []
+    },
+    {
+     "id": "s-mon-0",
+     "q": 1,
+     "name": "Lan, Vietnam",
+     "text": "My family always said 'she is the smart one, her sister is the pretty one'. I believed it for years. Now I think we both can grow.",
+     "date": "2027-01-04",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Rosa, Peru",
+       "text": "Labels like this stay with us so long!"
+      }
+     ]
+    },
+    {
+     "id": "s-mon-1",
+     "q": 2,
+     "name": "Emma, Germany",
+     "text": "Maths. A teacher told me I had no head for numbers. Today I do my own taxes, so maybe she was wrong 😊",
+     "date": "2027-01-04",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-mon-2",
+     "q": 3,
+     "name": "Yuki, Japan",
+     "text": "I avoid them. I'm afraid people will see that I don't understand. This lesson made me think.",
+     "date": "2027-01-04",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Aisha, Nigeria",
+       "text": "Same for me. Let's try one hard thing this week!"
+      }
+     ]
+    }
+   ],
+   "sum": "A fixed mindset says your abilities are set, a growth mindset says they can develop, and that belief can change.",
+   "tries": [
+    "**Notice one \"I'm just not good at this\" thought** and write it down.",
+    "**Add \"yet\"** to the end of that thought.",
+    "**Choose one hard task** today and do it anyway, even badly.",
+    "**Tell someone in English** one skill you would like to grow."
+   ]
+  },
+  {
+   "day": "Tue",
+   "title": "Failure is an event, not who you are",
+   "chapters": "Chapters 2–3",
+   "video": {
+    "yt": "7or3gf_2uIg",
+    "title": "Growth Mindset: Transform \"Fail\" into \"Not Yet\"",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "lEAWVMDw_G0",
+      "title": "Growth Mindset: Transform \"Fail\" into \"Not Yet\"",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "hiiEeMN7vbQ",
+      "title": "Growth Mindset: Transform \"Fail\" into \"Not Yet\"",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Everyone fails sometimes. Today we see why the same failure can crush one person and teach another, and how to be the second kind of person.",
+   "text": "Imagine two students who fail the same exam. The first one thinks: \"I failed, so I am a failure.\" The second one thinks: \"I failed this time. What can I do differently?\"\n\nDweck says this small difference in thinking leads to very different lives. With a fixed mindset, failure becomes an identity. It says something about who you are, and that hurts so much that people try to protect themselves. They make excuses, they blame the teacher, or they simply stop trying.\n\nWith a growth mindset, failure is an event. It is painful, but it does not define you. It is information. It tells you what to practise, which strategy did not work, and where you need help.\n\nIn her research, students with a growth mindset usually studied harder after a bad result and tried new ways of learning. Students with a fixed mindset were more likely to give up, and some even thought about cheating next time.\n\nSo the next time something goes wrong, don't ask \"What does this say about me?\" Ask \"What can I learn from this?\"",
+   "vocab": [
+    {
+     "word": "identity",
+     "ipa": "/aɪˈden.tə.ti/",
+     "meaning": "who you are; how you see yourself",
+     "example": "Failure becomes an identity."
+    },
+    {
+     "word": "protect",
+     "ipa": "/prəˈtekt/",
+     "meaning": "to keep someone or something safe from harm",
+     "example": "People try to protect themselves."
+    },
+    {
+     "word": "excuses",
+     "ipa": "/ɪkˈskjuː.sɪz/",
+     "meaning": "reasons you give to explain a mistake, often not the real ones",
+     "example": "They make excuses."
+    },
+    {
+     "word": "define",
+     "ipa": "/dɪˈfaɪn/",
+     "meaning": "to show or decide exactly what someone is",
+     "example": "It does not define you."
+    },
+    {
+     "word": "information",
+     "ipa": "/ˌɪn.fəˈmeɪ.ʃən/",
+     "meaning": "facts that help you understand something",
+     "example": "It is information."
+    },
+    {
+     "word": "cheating",
+     "ipa": "/ˈtʃiː.tɪŋ/",
+     "meaning": "breaking the rules to win or pass",
+     "example": "Some even thought about cheating."
+    }
+   ],
+   "questions": [
+    "Tell us about a failure that taught you something important.",
+    "What do you usually say to yourself after a mistake?",
+    "Why do you think people make excuses instead of learning?",
+    "How did your parents or teachers react when you failed?",
+    "What would you try if you were not afraid to fail?"
+   ],
+   "try": "**Write down one recent setback** and three things you learned from it.",
+   "starters": [
+    "Once I failed when…",
+    "After a mistake, I usually…",
+    "If I weren't afraid, I would…"
+   ],
+   "kind": "lesson",
+   "n": 2,
+   "seed": [
+    {
+     "id": "s-tue-0",
+     "q": 1,
+     "name": "Priya, India",
+     "text": "I failed my driving test twice. The third time I practised in the rain and at night. Now I'm a very careful driver.",
+     "date": "2027-01-05",
+     "likes": 13,
+     "replies": []
+    },
+    {
+     "id": "s-tue-3",
+     "q": 5,
+     "name": "Chloe, France",
+     "text": "I would start a small baking business. I'm writing this to make it real.",
+     "date": "2027-01-05",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-tue-1",
+     "q": 2,
+     "name": "Hana, South Korea",
+     "text": "'You are so stupid.' I'm trying to change it to 'What can I do better next time?'",
+     "date": "2027-01-05",
+     "likes": 11,
+     "replies": [
+      {
+       "name": "Lan, Vietnam",
+       "text": "Talk to yourself like a good friend ❤️"
+      }
+     ]
+    },
+    {
+     "id": "s-tue-2",
+     "q": 3,
+     "name": "Fatima, Morocco",
+     "text": "Because learning means admitting we were wrong, and that is painful.",
+     "date": "2027-01-05",
+     "likes": 9,
+     "replies": []
+    }
+   ],
+   "sum": "Failure is something that happened, not who you are, so ask what you can learn from it.",
+   "tries": [
+    "**Write down one recent setback** and three things you learned from it.",
+    "**Change one sentence**: from \"I am a failure\" to \"This didn't work yet\".",
+    "**Try a new strategy** on something that went wrong before.",
+    "**Share one mistake** you learned from with a friend."
+   ]
+  },
+  {
+   "day": "Wed",
+   "title": "Praise the effort, not the talent",
+   "chapters": "Chapter 7",
+   "video": {
+    "yt": "NWv1VdDeoRY",
+    "title": "Carol Dweck: A Study on Praise and Mindsets",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "4SH0Ho0FNd8",
+      "title": "Carol Dweck: A Study on Praise and Mindsets",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "GPZZwv_spxs",
+      "title": "Carol Dweck: A Study on Praise and Mindsets",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "\"You're so smart!\" sounds like a lovely thing to say. Today we learn why Dweck's most famous experiment says we should praise something else.",
+   "text": "In one of Dweck's best-known studies, children did a set of puzzles. Afterwards, some were praised for their intelligence: \"Wow, you must be smart at this.\" Others were praised for their effort: \"Wow, you must have worked really hard.\"\n\nThen the children could choose a new puzzle, an easy one or a hard one. Most of the children praised for being smart chose the easy puzzle. They wanted to keep their label. Most of the children praised for effort chose the hard one, because they wanted to learn.\n\nLater, all the children got very difficult puzzles. The \"smart\" group quickly lost confidence and enjoyed the task less. The \"effort\" group kept trying and even had fun.\n\nDweck's lesson is that praise sends a message. Praising talent says: ability is fixed, so you must always prove it. Praising the process says: growth comes from work, strategies and not giving up.\n\nBut she warns against empty praise. Saying \"good effort\" when nothing was learned does not help. Good praise is honest and specific: it names what the person did that worked.",
+   "vocab": [
+    {
+     "word": "praised",
+     "ipa": "/preɪzd/",
+     "meaning": "told that they did something well",
+     "example": "Some were praised for their intelligence."
+    },
+    {
+     "word": "puzzles",
+     "ipa": "/ˈpʌz.əlz/",
+     "meaning": "games or problems you solve by thinking",
+     "example": "Children did a set of puzzles."
+    },
+    {
+     "word": "label",
+     "ipa": "/ˈleɪ.bəl/",
+     "meaning": "a word used to describe a person, often unfairly",
+     "example": "They wanted to keep their label."
+    },
+    {
+     "word": "confidence",
+     "ipa": "/ˈkɒn.fɪ.dəns/",
+     "meaning": "the feeling that you can do something well",
+     "example": "The 'smart' group quickly lost confidence."
+    },
+    {
+     "word": "process",
+     "ipa": "/ˈprəʊ.ses/",
+     "meaning": "the steps you take to do something",
+     "example": "Praising the process says: growth comes from work."
+    },
+    {
+     "word": "specific",
+     "ipa": "/spəˈsɪf.ɪk/",
+     "meaning": "clear and exact, not general",
+     "example": "Good praise is honest and specific."
+    }
+   ],
+   "questions": [
+    "What kind of praise did you hear most as a child?",
+    "Have you ever avoided something hard to protect a label like 'the smart one'?",
+    "How do you praise children, friends or colleagues?",
+    "What is the difference between honest praise and empty praise?",
+    "Tell us about a time someone's words gave you the courage to keep trying."
+   ],
+   "try": "**Praise one person's effort or strategy** today, and be specific about what they did.",
+   "starters": [
+    "As a child, people often told me…",
+    "Good praise sounds like…",
+    "I felt encouraged when…"
+   ],
+   "kind": "lesson",
+   "n": 3,
+   "seed": [
+    {
+     "id": "s-wed-2",
+     "q": 3,
+     "name": "Amira, Jordan",
+     "text": "Now I tell my son: 'I like how you tried three ways to solve it.' He smiles more.",
+     "date": "2027-01-06",
+     "likes": 15,
+     "replies": []
+    },
+    {
+     "id": "s-wed-0",
+     "q": 1,
+     "name": "Sofia, Italy",
+     "text": "'You're so clever.' I loved it, but later I was scared of anything hard.",
+     "date": "2027-01-06",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Emma, Germany",
+       "text": "Exactly like the children in the study!"
+      }
+     ]
+    },
+    {
+     "id": "s-wed-3",
+     "q": 5,
+     "name": "Ngoc, Vietnam",
+     "text": "My English teacher said: 'Your pronunciation is better because you practised every day.' I never stopped after that.",
+     "date": "2027-01-06",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-wed-1",
+     "q": 2,
+     "name": "Linh, Vietnam",
+     "text": "Yes! At university I didn't ask questions because I was 'the good student'.",
+     "date": "2027-01-06",
+     "likes": 10,
+     "replies": []
+    }
+   ],
+   "sum": "Praise effort, strategies and progress honestly, not talent, so people dare to take on hard things.",
+   "tries": [
+    "**Praise one person's effort or strategy**, not their talent.",
+    "**Make your praise specific**: say exactly what they did well.",
+    "**Notice when you call yourself \"smart\" or \"stupid\"** and describe what you did instead.",
+    "**Thank someone** for helping you learn something."
+   ]
+  },
+  {
+   "day": "Thu",
+   "title": "Mindset at work: leaders who keep learning",
+   "chapters": "Chapter 5",
+   "video": {
+    "yt": "Mjv7TBoAYSY",
+    "title": "Carol Dweck: Developing a Growth Mindset Culture in Organizations",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "icwceXI9m3Y",
+      "title": "Carol Dweck: Developing a Growth Mindset Culture in Organizations",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "H_ZYUMGd5dc",
+      "title": "Carol Dweck: Developing a Growth Mindset Culture in Organizations",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Mindset is not only for school. Today we look at the workplace and at two very different kinds of leaders.",
+   "text": "Dweck studied many companies and their bosses. Some leaders had a fixed mindset. They needed to feel like the smartest person in the room. They chose people who agreed with them, they did not like bad news, and they rarely admitted a mistake. When problems came, nobody dared to tell them.\n\nOther leaders had a growth mindset. They kept learning, asked for feedback and were happy when their team had better ideas than they did. They believed their people could improve, so they spent time helping them grow.\n\nThe difference spreads through the whole company. In a fixed-mindset workplace, people hide mistakes and compete with each other to look talented. In a growth-mindset workplace, people share problems early, try new things and help each other.\n\nYou don't need to be a boss to use this lesson. You can ask for feedback on your own work. You can say \"I don't know yet, but I'll find out.\" You can celebrate a colleague's progress instead of feeling threatened by it.\n\nEvery team becomes stronger when learning is more important than looking clever.",
+   "vocab": [
+    {
+     "word": "admitted",
+     "ipa": "/ədˈmɪt.ɪd/",
+     "meaning": "said that something bad was true, often about yourself",
+     "example": "They rarely admitted a mistake."
+    },
+    {
+     "word": "dared",
+     "ipa": "/deəd/",
+     "meaning": "was brave enough to do something",
+     "example": "Nobody dared to tell them."
+    },
+    {
+     "word": "feedback",
+     "ipa": "/ˈfiːd.bæk/",
+     "meaning": "comments about how well you did something",
+     "example": "They asked for feedback."
+    },
+    {
+     "word": "compete",
+     "ipa": "/kəmˈpiːt/",
+     "meaning": "to try to be better than others",
+     "example": "People compete with each other."
+    },
+    {
+     "word": "celebrate",
+     "ipa": "/ˈsel.ə.breɪt/",
+     "meaning": "to show you are happy about something good",
+     "example": "Celebrate a colleague's progress."
+    },
+    {
+     "word": "threatened",
+     "ipa": "/ˈθret.ənd/",
+     "meaning": "feeling that someone could hurt your position",
+     "example": "Instead of feeling threatened by it."
+    }
+   ],
+   "questions": [
+    "Describe the best boss or teacher you ever had. What made them good?",
+    "Is it easy to admit a mistake at your workplace or school? Why?",
+    "How do you feel when you ask for feedback?",
+    "How can a team share problems early instead of hiding them?",
+    "When did a colleague's success make you feel threatened?"
+   ],
+   "try": "**Ask one person for honest feedback** on something you did this week.",
+   "starters": [
+    "My best boss always…",
+    "At my work, mistakes are…",
+    "When I ask for feedback, I feel…"
+   ],
+   "kind": "lesson",
+   "n": 4,
+   "seed": [
+    {
+     "id": "s-thu-0",
+     "q": 1,
+     "name": "Rosa, Peru",
+     "text": "My first manager always asked 'What did you learn this week?' I still ask myself that question.",
+     "date": "2027-01-07",
+     "likes": 13,
+     "replies": []
+    },
+    {
+     "id": "s-thu-3",
+     "q": 5,
+     "name": "Aisha, Nigeria",
+     "text": "When my friend got the promotion I wanted. Now I ask her for tips instead.",
+     "date": "2027-01-07",
+     "likes": 11,
+     "replies": []
+    },
+    {
+     "id": "s-thu-2",
+     "q": 3,
+     "name": "Maria, Brazil",
+     "text": "Nervous at first, but every time it helps me. I asked my colleague yesterday!",
+     "date": "2027-01-07",
+     "likes": 9,
+     "replies": []
+    },
+    {
+     "id": "s-thu-1",
+     "q": 2,
+     "name": "Yuki, Japan",
+     "text": "Not easy. In my company people prefer to stay quiet. I want to be braver.",
+     "date": "2027-01-07",
+     "likes": 8,
+     "replies": [
+      {
+       "name": "Priya, India",
+       "text": "Small steps. One honest sentence is a start."
+      }
+     ]
+    }
+   ],
+   "sum": "The best leaders and teams care more about learning than about looking clever.",
+   "tries": [
+    "**Ask one person for honest feedback** on your work.",
+    "**Say \"I don't know yet, but I'll find out\"** once today.",
+    "**Celebrate a colleague's or friend's progress** out loud.",
+    "**Share one problem early** instead of hiding it."
+   ]
+  },
+  {
+   "day": "Fri",
+   "title": "Everyone is a mix",
+   "chapters": "Chapter 8",
+   "video": {
+    "yt": "UTtOTKNwWrE",
+    "title": "What Having a \"Growth Mindset\" Actually Means (Carol Dweck)",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "kXhbtCcmsyQ",
+      "title": "What Having a \"Growth Mindset\" Actually Means (Carol Dweck)",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "hkufhunG9Lc",
+      "title": "What Having a \"Growth Mindset\" Actually Means (Carol Dweck)",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "After the book became famous, Dweck added something important: nobody has a pure growth mindset. Today we learn how to deal with the fixed-mindset voice we all have.",
+   "text": "Many people read about the growth mindset and said: \"Great, I have one!\" Dweck later explained that this is not how it works. Everyone is a mix of both mindsets, and the mix changes with the situation.\n\nCertain moments can wake up your fixed mindset. Maybe someone criticises you in front of others. Maybe you meet a person who is much better than you at something you love. Maybe a big plan fails. Suddenly a voice says: \"See? You're not good enough.\"\n\nDweck suggests getting to know this voice. You can even give it a name, like \"Nervous Nina\" or \"Perfect Paul.\" Notice when it appears and what it says.\n\nThen, instead of pretending it isn't there, answer it. Accept the feeling, and choose one growth action: ask for help, try a different strategy, or take a small step.\n\nA very simple tool is the word \"yet.\" \"I can't speak English well\" becomes \"I can't speak English well yet.\" It's a tiny change, but it opens the door to growth again.",
+   "vocab": [
+    {
+     "word": "situation",
+     "ipa": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+     "meaning": "what is happening at a particular time and place",
+     "example": "The mix changes with the situation."
+    },
+    {
+     "word": "criticises",
+     "ipa": "/ˈkrɪt.ɪ.saɪz.ɪz/",
+     "meaning": "says what is bad or wrong about someone",
+     "example": "Someone criticises you in front of others."
+    },
+    {
+     "word": "nervous",
+     "ipa": "/ˈnɜː.vəs/",
+     "meaning": "worried and a little afraid",
+     "example": "Give it a name, like 'Nervous Nina'."
+    },
+    {
+     "word": "pretending",
+     "ipa": "/prɪˈtend.ɪŋ/",
+     "meaning": "acting as if something is true when it isn't",
+     "example": "Instead of pretending it isn't there."
+    },
+    {
+     "word": "accept",
+     "ipa": "/əkˈsept/",
+     "meaning": "to agree that something is true or real",
+     "example": "Accept the feeling."
+    },
+    {
+     "word": "tiny",
+     "ipa": "/ˈtaɪ.ni/",
+     "meaning": "very small",
+     "example": "It's a tiny change."
+    }
+   ],
+   "questions": [
+    "In which situations does your fixed-mindset voice appear?",
+    "What name would you give to your fixed-mindset voice?",
+    "What does that voice usually say to you?",
+    "Finish this sentence: 'I can't … yet.'",
+    "What growth action helps you most when you feel stuck?"
+   ],
+   "try": "**Give your fixed-mindset voice a name** and write down when it appeared today.",
+   "starters": [
+    "My fixed-mindset voice appears when…",
+    "I would call it…",
+    "I can't … yet, but…"
+   ],
+   "kind": "lesson",
+   "n": 5,
+   "seed": [
+    {
+     "id": "s-fri-1",
+     "q": 2,
+     "name": "Hana, South Korea",
+     "text": "'Worried Wendy' 😄 She always says I'm not ready.",
+     "date": "2027-01-08",
+     "likes": 14,
+     "replies": [
+      {
+       "name": "Chloe, France",
+       "text": "I love this name!"
+      }
+     ]
+    },
+    {
+     "id": "s-fri-0",
+     "q": 1,
+     "name": "Emma, Germany",
+     "text": "When I see other mothers who look perfect on social media.",
+     "date": "2027-01-08",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-fri-2",
+     "q": 4,
+     "name": "Linh, Vietnam",
+     "text": "I can't understand films without subtitles yet.",
+     "date": "2027-01-08",
+     "likes": 10,
+     "replies": []
+    },
+    {
+     "id": "s-fri-3",
+     "q": 5,
+     "name": "Fatima, Morocco",
+     "text": "Asking for help. When I ask, the problem feels smaller.",
+     "date": "2027-01-08",
+     "likes": 9,
+     "replies": []
+    }
+   ],
+   "sum": "Everyone has a fixed-mindset voice, so notice it, name it and answer it with one growth action.",
+   "tries": [
+    "**Give your fixed-mindset voice a name**.",
+    "**Write down when it appeared** today and what it said.",
+    "**Answer it with one growth action**: ask for help or try a new way.",
+    "**Say three \"I can't … yet\" sentences** in English."
+   ]
+  },
+  {
+   "day": "Sat",
+   "label": "Bonus",
+   "title": "Mindset in love and friendship",
+   "chapters": "Chapter 6 (optional)",
+   "video": {
+    "yt": "yb1roI_bjWc",
+    "title": "How Mindset Influences Relationships (Mindset by Carol Dweck)",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "hiiEeMN7vbQ",
+      "title": "How Mindset Influences Relationships (Mindset by Carol Dweck)",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "Our bonus lesson looks at the people closest to us. Dweck found that mindset changes how we deal with problems in love and friendship too.",
+   "text": "Many people believe that a perfect relationship should be easy. If two people are right for each other, they will understand each other without words and never really fight. Dweck says this is a fixed-mindset idea about love.\n\nWith this belief, every problem looks like a sign. \"If we argue, maybe we are not meant to be together.\" \"If he forgets my birthday, he doesn't really care.\" People start to blame the other person's character, and they stop trying to fix things.\n\nWith a growth mindset, problems are normal. Two different people will always have different habits, needs and ways of talking. Problems are something to work on together, not proof that the relationship is wrong.\n\nThis does not mean you should accept bad behaviour. It means that good relationships are built, not found. They grow when both people talk honestly, listen, say sorry and try again.\n\nThe same is true for friendships and family. Instead of thinking \"This is just how she is,\" try asking \"What can we both do differently?\"",
+   "vocab": [
+    {
+     "word": "relationship",
+     "ipa": "/rɪˈleɪ.ʃən.ʃɪp/",
+     "meaning": "the way two people are connected, for example as partners or friends",
+     "example": "A perfect relationship should be easy."
+    },
+    {
+     "word": "argue",
+     "ipa": "/ˈɑːɡ.juː/",
+     "meaning": "to speak angrily because you disagree",
+     "example": "If we argue, maybe we are not meant to be together."
+    },
+    {
+     "word": "character",
+     "ipa": "/ˈkær.ək.tər/",
+     "meaning": "the qualities that make a person who they are",
+     "example": "People blame the other person's character."
+    },
+    {
+     "word": "normal",
+     "ipa": "/ˈnɔː.məl/",
+     "meaning": "usual and expected",
+     "example": "With a growth mindset, problems are normal."
+    },
+    {
+     "word": "proof",
+     "ipa": "/pruːf/",
+     "meaning": "something that shows that something is true",
+     "example": "Not proof that the relationship is wrong."
+    },
+    {
+     "word": "behaviour",
+     "ipa": "/bɪˈheɪ.vjər/",
+     "meaning": "the way someone acts",
+     "example": "You should not accept bad behaviour."
+    }
+   ],
+   "questions": [
+    "Do you think a good relationship should feel easy? Why or why not?",
+    "What do you do after an argument with someone you love?",
+    "Think of a friendship that became stronger after a problem. What happened?",
+    "Is it easy for you to say sorry? Why?",
+    "What can two people do to grow together?"
+   ],
+   "try": "**Think of one small problem** with someone close to you and ask: what can we both do differently?",
+   "starters": [
+    "I think a good relationship…",
+    "After an argument, I usually…",
+    "Our friendship became stronger when…"
+   ],
+   "kind": "lesson",
+   "n": 6,
+   "seed": [
+    {
+     "id": "s-sat-2",
+     "q": 3,
+     "name": "Rosa, Peru",
+     "text": "My best friend and I didn't speak for a month. Then we talked honestly, and now we are closer than ever.",
+     "date": "2027-01-09",
+     "likes": 13,
+     "replies": []
+    },
+    {
+     "id": "s-sat-0",
+     "q": 1,
+     "name": "Sofia, Italy",
+     "text": "No. My husband and I argue sometimes, but we always talk after. That's the work.",
+     "date": "2027-01-09",
+     "likes": 12,
+     "replies": []
+    },
+    {
+     "id": "s-sat-1",
+     "q": 2,
+     "name": "Amira, Jordan",
+     "text": "I need some quiet time first, then I make tea and we talk.",
+     "date": "2027-01-09",
+     "likes": 10,
+     "replies": [
+      {
+       "name": "Ngoc, Vietnam",
+       "text": "Tea fixes many things ☕"
+      }
+     ]
+    },
+    {
+     "id": "s-sat-3",
+     "q": 4,
+     "name": "Priya, India",
+     "text": "Not easy! I'm learning to say 'I'm sorry, I was tired and unfair.'",
+     "date": "2027-01-09",
+     "likes": 9,
+     "replies": []
+    }
+   ],
+   "sum": "Good relationships are built, not found: problems are something to work on together.",
+   "tries": [
+    "**Think of one small problem** with someone close and ask: what can we both do differently?",
+    "**Listen without interrupting** in one conversation today.",
+    "**Say sorry** for one small thing, if you need to.",
+    "**Tell someone you love** one thing you appreciate about them."
+   ]
+  },
+  {
+   "day": "Sun",
+   "label": "Bonus",
+   "title": "The power of yet",
+   "chapters": "Chapters 3 and 8 (optional)",
+   "video": {
+    "yt": "_X0mgOOSpLU",
+    "title": "Carol Dweck: The power of believing that you can improve (TED)",
+    "by": "",
+    "len": "",
+    "alts": [
+     {
+      "yt": "J-swZaKN2Ic",
+      "title": "Carol Dweck: The power of believing that you can improve (TED)",
+      "by": "",
+      "len": ""
+     },
+     {
+      "yt": "dxa2r8kpWcg",
+      "title": "Carol Dweck: The power of believing that you can improve (TED)",
+      "by": "",
+      "len": ""
+     }
+    ]
+   },
+   "intro": "For our last bonus lesson, we look at one small word that Carol Dweck made famous, and at why effort is something to be proud of.",
+   "text": "Dweck tells the story of a high school in Chicago. When students did not pass a course, they did not get the grade \"Fail.\" They got the grade \"Not Yet.\"\n\nShe loved this idea. \"Fail\" says you are finished. \"Not yet\" says you are on a learning curve, and you can still get there.\n\nMany of us were taught that effort is a bad sign. If you have to work hard at something, maybe you are not good at it. People with a fixed mindset often feel this way. They want things to come easily, because effort makes them feel less talented.\n\nPeople with a growth mindset see effort differently. Effort is what makes you good at something. Every expert you admire was once a beginner who practised for a long time.\n\nSo be proud of your effort, especially when something is hard. And when you are not there yet, use that little word. You are not bad at English. You are not fluent yet. You are not a runner yet. You have not finished this book yet.\n\nEvery week of this club, you are growing.",
+   "vocab": [
+    {
+     "word": "course",
+     "ipa": "/kɔːs/",
+     "meaning": "a set of lessons in one subject",
+     "example": "When students did not pass a course."
+    },
+    {
+     "word": "grade",
+     "ipa": "/ɡreɪd/",
+     "meaning": "a mark that shows how good your work is",
+     "example": "They got the grade 'Not Yet'."
+    },
+    {
+     "word": "curve",
+     "ipa": "/kɜːv/",
+     "meaning": "a line that bends; here, a path of slow progress",
+     "example": "You are on a learning curve."
+    },
+    {
+     "word": "effort",
+     "ipa": "/ˈef.ət/",
+     "meaning": "the hard work you put into something",
+     "example": "Effort is what makes you good at something."
+    },
+    {
+     "word": "expert",
+     "ipa": "/ˈek.spɜːt/",
+     "meaning": "a person who knows a lot about something",
+     "example": "Every expert you admire was once a beginner."
+    },
+    {
+     "word": "fluent",
+     "ipa": "/ˈfluː.ənt/",
+     "meaning": "able to speak a language easily and well",
+     "example": "You are not fluent yet."
+    }
+   ],
+   "questions": [
+    "What do you think about a 'Not Yet' grade instead of 'Fail'?",
+    "Did you learn that hard work means you are not talented?",
+    "What are you proud of working hard for?",
+    "Make three sentences with 'not … yet' about your life.",
+    "What is the most important idea you take from this week's book?"
+   ],
+   "try": "**Say three 'not … yet' sentences** out loud in English about things you are learning.",
+   "starters": [
+    "I think 'Not Yet' is…",
+    "I'm proud that I worked hard for…",
+    "This week I learned…"
+   ],
+   "kind": "lesson",
+   "n": 7,
+   "seed": [
+    {
+     "id": "s-sun-0",
+     "q": 1,
+     "name": "Maria, Brazil",
+     "text": "I love it. 'Fail' closes the door. 'Not yet' keeps it open.",
+     "date": "2027-01-10",
+     "likes": 15,
+     "replies": []
+    },
+    {
+     "id": "s-sun-2",
+     "q": 4,
+     "name": "Lan, Vietnam",
+     "text": "I'm not fluent yet. I can't run 5 km yet. I haven't finished Mindset yet.",
+     "date": "2027-01-10",
+     "likes": 14,
+     "replies": []
+    },
+    {
+     "id": "s-sun-1",
+     "q": 3,
+     "name": "Chloe, France",
+     "text": "My English! I studied every evening after work for a year.",
+     "date": "2027-01-10",
+     "likes": 12,
+     "replies": [
+      {
+       "name": "Hana, South Korea",
+       "text": "And it shows. Bravo!"
+      }
+     ]
+    },
+    {
+     "id": "s-sun-3",
+     "q": 5,
+     "name": "Yuki, Japan",
+     "text": "That my abilities are not fixed. I will remember 'yet' every day.",
+     "date": "2027-01-10",
+     "likes": 11,
+     "replies": []
+    }
+   ],
+   "circle": {
+    "slots": [],
+    "agenda": [
+     [
+      "0–5 min",
+      "The host sums up the week in slow, clear English."
+     ],
+     [
+      "5–25 min",
+      "Small rooms of 4–5 by English level. Each person speaks for 2 minutes, then the group asks one question."
+     ],
+     [
+      "25–30 min",
+      "Vote for next week's book and cheer for the most improved speaker."
+     ]
+    ],
+    "vote": []
+   },
+   "sum": "Add \"yet\" and be proud of your effort, because effort is how you grow.",
+   "tries": [
+    "**Say three \"not … yet\" sentences** out loud about things you are learning.",
+    "**Write down one effort** you are proud of this week.",
+    "**Write your top lesson** from this week in one English sentence.",
+    "**Share one idea** from Mindset with a friend or family member."
+   ]
+  }
+ ]
+}
